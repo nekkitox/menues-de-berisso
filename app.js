@@ -11,9 +11,11 @@
      instagram     su usuario, sin arroba. También en "pendientes". Sin él, dice "sin confirmar"
      pausado       no toma pedidos: se ve el menú, no entra en Comparar
      sinPrecios    hay menú pero no precios
+     hace          en "pendientes", qué venden: claves de TIPOS u OTRAS. Sin él, hamburguesas
    Y de cada plato:
      precios       [{tam, precio, antes}]; sin precio, {precio: null, estado: "agotado" o "sin confirmar"}
      papas         true solo si la carta dice que viene con papas
+     de            en las promos, de qué son si no son de hamburguesas: "pizza", "empanada". También puede ir en el rubro
      rinde         {n, tam, cheddar}: promo que trae n hamburguesas de ese tamaño
      pago          {soloEfectivo: true} si ese precio vale solo en efectivo, o {recargo: 3} si por transferencia suma 3%
      mes           "2026-12": promo de ese mes; después deja de usarse en las cuentas */
@@ -27,7 +29,9 @@ const plata = n => '$\u00a0' + Math.round(n).toLocaleString('es-AR');
 const dia = f => f.split('-').reverse().join('/'), diaCorto = f => { const [, me, d] = f.split('-'); return +d + '/' + +me; };
 const minus = t => t ? t[0].toLowerCase() + t.slice(1) : '';
 const DIAS = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
-const TIPOS = {burger: 'Hamburguesas', promo: 'Promos', papas: 'Papas', pollo: 'Pollo y nuggets', sanguche: 'Sánguches y wraps', mila: 'Milanesas', pizza: 'Pizzas', empanada: 'Empanadas', ensalada: 'Ensaladas', extra: 'Extras', bebida: 'Bebidas'};
+const TIPOS = {burger: 'Hamburguesas', promo: 'Promos', papas: 'Papas', pollo: 'Pollo y nuggets', sanguche: 'Sánguches y wraps', mila: 'Milanesas', pizza: 'Pizzas', empanada: 'Empanadas', sushi: 'Sushi', ensalada: 'Ensaladas', extra: 'Extras', bebida: 'Bebidas'};
+/* Lo que se puede elegir en "Otra cosa". Pasta, helado y casera todavía no tienen precios, solo locales */
+const OTRAS = {pizza: 'Pizzas', empanada: 'Empanadas', sushi: 'Sushi y ramen', mila: 'Milanesas', sanguche: 'Sánguches y wraps', pollo: 'Pollo frito', papas: 'Papas', ensalada: 'Ensaladas', pasta: 'Pastas', casera: 'Comida casera', helado: 'Helados'};
 const TAM = ['Simple', 'Doble', 'Triple'], SC = 'sin confirmar';
 /* Ingredientes que se pueden pedir o evitar: clave, cómo se muestra, qué buscar en la carta */
 const INGR = [['cheddar', 'Cheddar', /cheddar/], ['panceta', 'Panceta', /panceta|bacon/], ['huevo', 'Huevo', /huevo/], ['cebolla', 'Cebolla', /cebolla|criolla/], ['pepino', 'Pepino', /pepin/], ['lechuga', 'Lechuga', /lechuga|verdes/], ['tomate', 'Tomate', /tomate/],
@@ -35,13 +39,13 @@ const INGR = [['cheddar', 'Cheddar', /cheddar/], ['panceta', 'Panceta', /panceta
 /* Otras palabras para lo mismo, en el buscador */
 const IGUAL = Object.fromEntries([
   ['bacon panceta', 'panceta|bacon'], ['azul roquefort', 'azul|roquefort'], ['barbacoa bbq', 'bbq|barbacoa'], ['pepino pepinos pepinillo pepinillos', 'pepin'], ['gaseosa gaseosas', 'coca|sprite|fanta|schweppes'], ['cerveza cervezas birra birras', 'cerveza|birra|heineken|schneider'],
-  ['veggie vegetariana vegetariano vegetarianas', 'veggie|quinoa|vegetarian'], ['vegana vegano veganas', 'vegan'], ['hamburguesa hamburguesas burger burgers', 'burger|hamburguesa'], ['sandwich sandwiches sanguche sanguches', 'sanguche|sandwich'], ['milanesa milanesas milas', 'milanesa'],
-  ['celiaco celiaca celiacos tacc gluten', 'tacc|gluten'], ['papa papas fritas', 'papas'], ['palta', 'palta|avo'], ['muzarella mozzarella muzzarella', 'muzza'], ['nugget', 'nuggets'], ['empanadas', 'empanada'], ['pizzas', 'pizza'], ['ensaladas', 'ensalada'], ['promos promocion', 'promo'], ['bebidas', 'bebida']
+  ['veggie vegetariana vegetariano vegetarianas', 'veggie|quinoa|vegetarian'], ['vegana vegano veganas', 'vegan'], ['hamburguesa hamburguesas burger burgers', 'burger|hamburguesa'], ['sandwich sandwiches sanguche sanguches', 'sanguche|sandwich'], ['milanesa milanesas mila milas', 'mila'],
+  ['celiaco celiaca celiacos tacc gluten', 'tacc|gluten'], ['papa papas fritas', 'papas'], ['palta', 'palta|avo'], ['muza muzza muzarella mozarella mozzarella muzzarella', 'm[uo]zz?a'], ['nugget', 'nuggets'], ['empanadas', 'empanada'], ['pizzas', 'pizza'], ['ensaladas', 'ensalada'], ['wraps', 'wrap'], ['helados heladeria', 'helado'], ['pasta', 'pastas'], ['rolls', 'roll'], ['focaccias', 'focaccia'], ['promos promocion', 'promo'], ['bebidas', 'bebida']
 ].flatMap(([ps, r]) => ps.split(' ').map(x => [x, r])));
-const DE_TIPO = {burger: 'hamburguesa', promo: 'promo', papas: 'papas', pollo: 'pollo', sanguche: 'sanguche', mila: 'milanesa', pizza: 'pizza', empanada: 'empanada', ensalada: 'ensalada', extra: 'extra', bebida: 'bebida'};
+const DE_TIPO = {burger: 'hamburguesa', promo: 'promo', papas: 'papas', pollo: 'pollo', sanguche: 'sanguche', mila: 'milanesa', pizza: 'pizza', empanada: 'empanada', sushi: 'sushi', ensalada: 'ensalada', extra: 'extra', bebida: 'bebida'};
 
 let D = null, filas = [], burgers = [], vista = 'locales', elegida = null, grupal = null, propia = false;
-let st = {q: '', tam: 'Doble', tipo: 'burger', papas: false, local: '', orden: 'menor', n: 1, abiertos: false, ingr: {}, eTam: 'Todas', eTope: 0, eIngr: '', eAbierto: false, eNuevas: false, aVer: 'todas', efectivo: false};
+let st = {q: '', tam: 'Doble', tipo: 'burger', papas: false, local: '', orden: 'menor', n: 1, abiertos: false, ingr: {}, eTam: 'Todas', eTope: 0, eIngr: '', eAbierto: false, eNuevas: false, aVer: 'todas', efectivo: false, antojo: '', pTipo: ''};
 /* Lo de cada persona. fav: platos; loc: locales; ped: pedidos con nombre; prob: probadas; gente, items y extra: el pedido en curso; hist: pedidos hechos */
 const NADA = () => ({fav: [], loc: [], ped: [], prob: {}, gente: [], items: [], extra: {}, hist: []});
 let mio = NADA();
@@ -95,7 +99,7 @@ const conLogo = l => (l.logo ? `<img class="logo" src="${esc(l.logo)}" alt="" wi
 const CORAZON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.500C5 15.500 3 12 3 8.700A4.700 4.700 0 0 1 12 6.800a4.700 4.700 0 0 1 9 1.900c0 3.300-2 6.800-9 11.800z"/></svg>';
 const corazon = l => `<button class="cor" data-local="${esc(l.id)}" aria-pressed="${mio.loc.includes(l.id)}" aria-label="Local favorito: ${esc(l.nombre)}">${CORAZON}</button>`;
 const urlIg = x => `https://www.instagram.com/${encodeURIComponent(x.instagram)}/`;
-const pestanas = v => `<div class="seg pest">${[['locales', 'Precios'], ['panel', 'Panel de locales']].map(([k, t]) => `<a href="#${k}"${k === v ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</div>`;
+const pestanas = v => `<div class="seg pest">${[['locales', 'Hamburguesas'], ['otra', 'Otra cosa'], ['panel', 'Locales']].map(([k, t]) => `<a href="#${k}"${k === v ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</div>`;
 /* ¿Se le puede pedir hoy? Abierto, o abre más tarde. Sin horario publicado no se sabe: no se lo da por cerrado */
 const hoyAbre = l => { if (!l.horario) return true; const e = estado(l); return e.abierto || e.espera < 1440 - ahora().min; };
 const est = l => { const e = estado(l); return e.abierto ? `<span class="si">${e.txt}</span>` : e.txt; };
@@ -110,10 +114,12 @@ const armar = () => {
   for (const l of D.locales) for (const r of l.menu) for (const p of r.platos) {
     const tipo = p.tipo || r.tipo, ing = plano(p.nombre + ' ' + p.detalle), k = l.id + '/' + p.id;
     if (tipo === 'burger') burgers.push({l, p, k, ing});
-    for (const x of p.precios) filas.push({l, p, x, tipo, k, ing, kt: k + '/' + (x.tam || ''), med: medallones(p, x.tam), dePlato: plano([DE_TIPO[tipo], p.nombre, p.detalle, x.tam || ''].join(' ')), txt: plano([l.nombre, DE_TIPO[tipo], p.nombre, p.detalle, x.tam || ''].join(' '))});
+    for (const x of p.precios) filas.push({l, p, x, tipo, de: p.de || r.de || tipo, k, ing, kt: k + '/' + (x.tam || ''), med: medallones(p, x.tam), dePlato: plano([DE_TIPO[tipo], DE_TIPO[p.de || r.de] || '', p.nombre, p.detalle, x.tam || ''].join(' ')), txt: plano([l.nombre, DE_TIPO[tipo], DE_TIPO[p.de || r.de] || '', p.nombre, p.detalle, x.tam || ''].join(' '))});
   }
 };
-const sugerir = () => { $('#sug').innerHTML = [...D.locales.map(l => l.nombre), 'roquefort', 'huevo', 'panceta', 'cebolla crispy', 'palta', 'pollo', 'veggie', 'wrap', 'nuggets', 'milanesa', 'empanadas', 'pizza', 'ensalada', 'papas cheddar', 'cerveza', 'sin tacc'].map(x => `<option value="${esc(x)}">`).join(''); };
+const sugerir = () => { $('#sug').innerHTML = [...D.locales.map(l => l.nombre), 'roquefort', 'huevo', 'panceta', 'cebolla crispy', 'palta', 'pollo', 'veggie', 'wrap', 'nuggets', 'milanesa', 'empanadas', 'pizza', 'ensalada', 'papas cheddar', 'sushi', 'focaccia', 'cerveza', 'sin tacc'].map(x => `<option value="${esc(x)}">`).join(''); };
+/* ¿Vende esto? Vale para locales con carta y para los que todavía no la tienen */
+const vende = (x, t) => x.menu ? filas.some(f => f.l === x && f.de === t) : (x.hace || ['burger']).includes(t);
 const elLocal = id => D.locales.find(l => l.id === id);
 const elPlato = k => { const [a, b] = k.split('/'), l = elLocal(a); if (l) for (const r of l.menu) for (const p of r.platos) if (String(p.id) === b) return {l, p, tipo: p.tipo || r.tipo, k: a + '/' + b}; return null; };
 const laFila = kt => filas.find(f => f.kt === kt);
@@ -180,8 +186,8 @@ const lista = (f, orden = st.orden, antes = () => 0) => {
 };
 
 /* ---------- Locales ---------- */
-const cuadroHoras = () => {
-  const {iso, min} = ahora(), ls = D.locales.filter(l => l.horario && !l.pausado).sort((a, b) => estado(a).espera - estado(b).espera), A = 11 * 60, B = 24 * 60, pos = v => (Math.max(A, Math.min(B, v)) - A) / (B - A) * 100;
+const cuadroHoras = quienes => {
+  const {iso, min} = ahora(), ls = quienes.filter(l => l.horario && !l.pausado).sort((a, b) => estado(a).espera - estado(b).espera), A = 11 * 60, B = 24 * 60, pos = v => (Math.max(A, Math.min(B, v)) - A) / (B - A) * 100;
   return `<section class="sec" id="horas"><h2>Quién abre hoy, ${minus(DIAS[diaSem(iso)])} ${diaCorto(iso)}</h2>
   <div class="horas">${ls.map(l => { const t = turnos(l, iso), e = estado(l); return `<div class="r"><a href="#${esc(l.id)}">${esc(l.nombre)}</a><span class="pista${e.abierto ? ' ya' : ''}">${t.length ? t.map(([a, b]) => `<i style="left:${pos(aMin(a))}%;right:${100 - pos(aMin(b))}%" title="${hora(a)} a ${hora(b)}"></i>`).join('') : l.vuelve && iso < l.vuelve ? `Vuelve el ${minus(DIAS[diaSem(l.vuelve)])} ${diaCorto(l.vuelve)}` : 'Hoy no abre'}${min >= A ? `<u style="left:${pos(min)}%"></u>` : ''}</span></div>`; }).join('')}
   <div class="r"><span></span><span class="eje">${[12, 15, 18, 21].map(h => `<span style="left:${pos(h * 60)}%">${h}</span>`).join('')}</span></div></div>
@@ -189,14 +195,14 @@ const cuadroHoras = () => {
 };
 const vLocales = () => {
   const t = tamPortada(), n = st.n, ef = st.efectivo;
-  let f = D.locales.filter(l => !l.pausado).map(l => ({l, e: estado(l), g: grupo(l, t, n, ef), otro: grupo(l, t, n, !ef), de: Math.min(...filas.filter(r => r.l === l && r.tipo === 'burger' && r.x.precio != null).map(r => r.x.precio)) * n}));
+  const casas = D.locales.filter(l => vende(l, 'burger')), pend = D.pendientes.filter(p => vende(p, 'burger')); let f = casas.filter(l => !l.pausado).map(l => ({l, e: estado(l), g: grupo(l, t, n, ef), otro: grupo(l, t, n, !ef), de: Math.min(...filas.filter(r => r.l === l && r.tipo === 'burger' && r.x.precio != null).map(r => r.x.precio)) * n}));
   const nAb = f.filter(x => x.e.abierto).length, prox = [...f].sort((a, b) => a.e.espera - b.e.espera)[0];
   if (st.abiertos) f = f.filter(x => x.e.abierto);
   f.sort((a, b) => (a.g?.total ?? (a.l.sinPrecios ? 1e9 : 9e8)) - (b.g?.total ?? (b.l.sinPrecios ? 1e9 : 9e8)));
   /* Los que hoy ya no abren van al final, así lo de arriba es lo que se puede pedir */
   const hoy = f.filter(x => hoyAbre(x.l)), otros = hoy.length ? f.filter(x => !hoyAbre(x.l)) : []; if (!hoy.length) hoy.push(...f);
   const vs = hoy.map(x => x.g?.total).filter(x => x != null), mn = Math.min(...vs), mx = Math.max(...vs), mxT = Math.max(...f.map(x => x.g?.total ?? 0)), d = portada(n, t);
-  const ofertas = filas.filter(r => r.x.antes && !r.l.pausado).sort((a, b) => a.x.precio / a.x.antes - b.x.precio / b.x.antes);
+  const ofertas = filas.filter(r => r.x.antes && !r.l.pausado && casas.includes(r.l) && !OTRAS[r.de]).sort((a, b) => a.x.precio / a.x.antes - b.x.precio / b.x.antes);
   const dos = filas.filter(r => r.p.rinde?.n === 2 && r.x.precio != null && vigente(r.p) && !r.l.pausado).sort((a, b) => a.x.precio / a.p.rinde.n - b.x.precio / b.p.rinde.n), cc = (D.cambios || []).filter(c => masDias(c.fecha, 30) >= ahora().iso).slice(0, 3);
   const filaL = ({l, g, otro, de}) => `<li class="${g && g.total === mn && hoy.some(x => x.l === l) ? 'min' : ''}"><a class="ir" href="#${esc(l.id)}"><span class="fila"><h3 class="cl">${conLogo(l)}</h3><span class="pre">${g ? plata(g.total) : l.sinPrecios ? SC : 'desde ' + plata(de)}</span></span><span class="mut">${estV(l)}. Demora${l.demora === SC ? ':' : ''} ${esc(l.demora)}.<br>${g ? g.partes.map(([o, c]) => `${n > 1 ? c + ' × ' : ''}${esc(o.p.nombre)}${o.p.rinde ? '' : ', ' + conPapas(o.p)}`).join(' + ') : l.sinPrecios ? 'No publica los precios. Tocá para ver el menú' : burgers.some(b => b.l === l && !b.ing.includes('pollo')) ? `La carta no da precio para la ${minus(t)} con cheddar` : 'Burgers de pollo, <span class="si">con papas</span>'}${g?.partes.some(([o]) => o.p.pago) ? `, ${ef ? 'pagando en efectivo' : 'por transferencia'}` : ''}${n > 1 && g ? `.<br>${plata(g.total / n)} cada uno${g.solas > g.total ? `, ahorran ${plata(g.solas - g.total)} con la promo` : ''}` : ''}${!ef && g && otro.total < g.total ? `<br>Pagando en efectivo: ${plata(otro.total)}` : ''}${n === 1 && g?.partes[0][0].x.antes ? `<br>En oferta, antes ${plata(g.partes[0][0].x.antes)}` : ''}</span>${g ? barra(g.total, mxT) : ''}</a>${n > 1 && g ? `<button class="txt" data-armar="${esc(l.id)}">Pasar esto al pedido</button>` : ''}</li>`;
   return `<section class="campo hero"><div class="w"><div>${pestanas('locales')}<h2>La ${minus(t)} con cheddar${n > 1 ? ` para ${n}` : ', local por local'}</h2><p class="dato" style="margin-top:8px">${vs.length ? mn === mx ? plata(mn) : `${plata(mn)} a ${plata(mx)}` : hoy.length ? 'Los abiertos no publican este precio' : 'Ahora no hay abiertos'}</p></div>
@@ -209,12 +215,34 @@ const vLocales = () => {
   <p class="nota">Precios de la carta de cada local, leídos el ${dia(D.leido)}, sin el envío. Las ofertas cambian seguido.${n > 1 ? ' Cuando una promo para varios sale menos, la cuenta la usa.' : ''}</p>
   ${dos.length ? `<section class="sec" id="dos"><h2>Si son dos, la promo</h2><ul class="lista loc">${dos.map(r => `<li${r === dos[0] ? ' class="min"' : ''}><div class="fila" style="align-items:center"><a class="ir" href="${aHoja(r.k)}" style="flex:1"><span class="fila"><b>${esc(r.p.nombre)}</b><span class="pre">${plata(r.x.precio)}</span></span><span class="mut">${esc(r.l.nombre)}, ${plata(r.x.precio / r.p.rinde.n)} cada burger${notaPago(r) ? '. ' + notaPago(r)[0].toUpperCase() + notaPago(r).slice(1) : ''}</span>${barra(r.x.precio / r.p.rinde.n, Math.max(...dos.map(y => y.x.precio / y.p.rinde.n)))}</a>${mas(r)}</div></li>`).join('')}</ul></section>` : ''}
   ${ofertas.length ? `<section class="sec" id="ofertas"><h2>Con precio rebajado</h2><div class="riel">${ofertas.sort((a, b) => hoyAbre(b.l) - hoyAbre(a.l)).map(r => `<a href="${aHoja(r.k)}">${dib(r.p, r.tipo, r.x.tam)}<b>${nomTam(r.p, r.x)}</b><span class="mut">${esc(r.l.nombre)}</span><br><s>${plata(r.x.antes)}</s><br><span class="pre">${plata(r.x.precio)}</span><br><span class="baja">${Math.round((1 - r.x.precio / r.x.antes) * 100)}% menos</span>${hoyAbre(r.l) ? '' : `<br><span class="mut">${r.l.vuelve && ahora().iso < r.l.vuelve ? `Vuelve el ${diaCorto(r.l.vuelve)}` : 'Hoy no abre'}</span>`}</a>`).join('')}</div></section>` : ''}
-  ${cuadroHoras()}
+  ${cuadroHoras(casas)}
   ${cc.length ? `<section class="sec"><h2>Lo último que cambió</h2>${cambios(cc)}<p class="nota"><a href="#fuentes">Todos los cambios y las fuentes</a></p></section>` : ''}
-  <section class="sec"><h2>Sin tomar pedidos por ahora</h2><ul class="lista loc dos">${D.locales.filter(l => l.pausado).map(l => `<li><a class="ir" href="#${esc(l.id)}"><h3 class="cl">${conLogo(l)}</h3><span class="mut">Tocá para ver el menú que se llegó a leer.</span></a></li>`).join('')}</ul></section>
-  <section class="sec"><h2>Encontrados, sin menú con precio</h2><p class="nota">Tocá uno para ver lo que se sabe.</p><ul class="lista pend dos">${D.pendientes.map(p => `<li><details><summary><b>${esc(p.nombre)}</b><span class="mut">Delivery: ${esc(minus(p.delivery))}</span></summary><p class="mut">Dirección: ${esc(p.direccion)}<br>Horario: ${esc(p.horario)}<br>Teléfono: ${esc(p.telefono)}<br>Menú y precios: ${SC}. ${esc(p.nota)}</p>${p.instagram ? `<a class="src" href="${esc(urlIg(p))}">Instagram: @${esc(p.instagram)}</a><br>` : ''}<a class="src" href="${esc(p.fuente.url)}">${esc(p.fuente.nombre)}, visto el ${dia(p.fuente.fecha)}</a></details></li>`).join('')}</ul></section></div>`;
+  <section class="sec"><h2>Sin tomar pedidos por ahora</h2><ul class="lista loc dos">${casas.filter(l => l.pausado).map(l => `<li><a class="ir" href="#${esc(l.id)}"><h3 class="cl">${conLogo(l)}</h3><span class="mut">Tocá para ver el menú que se llegó a leer.</span></a></li>`).join('')}</ul></section>
+  <section class="sec"><h2>Otros, sin precios cargados</h2><p class="nota">Tocá uno para ver lo que se sabe.</p>${listaPend(pend)}</section></div>`;
 };
+const listaPend = ps => `<ul class="lista pend dos">${ps.map(p => `<li><details><summary><b>${esc(p.nombre)}</b><span class="mut">Delivery: ${esc(minus(p.delivery))}</span></summary><p class="mut">Dirección: ${esc(p.direccion)}<br>Horario: ${esc(p.horario)}<br>Teléfono: ${esc(p.telefono)}<br>Menú y precios: ${SC}. ${esc(p.nota)}</p>${p.instagram ? `<a class="src" href="${esc(urlIg(p))}">Instagram: @${esc(p.instagram)}</a><br>` : ''}<a class="src" href="${esc(p.fuente.url)}">${esc(p.fuente.nombre)}, visto el ${dia(p.fuente.fecha)}</a></details></li>`).join('')}</ul>`;
 const cambios = cs => `<ul class="lista fu">${cs.map(c => `<li><span class="fila"><b>${esc(c.plato)}</b><span class="pre">${c.antes == null ? 'nuevo' : plata(c.antes)} a ${c.ahora == null ? 'sin precio' : plata(c.ahora)}</span></span><span class="fila mut"><span>${esc(c.local)}, ${dia(c.fecha)}</span>${c.antes != null && c.ahora != null ? `<span class="${c.ahora < c.antes ? 'baja' : 'sube'}">${c.nota ? esc(minus(c.nota)) : `${c.ahora < c.antes ? 'bajó' : 'subió'} ${plata(Math.abs(c.ahora - c.antes))}`}</span>` : ''}</span></li>`).join('')}</ul>`;
+
+/* ---------- Entrada: hamburguesa u otra cosa ---------- */
+const casa = () => ({burger: 'locales', otra: 'otra'})[st.antojo] || 'inicio';
+const deCarta = (nombre, detalle, tipo) => dib({nombre, detalle, precios: [{tam: 'Doble'}]}, tipo, 'Doble');
+const vInicio = () => `<section class="campo entrada"><div class="w"><h2>¿Qué comemos hoy?</h2><div class="elige">
+  <a href="#locales">${deCarta('', 'cheddar, panceta, lechuga', 'burger')}<b>Hamburguesa</b></a>
+  <a href="#otra"><span class="trio">${['empanada', 'pizza', 'sushi'].map(t => deCarta('', '', t)).join('')}</span><b>Otra cosa</b></a></div>
+  <p>Después podés cambiar cuando quieras, desde arriba.</p></div></section>`;
+/* ---------- Otra cosa: por rubro ---------- */
+const vOtra = () => {
+  const hay = t => activos().filter(l => vende(l, t)).length, tot = t => hay(t) + D.pendientes.filter(p => vende(p, t)).length, otros = activos().filter(l => Object.keys(OTRAS).some(t => vende(l, t)));
+  return `<section class="campo"><div class="w" style="padding-block:18px 22px">${pestanas('otra')}<h2>¿Qué tenés ganas de comer?</h2><div class="rubros">${Object.entries(OTRAS).map(([k, v]) => `<a href="#otra-${k}">${deCarta('', '', k)}<b>${v}</b><span class="mut">${tot(k)} ${tot(k) === 1 ? 'local' : 'locales'}${hay(k) ? '' : ', sin precios'}</span></a>`).join('')}</div></div></section><div class="w">${avisoDia()}${cuadroHoras(otros)}</div>`;
+};
+const vRubro = t => {
+  const con = activos().filter(l => vende(l, t)).map(l => { const ps = filas.filter(f => f.l === l && f.de === t && f.x.precio != null), solas = ps.filter(f => f.tipo === t); return {l, promo: !solas.length, de: Math.min(...(solas.length ? solas : ps).map(f => precio(f)))}; }).filter(x => isFinite(x.de)).filter(x => !st.abiertos || estado(x.l).abierto).sort((a, b) => hoyAbre(b.l) - hoyAbre(a.l) || a.promo - b.promo || a.de - b.de);
+  const pend = D.pendientes.filter(p => vende(p, t)), fs = filas.filter(f => f.de === t && f.x.precio != null && !f.l.pausado && (!st.abiertos || estado(f.l).abierto)), algo = activos().some(l => vende(l, t));
+  return `<section class="campo"><div class="w" style="padding-block:18px 16px">${pestanas('otra')}<a class="vol" href="#otra">Todas las comidas</a><h2>${OTRAS[t]}</h2></div></section>
+  <div class="w">${algo ? `<div class="chips" style="margin-top:12px"><button data-tog="abiertos" aria-pressed="${st.abiertos}">Abiertos ahora</button></div>${avisoDia()}${con.length ? `<ul class="lista loc">${con.map(({l, de, promo}) => `<li><a class="ir" href="#${esc(l.id)}"><span class="fila"><h3 class="cl">${conLogo(l)}</h3><span class="pre">desde ${plata(de)}</span></span><span class="mut">${estV(l)}. Demora${l.demora === SC ? ':' : ''} ${esc(l.demora)}.${promo ? '<br>Es precio de promo, por varias cosas juntas.' : ''}</span></a></li>`).join('')}</ul>` : `<div class="vacio"><p>Ahora no hay ninguno en horario.</p><button class="btn dos2" data-tog="abiertos">Ver todos</button></div>`}` : `<p class="aviso">Todavía no hay cartas con precios de este rubro. Abajo están los locales, con su Instagram.</p>`}
+  ${fs.length ? `<section class="sec"><h2>Por precio</h2>${lista(fs, 'menor')}</section>` : ''}
+  ${pend.length ? `<section class="sec"><h2>${algo ? 'Otros, sin precios cargados' : 'Locales'}</h2><p class="nota">Tocá uno para ver lo que se sabe.</p>${listaPend(pend)}</section>` : ''}</div>`;
+};
 
 /* ---------- Buscar y Comparar ---------- */
 const rangos = f => {
@@ -225,7 +253,7 @@ const rangos = f => {
 };
 const vBuscar = () => {
   const ps = plano(st.q).split(/\s+/).filter(Boolean).map(w => new RegExp(IGUAL[w] || w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))), va = t => ps.every(w => w.test(t));
-  const f = filas.filter(r => va(r.txt)), pend = D.pendientes.filter(p => va(plano(p.nombre + ' ' + p.nota))), pocos = pend.length < 3;
+  const f = filas.filter(r => va(r.txt)), pend = D.pendientes.filter(p => va(plano([p.nombre, p.nota, ...(p.hace || ['burger']).map(k => DE_TIPO[k] || OTRAS[k])].join(' ')))), pocos = pend.length < 3;
   const aviso = pocos ? pend.map(p => `<p class="aviso"><b>${esc(p.nombre)}</b> está en la lista, pero todavía sin menú con precio. ${esc(p.nota)}</p>`).join('') : `<p class="aviso">También coinciden, todavía sin menú con precio: ${pend.map(p => esc(p.nombre)).join(', ')}.</p>`;
   return `<div class="w sec"><h2>${f.length ? `${f.length} ${f.length === 1 ? 'precio' : 'precios'} para "${esc(st.q)}"` : `Nada con "${esc(st.q)}" en las cartas`}</h2><p class="mut" style="margin-top:6px">${f.length ? 'De menor a mayor, en todos los locales.' : 'Probá con un ingrediente (cheddar, huevo, veggie) o el nombre de un local.'}</p>${pocos ? aviso : ''}${f.length ? lista(f, 'menor', r => va(r.dePlato) ? 0 : 1) : ''}${pocos ? '' : aviso}</div>`;
 };
@@ -240,17 +268,18 @@ const vComparar = () => {
 /* ---------- Panel de locales ---------- */
 const tarjeta = l => `<li class="tarj"><div class="fila"><a class="ir" href="#${esc(l.id)}"><h3 class="cl">${conLogo(l)}</h3></a>${corazon(l)}</div><p class="mut">${l.pausado ? 'Sin tomar pedidos por ahora' : estV(l)}.</p><div class="btns"><a class="btn dos2" href="#${esc(l.id)}" aria-label="Ver menú de ${esc(l.nombre)}">Ver menú</a>${l.instagram ? `<a class="btn dos2" href="${esc(urlIg(l))}" aria-label="Instagram de ${esc(l.nombre)}">Instagram</a>` : '<span class="mut nada">Instagram: sin confirmar</span>'}</div></li>`;
 const vPanel = () => {
-  const fav = l => mio.loc.includes(l.id), ls = [...D.locales].sort((a, b) => fav(b) - fav(a) || !!a.pausado - !!b.pausado || estado(a).espera - estado(b).espera || a.nombre.localeCompare(b.nombre, 'es'));
+  const t = st.pTipo in {burger: 1, ...OTRAS} ? st.pTipo : '', va = x => !t || vende(x, t) || t === 'burger' && filas.some(f => f.l === x && f.p.rinde), pend = D.pendientes.filter(va), fav = l => mio.loc.includes(l.id), ls = D.locales.filter(va).sort((a, b) => fav(b) - fav(a) || !!a.pausado - !!b.pausado || estado(a).espera - estado(b).espera || a.nombre.localeCompare(b.nombre, 'es'));
   return `<section class="campo"><div class="w" style="padding-block:18px 22px">${pestanas('panel')}<h2>Panel de locales</h2><p style="margin-top:6px">Tocá el corazón para guardar tus favoritos: van primero.</p></div></section>
-  <div class="w"><ul class="lista panel">${ls.map(tarjeta).join('')}</ul>
-  <section class="sec"><h2>Sin menú con precio</h2><ul class="lista panel">${D.pendientes.map(p => `<li class="tarj"><h3>${esc(p.nombre)}</h3><p class="mut">Horario: ${esc(minus(p.horario))}.</p><div class="btns">${p.instagram ? `<a class="btn dos2" href="${esc(urlIg(p))}" aria-label="Instagram de ${esc(p.nombre)}">Instagram</a>` : '<span class="mut nada">Instagram: sin confirmar</span>'}</div></li>`).join('')}</ul></section></div>`;
+  <div class="w"><div class="chips" style="margin-top:12px" role="group" aria-label="Qué venden">${[['', 'Todos'], ['burger', 'Hamburguesas'], ...Object.entries(OTRAS)].map(([k, v]) => `<button data-set="pTipo" data-v="${k}" aria-pressed="${k === t}">${v}</button>`).join('')}</div>${ls.length ? `<ul class="lista panel">${ls.map(tarjeta).join('')}</ul>` : ''}
+  <section class="sec"${pend.length ? '' : ' hidden'}><h2>Sin precios cargados</h2><ul class="lista panel">${pend.map(p => `<li class="tarj"><h3>${esc(p.nombre)}</h3><p class="mut">Horario: ${esc(minus(p.horario))}.</p><div class="btns">${p.instagram ? `<a class="btn dos2" href="${esc(urlIg(p))}" aria-label="Instagram de ${esc(p.nombre)}">Instagram</a>` : '<span class="mut nada">Instagram: sin confirmar</span>'}</div></li>`).join('')}</ul></section></div>`;
 };
 
 /* ---------- Un local ---------- */
+const enCarta = l => /^Carta web/.test(l.fuente.nombre) ? 'Abrir su carta para pedir' : 'Ver en ' + esc(l.fuente.nombre.split(',')[0]);
 const vLocal = l => {
   const {iso} = ahora(), hoy = diaSem(iso), bs = burgers.filter(b => b.l === l), pr0 = bs.filter(b => mio.prob[b.k]).length;
-  return `<section class="campo hero"><div class="w" style="display:block"><a class="vol" href="#locales">Todos los locales</a><div class="fila" style="align-items:center"><h2 class="cl gr" style="font-size:clamp(32px,9vw,52px)">${conLogo(l)}</h2>${corazon(l)}</div><p style="margin:8px 0 0">${dir(l)}. ${estV(l)}.</p>
-  <div class="btns"><a class="btn" href="${esc(l.fuente.url)}">${l.fuente.porPlato ? 'Abrir su carta para pedir' : 'Ver en ' + esc(l.fuente.nombre.split(',')[0])}</a>${l.instagram && !/instagram\.com/.test(l.fuente.url) ? `<a class="btn dos2" href="${esc(urlIg(l))}">Instagram</a>` : ''}${l.direccion !== SC ? `<a class="btn dos2" href="${esc(mapa(l))}">Cómo llegar</a>` : ''}${l.telefono ? `<a class="btn dos2" href="tel:${esc(l.telefono.replace(/[^\d+]/g, ''))}">Llamar</a>` : ''}</div></div></section>
+  return `<section class="campo hero"><div class="w" style="display:block"><a class="vol" href="#panel">Todos los locales</a><div class="fila" style="align-items:center"><h2 class="cl gr" style="font-size:clamp(32px,9vw,52px)">${conLogo(l)}</h2>${corazon(l)}</div><p style="margin:8px 0 0">${dir(l)}. ${estV(l)}.</p>
+  <div class="btns"><a class="btn" href="${esc(l.fuente.url)}">${enCarta(l)}</a>${l.instagram && !/instagram\.com/.test(l.fuente.url) ? `<a class="btn dos2" href="${esc(urlIg(l))}">Instagram</a>` : ''}${l.direccion !== SC ? `<a class="btn dos2" href="${esc(mapa(l))}">Cómo llegar</a>` : ''}${l.telefono ? `<a class="btn dos2" href="tel:${esc(l.telefono.replace(/[^\d+]/g, ''))}">Llamar</a>` : ''}</div></div></section>
   <div class="w">${l.cartel && l.vuelve && iso < l.vuelve ? `<p class="aviso">${esc(l.cartel)} Visto el ${dia(l.fuente.fecha)}.</p>` : avisoDia()}<dl class="ficha"><div><dt>Cómo se pide</dt><dd>${esc(l.pedir)}</dd><dt>Entrega</dt><dd>${esc(l.entrega)}. Demora: ${esc(l.demora)}</dd>${l.instagram ? `<dt>Instagram</dt><dd><a href="${esc(urlIg(l))}">@${esc(l.instagram)}</a></dd>` : ''}<dt>Número de teléfono</dt><dd>${esc(l.telefono || (l.fuente.porPlato ? 'Sin confirmar, el botón está en su carta' : 'Sin confirmar'))}</dd>${l.contactoDe ? `<dt>${esc(l.contactoDe.dato)} según</dt><dd><a href="${esc(l.contactoDe.url)}">${esc(l.contactoDe.nombre)}</a></dd>` : ''}${l.notas.length ? `<dt>Para tener en cuenta</dt><dd>${l.notas.map(esc).join('<br>')}</dd>` : ''}${bs.length ? `<dt>Tu álbum</dt><dd>Probaste ${pr0} de ${bs.length} hamburguesas</dd>` : ''}</div>
   <div><dt>Horario publicado</dt><dd class="hs">${!l.horario ? '<span>Sin confirmar</span>' : [1, 2, 3, 4, 5, 6, 0].map(d => `<span class="${d === hoy ? 'hoy' : ''}">${DIAS[d]}</span><span class="${d === hoy ? 'hoy' : ''}">${[...l.horario[d]].sort((a, b) => aMin(a[0]) - aMin(b[0])).map(x => x.map(hora).join(' a ')).join(', ') || 'Cerrado'}</span>`).join('')}</dd></div></dl>
   <div class="chips">${l.menu.map((r, i) => `<button data-ir="r${i}">${esc(r.rubro)}</button>`).join('')}</div>
@@ -330,7 +359,7 @@ const vPedido = () => {
   ${c.ls.length > 1 ? `<p class="aviso">Hay platos de ${c.ls.length} locales: son ${c.ls.length} pedidos y ${c.ls.length} envíos.</p>` : ''}
   ${c.ls.map(o => `<section class="sec"><h2 class="cl">${conLogo(o.l)}</h2><p class="mut">${estV(o.l)}. Demora ${esc(o.l.demora)}.</p>${o.its.map(({it, f, sub}) => `<div class="it">${dib(f.p, f.tipo, f.x.tam)}<div><span class="fila"><a class="nom" href="${aHoja(f.k)}"><b>${nomTam(f.p, f.x)}</b></a><span class="pre">${plata(sub)}</span></span>${notaPago(f) || viejaPromo(f.p) ? `<p class="mut">${[notaPago(f) && 'Precio ' + notaPago(f) + '.', viejaPromo(f.p)].filter(Boolean).join(' ')}</p>` : ''}<div class="fila" style="align-items:center;margin-top:6px">${paso(it.cant, it.cant, `resta="${esc(it.k)}"`, `sumar="${esc(it.k)}" data-callado`, 0, 30)}<span class="mut">${it.cant > 1 ? plata(precio(f)) + ' c/u' : ''}</span></div>${G.length > 1 ? `<div class="gente" role="group" aria-label="De quién es">${G.map((g, i) => { const v = Math.min(it.de[g] || 0, it.cant); return `<button data-de="${esc(it.k)}" data-g="${i}" aria-pressed="${v > 0}">${esc(g)}${v && it.cant > 1 ? ' ' + v : ''}</button>`; }).join('')}</div>${(n => n ? `<p class="mut" style="margin-top:4px">${n === it.cant ? 'Entre todos' : `${n} sin dueño: va entre todos`}${it.cant > 1 && n === it.cant ? '. Tocá un nombre para sumarle uno' : ''}</p>` : '')(Math.max(0, it.cant - G.reduce((s, g) => s + Math.min(it.de[g] || 0, it.cant), 0)))}` : ''}</div></div>`).join('')}
   <div class="linea"><label>Envío<input id="envio-${esc(o.l.id)}" data-extra="envio" data-l="${esc(o.l.id)}" inputmode="numeric" maxlength="9" autocomplete="off" placeholder="$" value="${o.envio ? o.envio.toLocaleString('es-AR') : ''}"></label><label>Descuento %<input id="desc-${esc(o.l.id)}" data-extra="desc" data-l="${esc(o.l.id)}" inputmode="decimal" maxlength="5" autocomplete="off" placeholder="%" value="${o.pct ? o.pct.toLocaleString('es-AR') : ''}"></label></div>${o.l.descEfectivo && o.pct !== o.l.descEfectivo.pct ? `<button class="txt" data-efectivo="${esc(o.l.id)}" style="text-align:left">Pagamos en efectivo: probar con ${o.l.descEfectivo.pct}% menos</button><p class="nota" style="margin-top:0">Su carta lo ofrecía el ${dia(o.l.descEfectivo.visto)}. Confirmalo con el local.</p>` : ''}
-  ${o.its.some(({f}) => f.p.pago?.recargo) ? `<label class="tilde"><input type="checkbox" id="efectivo"${st.efectivo ? ' checked' : ''}>Pagamos en efectivo</label>` : ''}<div class="cuenta" data-vivo="t-${esc(o.l.id)}"><div class="t"><span>Total ${esc(o.l.nombre)}</span><span>${plata(o.total)}</span></div></div><div class="btns"><a class="btn dos2" href="${esc(o.l.fuente.url)}">${o.l.fuente.porPlato ? 'Abrir su carta para pedir' : 'Ver en ' + esc(o.l.fuente.nombre.split(',')[0])}</a><button class="btn dos2" data-hecho="${esc(o.l.id)}">Ya lo pedimos</button></div></section>`).join('')}
+  ${o.its.some(({f}) => f.p.pago?.recargo) ? `<label class="tilde"><input type="checkbox" id="efectivo"${st.efectivo ? ' checked' : ''}>Pagamos en efectivo</label>` : ''}<div class="cuenta" data-vivo="t-${esc(o.l.id)}"><div class="t"><span>Total ${esc(o.l.nombre)}</span><span>${plata(o.total)}</span></div></div><div class="btns"><a class="btn dos2" href="${esc(o.l.fuente.url)}">${enCarta(o.l)}</a><button class="btn dos2" data-hecho="${esc(o.l.id)}">Ya lo pedimos</button></div></section>`).join('')}
   ${c.faltan.length ? `<p class="aviso">${c.faltan.map(({it, f}) => f ? `${nomTam(f.p, f.x)}, de ${esc(f.l.nombre)}: ${esc(f.x.estado || SC)}.` : `${esc(it.n || 'Un plato que habías sumado')}: ya no está en la carta.`).join('<br>')} <button class="txt" data-sacarfaltan>Sacar del pedido</button></p>` : ''}
   ${c.ls.length ? `<section class="sec"><h2>Mandarlo al grupo</h2><div class="btns"><a class="btn" id="wa" href="https://wa.me/?text=${encodeURIComponent(textoPedido(c))}">WhatsApp</a><button class="btn dos2" data-copiar="pedido">Copiar</button></div><p class="nota">Es un texto para tus amigos: elegís vos a quién. El pedido al local se hace aparte, en su carta o como él indique.</p></section>` : ''}${c.ls.length ? `<section class="sec"><h2>Guardarlo en favoritos</h2><p>Queda en tu perfil para pedirlo de nuevo con un toque.</p><div class="linea"><input id="nomped" placeholder="Ej.: El de los viernes" aria-label="Nombre del pedido favorito" autocomplete="off" maxlength="40" enterkeyhint="done"><button class="btn" data-guardarped>Guardar</button></div></section>` : ''}<button class="txt" data-vaciar>Vaciar el pedido</button>${hist}</div>`;
 };
@@ -413,14 +442,16 @@ const repetir = its => {
 };
 
 /* ---------- navegación ---------- */
-const ruta = () => { const h = location.hash.slice(1) || 'locales', p = h.match(/^p-([a-z]+)-(\d+)$/); return p ? {plato: elPlato(p[1] + '/' + p[2]), local: p[1]} : {vista: h}; };
-const VISTAS = {locales: vLocales, comparar: vComparar, elegir: vElegir, pedido: vPedido, album: vAlbum, fuentes: vFuentes, panel: vPanel, perfil: vPerfil}, DENTRO_DE = {panel: 'locales', album: 'perfil'};
+const ruta = () => { const h = location.hash.slice(1) || casa(), p = h.match(/^p-([a-z]+)-(\d+)$/); return p ? {plato: elPlato(p[1] + '/' + p[2]), local: p[1]} : {vista: h}; };
+const VISTAS = {locales: vLocales, comparar: vComparar, elegir: vElegir, pedido: vPedido, album: vAlbum, fuentes: vFuentes, panel: vPanel, perfil: vPerfil, inicio: vInicio, otra: vOtra}, DENTRO_DE = {panel: 'locales', otra: 'locales', album: 'perfil'};
+for (const k in OTRAS) { VISTAS['otra-' + k] = () => vRubro(k); DENTRO_DE['otra-' + k] = 'locales'; }
 const pintar = () => {
   if (!D) return;
   const l = elLocal(vista), buscando = st.q.trim();
   m.innerHTML = buscando ? vBuscar() : l ? vLocal(l) : (VISTAS[vista] || vLocales)();
-  const t = l ? 'locales' : VISTAS[vista] ? vista : 'locales'; document.body.className = !buscando && (vista === 'locales' || !l && !VISTAS[vista]) ? '' : 'adentro';
-  $$('nav a').forEach(a => !buscando && a.hash === '#' + (DENTRO_DE[t] || t) ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  const t = l ? 'locales' : VISTAS[vista] ? vista : 'locales'; document.body.className = buscando ? 'adentro' : vista === 'inicio' ? 'inicio' : vista === 'locales' || vista === 'otra' || !l && !VISTAS[vista] ? '' : 'adentro';
+  $$('nav a').forEach((a, i) => { if (!i) a.setAttribute('href', '#' + casa()); }); // "Locales" vuelve a lo que se eligió: hamburguesas u otra cosa
+  $$('nav a').forEach((a, i) => !buscando && (i ? a.hash.slice(1) : 'locales') === (DENTRO_DE[t] || t) ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   const n = mio.items.reduce((s, i) => s + i.cant, 0); $('#cant').hidden = !n; $('#cant').textContent = n;
   if (hoja.open && ruta().plato) { const y = hoja.scrollTop; hoja.innerHTML = vHoja(ruta().plato); if (!tostada.hidden) hoja.append(tostada); hoja.scrollTop = y; }
 };
@@ -430,8 +461,9 @@ const rehacer = () => {
   for (const [id, v] of escrito) if ($('#' + id)) $('#' + id).value = v;
 };
 const ir = () => {
-  const r = ruta();
-  if ('plato' in r) { if (!r.plato) { location.hash = elLocal(r.local) ? r.local : 'locales'; return; } if (!m.dataset.lista) { vista = r.local; pintar(); m.dataset.lista = 1; } hoja.innerHTML = vHoja(r.plato); if (!hoja.open) hoja.showModal(); hoja.scrollTop = 0; $('.x', hoja).focus({preventScroll: true}); return; }
+  if (!location.hash) { location.replace('#' + casa()); return; }
+  const r = ruta(); if (r.vista === 'locales') st.antojo = 'burger'; else if (r.vista?.startsWith('otra')) st.antojo = 'otra'; guardar();
+  if ('plato' in r) { if (!r.plato) { location.replace('#' + (elLocal(r.local) ? r.local : casa())); return; } if (!m.dataset.lista) { vista = r.local; pintar(); m.dataset.lista = 1; } hoja.innerHTML = vHoja(r.plato); if (!hoja.open) hoja.showModal(); hoja.scrollTop = 0; $('.x', hoja).focus({preventScroll: true}); return; }
   if (hoja.open) { hoja.close(); document.body.append(tostada); }
   if (r.vista === vista && m.dataset.lista) { rehacer(); tocado = false; return; }
   if (m.dataset.lista) memo[vista] = {q: st.q, muestra, y: altura};
@@ -440,7 +472,7 @@ const ir = () => {
 };
 /* tocado: se llegó por un enlace de la app, no con el botón atrás. altura: dónde estaba la pantalla antes de cambiar */
 let tocado = false, altura = 0; const memo = {};
-addEventListener('scroll', () => { const h = location.hash.slice(1) || 'locales'; if (!hoja.open && h === vista) altura = scrollY; }, {passive: true});
+addEventListener('scroll', () => { const h = location.hash.slice(1); if (!hoja.open && h === vista) altura = scrollY; }, {passive: true});
 /* Suelta en el teléfono, cerrar es volver atrás. Adentro de Claude no, para no salirse de la página. */
 let enMarco = true; try { enMarco = self !== top; } catch (e) {}
 const cerrar = () => { if (propia && !enMarco) { propia = false; history.back(); setTimeout(() => { if (hoja.open) location.replace('#' + vista); }, 250); } else location.replace('#' + vista); };
@@ -470,7 +502,7 @@ document.addEventListener('click', e => {
     if (a.hash.startsWith('#p-')) { propia = !hoja.open; return; }
     propia = false; tocado = a.hash !== location.hash;
     if (hoja.open && a.hash !== '#' + vista) { e.preventDefault(); location.replace(a.hash); return; } // así atrás no vuelve a abrir la hoja
-    if (a.hash === location.hash || a.hash === '#' + vista && st.q) { st.q = q.value = ''; vista = a.hash.slice(1); pintar(); scrollTo(0, 0); } if (hoja.open && a.hash === '#' + vista) hoja.close(); return; }
+    if (a.hash === location.hash || a.hash === '#' + vista && st.q) { st.q = q.value = ''; vista = a.hash.slice(1); pintar(); scrollTo(0, 0); } if (hoja.open && a.hash === '#' + vista) { e.preventDefault(); cerrar(); } return; }
   const b = e.target.closest('button'); if (!b) { if (e.target === hoja) cerrar(); return; }
   const d = b.dataset, foco = s => $(s, hoja.open ? hoja : m)?.focus({preventScroll: true});
   if (CAMBIAN.some(k => k in d)) soltar();

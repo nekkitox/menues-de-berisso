@@ -1,7 +1,7 @@
 {
   "name": "Menúes de Berisso",
   "short_name": "Menúes",
-  "description": "Menúes y precios de las hamburgueserías de Berisso",
+  "description": "Menúes y precios de los deliverys de Berisso",
   "lang": "es-AR",
   "start_url": "./",
   "scope": "./",
