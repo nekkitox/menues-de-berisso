@@ -1,0 +1,997 @@
+{
+  "leido": "2026-12-30",
+  "locales": [
+    {
+      "id": "conos",
+      "nombre": "CONO'S",
+      "logo": "logos/conos.png",
+      "direccion": "Av. Montevideo y esquina 20",
+      "pedir": "Carta web, teléfono o WhatsApp",
+      "entrega": "Delivery y retiro",
+      "demora": "45 min",
+      "descEfectivo": {"pct": 10, "visto": "2026-12-28"},
+      "horario": [
+        [["19:30", "23:30"]],
+        [["11:00", "14:00"], ["19:30", "23:30"]],
+        [["11:00", "14:15"], ["19:30", "23:30"]],
+        [["11:30", "14:00"], ["19:30", "23:30"]],
+        [["11:00", "14:00"], ["19:30", "23:30"]],
+        [["11:00", "14:00"], ["19:30", "23:30"]],
+        [["11:30", "15:00"], ["19:30", "23:30"]]
+      ],
+      "notas": ["El 28/12 su carta ofrecía 10% de descuento en efectivo. El 30/12, leída con el local cerrado, no se veía: preguntá antes."],
+      "referencia": 10952,
+      "fuente": {"nombre": "Carta web del local", "url": "https://conos.restosimple.com/", "fecha": "2026-12-30", "porPlato": true},
+      "menu": [
+        {
+          "rubro": "Promos",
+          "tipo": "promo",
+          "platos": [
+            {"id": 8448, "nombre": "Promo 1: Provo Doble x2 + cerveza Alvignano", "detalle": "Dos hamburguesas Provo dobles + papas fritas + cerveza", "precios": [{"precio": 26000}], "rinde": {"n": 2, "tam": "Doble"}},
+            {"id": 8452, "nombre": "Promo 4: Cheddar Simple x2 + gaseosa", "detalle": "Dos hamburguesas Cheddar simples: cheddar, panceta y ketchup, con papas fritas + gaseosa 1.5 lts", "precios": [{"precio": 24000}], "rinde": {"n": 2, "tam": "Simple", "cheddar": true}},
+            {"id": 8451, "nombre": "Promo 2: Cheddar Doble x2", "detalle": "Dos hamburguesas Cheddar dobles: cheddar, panceta y ketchup, con papas fritas", "precios": [{"precio": 22000}], "rinde": {"n": 2, "tam": "Doble", "cheddar": true}},
+            {"id": 8453, "nombre": "Promo 3: Cheddar Triple x2", "detalle": "Dos hamburguesas Cheddar triples: cheddar, panceta y ketchup, con papas fritas", "precios": [{"precio": 25500}], "rinde": {"n": 2, "tam": "Triple", "cheddar": true}}
+          ]
+        },
+        {
+          "rubro": "Burgers",
+          "tipo": "burger",
+          "platos": [
+            {"id": 8449, "nombre": "Big Conos", "detalle": "2 medallones de carne, cheddar, pepinos, lechuga, cebolla y salsa Big. Con papas fritas. Cada medallón 120 grs", "precios": [{"tam": "Doble", "precio": 13500}], "papas": true},
+            {"id": 8440, "nombre": "Clásica", "detalle": "Lechuga, tomate, queso, jamón y huevo. Con papas. Cada medallón 120 grs", "precios": [{"tam": "Simple", "precio": 11500}, {"tam": "Doble", "precio": 13500}, {"tam": "Triple", "precio": 15500}], "papas": true},
+            {"id": 22425, "nombre": "Doble cuarto de libra", "detalle": "2 medallones de carne, doble cheddar, cebolla brunoise y ketchup americano. Con papas fritas", "precios": [{"tam": "Doble", "precio": 13500}], "papas": true},
+            {"id": 8441, "nombre": "Cheddar", "detalle": "Cheddar, panceta, pepinos y ketchup de la casa. Con papas. Cada medallón 120 grs", "precios": [{"tam": "Simple", "precio": 11500}, {"tam": "Doble", "precio": 13500}, {"tam": "Triple", "precio": 15500}], "papas": true},
+            {"id": 8450, "nombre": "Tasty", "detalle": "2 medallones de carne, cheddar, lechuga, tomate y salsa tasty. Con papas fritas. Cada medallón 120 grs", "precios": [{"tam": "Doble", "precio": 13500}], "papas": true},
+            {"id": 8442, "nombre": "Crispy", "detalle": "Cebolla crispy, panceta, pepino y muzzarella. Con papas. Cada medallón 120 grs", "precios": [{"tam": "Simple", "precio": 11500}, {"tam": "Doble", "precio": 13500}, {"tam": "Triple", "precio": 15500}], "papas": true},
+            {"id": 8443, "nombre": "Provo", "detalle": "Provoleta, tomate, pesto de albahaca y cebolla caramelizada. Con papas. Cada medallón 120 grs", "precios": [{"tam": "Simple", "precio": 11500}, {"tam": "Doble", "precio": 13500}, {"tam": "Triple", "precio": 15500}], "papas": true},
+            {"id": 8444, "nombre": "La de Eze", "detalle": "Jamón, queso dambo, huevo y morrón asado. Con papas. Cada medallón 120 grs", "precios": [{"tam": "Simple", "precio": 11500}, {"tam": "Doble", "precio": 13500}, {"tam": "Triple", "precio": 15500}], "papas": true},
+            {"id": 8445, "nombre": "3x4", "detalle": "Triple carne, cheddar, muzza, provoleta, roquefort. Con papas. Cada medallón 120 grs", "precios": [{"tam": "Triple", "precio": 16500}], "papas": true},
+            {"id": 10951, "nombre": "Burger solo carne", "detalle": "", "precios": [{"tam": "Simple", "precio": 10800}, {"tam": "Doble", "precio": 13000}, {"tam": "Triple", "precio": 15000}]},
+            {"id": 10952, "nombre": "Solo carne y cheddar", "detalle": "", "precios": [{"tam": "Simple", "precio": 11500}, {"tam": "Doble", "precio": 13500}, {"tam": "Triple", "precio": 15500}]}
+          ]
+        },
+        {
+          "rubro": "Papas fritas",
+          "tipo": "papas",
+          "platos": [
+            {"id": 19031, "nombre": "Aros de cebolla", "detalle": "Con papas fritas", "precios": [{"precio": 12500}]},
+            {"id": 18129, "nombre": "Nuggets", "detalle": "Con papas fritas", "precios": [{"precio": 13000}], "tipo": "pollo"},
+            {"id": 8436, "nombre": "Papas clásicas", "detalle": "Papas fritas clásicas", "precios": [{"precio": 13500}]},
+            {"id": 8437, "nombre": "Papas cheddar, panceta y verdeo", "detalle": "Cheddar, panceta y verdeo", "precios": [{"precio": 15500}]},
+            {"id": 8439, "nombre": "Papas huevo", "detalle": "Dos huevos a la plancha, verdeo", "precios": [{"precio": 15500}]}
+          ]
+        },
+        {
+          "rubro": "Bebidas",
+          "tipo": "bebida",
+          "platos": [
+            {"id": 22582, "nombre": "Agua tónica Schweppes 354 ml", "detalle": "", "precios": [{"precio": 2500}]},
+            {"id": 24212, "nombre": "Aquarius manzana 500 ml", "detalle": "", "precios": [{"precio": 2500}]},
+            {"id": 24214, "nombre": "Aquarius naranja 500 ml", "detalle": "", "precios": [{"precio": 2500}]},
+            {"id": 24213, "nombre": "Aquarius pomelo 500 ml", "detalle": "", "precios": [{"precio": 2500}]},
+            {"id": 25461, "nombre": "Cepita frutilla mango 1 L", "detalle": "", "precios": [{"precio": 4500}]},
+            {"id": 24063, "nombre": "Cepita manzana roja 1 L", "detalle": "", "precios": [{"precio": 4500}]},
+            {"id": 21349, "nombre": "Cepita naranja 1 L", "detalle": "", "precios": [{"precio": 4500}]},
+            {"id": 21637, "nombre": "Charlas de Café, Robust Porter", "detalle": "Cerveza Bullying Beer, estilo negra con notas de chocolate y café", "precios": [{"precio": 5000}]},
+            {"id": 8455, "nombre": "Coca Cola 1.5 L", "detalle": "", "precios": [{"precio": 5000}]},
+            {"id": 27407, "nombre": "Coca Cola Zero 1.5 L", "detalle": "", "precios": [{"precio": 5000}]},
+            {"id": 18082, "nombre": "Coca Cola Zero lata 354 ml", "detalle": "", "precios": [{"precio": 2500}]},
+            {"id": 20237, "nombre": "Crazy IPA, Doble IPA", "detalle": "Cerveza Bullying Beer", "precios": [{"precio": 5000}]},
+            {"id": 22055, "nombre": "David EPA, English Pale Ale", "detalle": "Cerveza Bullying Beer, estilo rubia", "precios": [{"precio": 5000}]},
+            {"id": 21638, "nombre": "Extrañas Cosas, Irish Red", "detalle": "Cerveza Bullying Beer, estilo roja", "precios": [{"precio": 5000}]},
+            {"id": 20030, "nombre": "Hoppy Golden", "detalle": "Cerveza Bullying Beer, estilo rubia pálida", "precios": [{"precio": 5000}]},
+            {"id": 22806, "nombre": "Jaque al Rey, Imperial Stout", "detalle": "Con coco tostado, vainilla de Madagascar y canela", "precios": [{"precio": 5000}]},
+            {"id": 20031, "nombre": "Loly Pop, Helles Munich", "detalle": "Cerveza Bullying Beer, estilo rubia", "precios": [{"precio": 4000}]},
+            {"id": 19807, "nombre": "Schweppes Zero 354 ml", "detalle": "", "precios": [{"precio": 2500}]},
+            {"id": 21353, "nombre": "Sprite Zero 354 ml", "detalle": "", "precios": [{"precio": 2500}]},
+            {"id": 20035, "nombre": "Vienna, Amber Lager", "detalle": "Cerveza Bullying Beer, estilo roja", "precios": [{"precio": 5000}]},
+            {"id": 8456, "nombre": "Sprite 1.5 L", "detalle": "", "precios": [{"precio": 5000}]},
+            {"id": 8597, "nombre": "Birra artesanal Alvignano 1 L", "detalle": "Golden, Irish Red o American IPA", "precios": [{"precio": 7000}]},
+            {"id": 8672, "nombre": "Fanta 1.5 L", "detalle": "", "precios": [{"precio": 5000}]},
+            {"id": 17780, "nombre": "Coca Cola lata 354 ml", "detalle": "", "precios": [{"precio": 2500}]},
+            {"id": 17781, "nombre": "Sprite lata 354 ml", "detalle": "", "precios": [{"precio": 2500}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carneychapa",
+      "nombre": "Carne y Chapa",
+      "logo": "logos/carneychapa.png",
+      "instagram": "carneychapa.cocina",
+      "direccion": "sin confirmar",
+      "pedir": "Carta web, teléfono o WhatsApp",
+      "entrega": "Delivery (la carta no muestra retiro)",
+      "demora": "50 min",
+      "vuelve": "2027-01-02",
+      "cartel": "Su carta avisa: Volvemos Sábado 2 de Enero.",
+      "horario": [
+        [["19:30", "23:00"]],
+        [["12:00", "15:00"], ["19:30", "23:00"]],
+        [["12:00", "15:00"], ["19:30", "23:00"]],
+        [],
+        [["12:00", "15:00"], ["19:30", "23:00"]],
+        [["12:00", "15:00"], ["19:30", "23:00"]],
+        [["12:00", "15:00"], ["19:30", "23:00"]]
+      ],
+      "notas": [
+        "Las ofertas cambian de un día para otro: el 28/12 era La Posta doble, el 30/12 la Cheeseburger doble.",
+        "Solo envía dentro de la zona del mapa de su carta."
+      ],
+      "referencia": 10361,
+      "fuente": {"nombre": "Carta web del local", "url": "https://carneychapa.restosimple.com/", "fecha": "2026-12-30", "porPlato": true},
+      "menu": [
+        {
+          "rubro": "Hamburguesas",
+          "tipo": "burger",
+          "platos": [
+            {"id": 10359, "nombre": "Criminal", "detalle": "Pan de papa, medallón smasheado, cheddar x2, bacon y huevo. Va con papas", "precios": [{"tam": "Simple", "precio": 13290}, {"tam": "Doble", "precio": 15990}, {"tam": "Triple", "precio": 18990}], "papas": true},
+            {"id": 21052, "nombre": "La Posta", "detalle": "Pan de papa, medallón smasheado, cheddar x2, bacon y salsa tasty. Va con papas", "precios": [{"tam": "Simple", "precio": 13290}, {"tam": "Doble", "precio": 15990}, {"tam": "Triple", "precio": 18990}], "papas": true},
+            {"id": 10361, "nombre": "Cheeseburger", "detalle": "Pan de papa, medallón smasheado, doble cheddar. Va con papas", "precios": [{"tam": "Simple", "precio": 12390}, {"tam": "Doble", "precio": 12990, "antes": 14690}, {"tam": "Triple", "precio": 17690}], "papas": true},
+            {"id": 10360, "nombre": "BBQ Smoked", "detalle": "Pan de papa, medallón smasheado, cheddar, bacon y bbq ahumada. Va con papas", "precios": [{"tam": "Simple", "precio": 12900}, {"tam": "Doble", "precio": 15590}, {"tam": "Triple", "precio": 17990}], "papas": true},
+            {"id": 10363, "nombre": "Tasty Suprema", "detalle": "Pan de papa, medallón smasheado, salsa tasty, lechuga, tomate, cheddar y bacon. Va con papas", "precios": [{"tam": "Simple", "precio": 12900}, {"tam": "Doble", "precio": 15590}, {"tam": "Triple", "precio": 17990}], "papas": true},
+            {"id": 10365, "nombre": "Crispy Krush", "detalle": "Pan de papa, medallón smasheado, cheddar, cebolla crispy y alioli. Va con papas", "precios": [{"tam": "Simple", "precio": 12900}, {"tam": "Doble", "precio": 15590}, {"tam": "Triple", "precio": 17990}], "papas": true},
+            {"id": 10362, "nombre": "La Criolla", "detalle": "Pan de papa, medallón smasheado, provoleta, queso danbo, lechuga, cebolla salteada y salsa criolla. Va con papas", "precios": [{"tam": "Simple", "precio": 12900}, {"tam": "Doble", "precio": 15590}, {"tam": "Triple", "precio": 17990}], "papas": true},
+            {"id": 10364, "nombre": "Pollo Crunch BBQ", "detalle": "Pan de papa, medallón de pollo crispy, bbq, cebolla caramelizada, cheddar y bacon. Va con papas", "precios": [{"precio": 13490}], "papas": true},
+            {"id": 10366, "nombre": "Green Quinoa", "detalle": "Pan de papa, medallón de quinoa y provenzal, alioli, berenjenas en escabeche, lechuga y queso danbo. Va con papas", "precios": [{"tam": "Simple", "precio": 13490}, {"tam": "Doble", "precio": 14190}], "papas": true}
+          ]
+        },
+        {
+          "rubro": "Sánguches y wraps",
+          "tipo": "sanguche",
+          "platos": [
+            {"id": 10349, "nombre": "Lomito completo", "detalle": "Pan lomito, mayonesa, lechuga, tomate, carne, jamón, queso y huevo. Va con papas", "precios": [{"precio": 9990}]},
+            {"id": 10351, "nombre": "Sloopy Joe", "detalle": "Pan pbt, ternera braseada, bbq, cebolla caramelizada, queso danbo, provolone, muzzarella y parmesano fundidos. Va con papas", "precios": [{"precio": 12990}]},
+            {"id": 10350, "nombre": "Strips Cheese", "detalle": "Pan pbt, ternera braseada, cebollitas salteadas, queso cheddar, parmesano y provolone fundidos. Va con papas", "precios": [{"precio": 12990}]},
+            {"id": 10354, "nombre": "Wrap Crispy", "detalle": "Tortilla de trigo, pollo crispy, salsa césar, lechuga, cheddar, bacon picado y crutones. Con papas", "precios": [{"precio": 11290}]},
+            {"id": 10352, "nombre": "Bondiolita BBQ Melt", "detalle": "Pan de queso, bondiola braseada, bbq ahumada, cebolla crispy y cheddar. Va con papas", "precios": [{"precio": 11590}]},
+            {"id": 10355, "nombre": "Wrap César", "detalle": "Tortilla de trigo, pechuga grillada, salsa césar, lechuga, tomate, queso en hebras y crutones. Va con papas", "precios": [{"precio": 11290}]},
+            {"id": 10431, "nombre": "American Mila", "detalle": "Pan pbt, barbacoa, milanesa (carne o pollo), cheddar y bacon. Va con papas", "precios": [{"tam": "Milanesa pollo", "precio": 12690}, {"tam": "Milanesa carne", "precio": 12690}]},
+            {"id": 10356, "nombre": "Tostado XL jamón y queso", "detalle": "Pan, jamón y queso", "precios": [{"precio": 7290}]},
+            {"id": 10357, "nombre": "Tostado XL jamón y cheddar", "detalle": "Pan, jamón y cheddar", "precios": [{"precio": 7290}]}
+          ]
+        },
+        {
+          "rubro": "Pollo frito y papas",
+          "tipo": "pollo",
+          "platos": [
+            {"id": 10343, "nombre": "Pollo frito XL", "detalle": "10 tiras de pollo rebozadas en cereales, papas fritas y 2 salsas a elección", "precios": [{"precio": 16390}]},
+            {"id": 10342, "nombre": "Pollo frito", "detalle": "6 tiras de pollo rebozadas en cereales, papas fritas y 1 salsa a elección", "precios": [{"precio": 11990}]},
+            {"id": 10348, "nombre": "Nuggets", "detalle": "Nuggets de pollo, papas fritas y 1 salsita a elección", "precios": [{"tam": "6 nuggets", "precio": 8490}, {"tam": "10 nuggets", "precio": 11690}, {"tam": "15 nuggets", "precio": 14790}, {"tam": "20 nuggets", "precio": 17990}]},
+            {"id": 10346, "nombre": "Papas Dallas", "detalle": "Papas fritas, ternera desmenuzada, cheddar fundido, huevos a la chapa y chimi ahumado. Para compartir", "precios": [{"precio": 12290}], "tipo": "papas"},
+            {"id": 10347, "nombre": "Papas Crispy", "detalle": "Papas fritas, cubos de pollo crispy, cheddar fundido, panceta crocante y verdeo. Para compartir", "precios": [{"precio": 12290}], "tipo": "papas"},
+            {"id": 10345, "nombre": "Papas bacon cheddar", "detalle": "Papas fritas con cheddar fundido, lluvia de panceta crocante y verdeo. Para compartir", "precios": [{"precio": 12290}], "tipo": "papas"},
+            {"id": 10344, "nombre": "Papas CyC", "detalle": "Papas crujientes. Para compartir", "precios": [{"precio": 9990}], "tipo": "papas"}
+          ]
+        },
+        {
+          "rubro": "Ensaladas",
+          "tipo": "ensalada",
+          "platos": [
+            {"id": 10340, "nombre": "Ensalada crispy césar", "detalle": "Mix de verdes, croutones, queso en hebras, pollo crispy, panceta crocante y aderezo césar", "precios": [{"precio": 9990}]},
+            {"id": 10339, "nombre": "Ensalada césar", "detalle": "Mix de verdes, croutones, queso en hebras, pechuguita a la chapa, huevo y aderezo césar", "precios": [{"precio": 9990}]}
+          ]
+        },
+        {
+          "rubro": "Bebidas",
+          "tipo": "bebida",
+          "platos": [
+            {"id": 10323, "nombre": "Coca Cola 500 ml", "detalle": "", "precios": [{"precio": 3700}]},
+            {"id": 10324, "nombre": "Coca Cola 2.25", "detalle": "", "precios": [{"precio": 6990}]},
+            {"id": 10325, "nombre": "Sprite 500 ml", "detalle": "", "precios": [{"precio": 3700}]},
+            {"id": 10326, "nombre": "Sprite 2.25", "detalle": "", "precios": [{"precio": 6990}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burguesita",
+      "nombre": "La Burguesita",
+      "logo": "logos/burguesita.png",
+      "instagram": "laburguesitabsso",
+      "direccion": "Calle 11 N° 2925",
+      "telefono": "+54 9 221 364-9554",
+      "contactoDe": {"dato": "Dirección y teléfono", "nombre": "Restaurant Guru, ficha del 12/11/2026", "url": "https://restaurantguru.com/La-Burguesita-Berisso-Berisso", "fecha": "2026-12-28"},
+      "pedir": "Carta web o WhatsApp",
+      "entrega": "Delivery y retiro",
+      "demora": "45 min",
+      "horario": [[["19:00", "23:30"]], [["19:00", "23:30"]], [], [["19:00", "23:30"]], [["19:00", "23:30"]], [], [["19:00", "23:00"]]],
+      "notas": ["La carta no dice si las hamburguesas vienen con papas."],
+      "referencia": 8693,
+      "fuente": {"nombre": "Carta web del local", "url": "https://burguesita.restosimple.com/", "fecha": "2026-12-30", "porPlato": true},
+      "menu": [
+        {
+          "rubro": "Promociones",
+          "tipo": "promo",
+          "platos": [
+            {"id": 9735, "nombre": "Dos bacon doble", "detalle": "Medallón de carne 120gr, cheddar, bacon, cebolla morada, salsa americana + papas fritas", "precios": [{"precio": 29800, "antes": 32000}], "rinde": {"n": 2, "tam": "Doble", "cheddar": true}},
+            {"id": 9734, "nombre": "Muzza + jamón y morrón", "detalle": "Una pizza muzza + una de jamón y morrón", "precios": [{"precio": 30500, "antes": 33600}]},
+            {"id": 22548, "nombre": "Docena de empanadas", "detalle": "3 de jamón y queso, 3 de pollo, 3 de carne, 3 de humita", "precios": [{"precio": 28000, "antes": 36000}]},
+            {"id": 13520, "nombre": "Dos bacon triples con papas", "detalle": "2 bacon triples con papas + papas fritas", "precios": [{"precio": 35000, "antes": 38000}], "rinde": {"n": 2, "tam": "Triple", "cheddar": true}}
+          ]
+        },
+        {
+          "rubro": "Hamburguesas",
+          "tipo": "burger",
+          "platos": [
+            {"id": 8700, "nombre": "Simple", "detalle": "Medallón de carne 120gr", "precios": [{"tam": "Simple", "precio": 11000}]},
+            {"id": 8693, "nombre": "Cheese Burger", "detalle": "Medallón de carne 120gr, cheddar", "precios": [{"tam": "Simple", "precio": 11800}, {"tam": "Doble", "precio": 14800}, {"tam": "Triple", "precio": 17800}]},
+            {"id": 8694, "nombre": "La Burguesita", "detalle": "Medallón de carne 180gr, lechuga, tomate, cheddar, bacon, cebolla morada, huevo, salsa americana", "precios": [{"tam": "Simple", "precio": 15000}, {"tam": "Doble", "precio": 18000}, {"tam": "Triple", "precio": 21000}]},
+            {"id": 8695, "nombre": "Bacon", "detalle": "Medallón de carne 120gr, cheddar, bacon, cebolla morada, salsa americana", "precios": [{"tam": "Simple", "precio": 13000}, {"tam": "Doble", "precio": 16000}, {"tam": "Triple", "precio": 19000}]},
+            {"id": 8696, "nombre": "Oklahoma", "detalle": "Medallón de carne 120gr, cheddar, cebolla, pepinillos, mostaza", "precios": [{"tam": "Simple", "precio": 12500}, {"tam": "Doble", "precio": 15500}, {"tam": "Triple", "precio": 18500}]},
+            {"id": 8697, "nombre": "Vegetariana", "detalle": "Medallón veggie, lechuga, tomate, cheddar, cebolla morada, huevo, salsa Burguesita", "precios": [{"precio": 13500}]},
+            {"id": 8698, "nombre": "Americana", "detalle": "Medallón de carne 120gr, cheddar, salsa americana, lechuga, tomate, cebolla", "precios": [{"tam": "Simple", "precio": 13000}, {"tam": "Doble", "precio": 16000}, {"tam": "Triple", "precio": 19000}]},
+            {"id": 8699, "nombre": "Crispy", "detalle": "Medallón de carne 120gr, queso dambo, queso azul, cebolla crispy, salsa aioli", "precios": [{"tam": "Simple", "precio": 13500}, {"tam": "Doble", "precio": 16500}, {"tam": "Triple", "precio": 19500}]},
+            {"id": 15079, "nombre": "Cuarto de Libra", "detalle": "Medallón de carne 120gr, cheddar, pepinillos, cebolla morada, mostaza, ketchup", "precios": [{"tam": "Simple", "precio": 13500}, {"tam": "Doble", "precio": 16500}, {"tam": "Triple", "precio": 19500}]},
+            {"id": 15080, "nombre": "Whopper", "detalle": "Medallón de carne 120gr, cheddar, lechuga, tomate, cebolla morada, pepinillos, mayonesa y ketchup", "precios": [{"tam": "Simple", "precio": 13500}, {"tam": "Doble", "precio": 16500}, {"tam": "Triple", "precio": 18000}]}
+          ]
+        },
+        {
+          "rubro": "Empanadas",
+          "tipo": "empanada",
+          "platos": [
+            {"id": 8684, "nombre": "Empanada de carne", "detalle": "", "precios": [{"precio": 3000}]},
+            {"id": 8685, "nombre": "Empanada de pollo", "detalle": "", "precios": [{"precio": 3000}]},
+            {"id": 8687, "nombre": "Empanada de jamón y queso", "detalle": "", "precios": [{"precio": 3000}]},
+            {"id": 8689, "nombre": "Empanada de super roquefort", "detalle": "Jamón, queso, muzzarella, nueces", "precios": [{"precio": 3000}]},
+            {"id": 8686, "nombre": "Empanada de humita", "detalle": "", "precios": [{"precio": 3000}]},
+            {"id": 8688, "nombre": "Empanada de roquefort", "detalle": "", "precios": [{"precio": 3000}]},
+            {"id": 10526, "nombre": "Empanada de verdura", "detalle": "Acelga", "precios": [{"precio": 3000}]},
+            {"id": 10728, "nombre": "Empanada de pollo y verdeo", "detalle": "Pollo con crema de verdeo", "precios": [{"precio": 3000}]},
+            {"id": 10730, "nombre": "Empanada de cebolla y muzzarella", "detalle": "", "precios": [{"precio": 3000}]}
+          ]
+        },
+        {
+          "rubro": "Pizzas",
+          "tipo": "pizza",
+          "platos": [
+            {"id": 8682, "nombre": "Pizza roquefort", "detalle": "Salsa de tomate, muzzarella, roquefort", "precios": [{"precio": 18000}]},
+            {"id": 25467, "nombre": "Pizza individual 4 quesos", "detalle": "", "precios": [{"precio": 11700}]},
+            {"id": 25462, "nombre": "Pizza individual de calabresa", "detalle": "", "precios": [{"precio": 10800}]},
+            {"id": 25463, "nombre": "Pizza individual de jamón y morrón", "detalle": "", "precios": [{"precio": 11800}]},
+            {"id": 25468, "nombre": "Pizza individual de verdura", "detalle": "", "precios": [{"precio": 11700}]},
+            {"id": 25464, "nombre": "Pizza individual muzzarella", "detalle": "", "precios": [{"precio": 9600}]},
+            {"id": 25466, "nombre": "Pizza individual primavera", "detalle": "", "precios": [{"precio": 11700}]},
+            {"id": 25465, "nombre": "Pizza individual roquefort", "detalle": "", "precios": [{"precio": 10800}]}
+          ]
+        },
+        {
+          "rubro": "Acompañamientos",
+          "tipo": "papas",
+          "platos": [{"id": 8701, "nombre": "Porción de papas fritas", "detalle": "", "precios": [{"precio": 15000}]}]
+        }
+      ]
+    },
+    {
+      "id": "soul",
+      "nombre": "SOUL",
+      "logo": "logos/soul.png",
+      "instagram": "soulkitchenberisso",
+      "direccion": "25 e/ 166 y 167, 4430",
+      "pedir": "Carta web, teléfono o WhatsApp",
+      "entrega": "Delivery y retiro",
+      "demora": "50 min",
+      "vuelve": "2027-01-02",
+      "cartel": "Su carta avisa: Volvemos Sábado 2 de Enero.",
+      "horario": [
+        [["19:30", "23:00"]],
+        [["12:00", "15:00"], ["19:30", "23:00"]],
+        [["12:00", "15:00"], ["19:30", "23:00"]],
+        [],
+        [["12:00", "15:00"], ["19:30", "23:00"]],
+        [["12:00", "15:00"], ["19:30", "23:00"]],
+        [["12:00", "15:00"], ["19:30", "23:00"]]
+      ],
+      "notas": [],
+      "referencia": 10057,
+      "fuente": {"nombre": "Carta web del local", "url": "https://soulkitchen.restosimple.com/", "fecha": "2026-12-30", "porPlato": true},
+      "menu": [
+        {
+          "rubro": "Milanesas",
+          "tipo": "mila",
+          "platos": [
+            {"id": 10070, "nombre": "Napolitana", "detalle": "Salsa, muzzarella, jamón y tomate. Viene con papas fritas", "precios": [{"tam": "Individual pollo", "precio": 12990}, {"tam": "Individual carne", "precio": 14390}, {"tam": "Para compartir pollo", "precio": 29590}, {"tam": "Para compartir carne", "precio": 30990}]},
+            {"id": 10073, "nombre": "De la casa", "detalle": "Muzzarella, colchón de papas, cheddar, bacon picado y verdeo. Viene con papas fritas", "precios": [{"tam": "Individual pollo", "precio": 12990}, {"tam": "Individual carne", "precio": 14490}, {"tam": "Para compartir pollo", "precio": 29590}, {"tam": "Para compartir carne", "precio": 30990}]},
+            {"id": 10120, "nombre": "Clásica", "detalle": "Milanesa de carne o pollo. Viene con papas fritas", "precios": [{"tam": "Individual pollo", "precio": 11890}, {"tam": "Individual carne", "precio": 13890}, {"tam": "Para compartir pollo", "precio": 26990}, {"tam": "Para compartir carne", "precio": 28990}]},
+            {"id": 10072, "nombre": "Barbacoa", "detalle": "Bbq, cebolla caramelizada, cheddar, bacon picado y verdeo. Viene con papas fritas", "precios": [{"tam": "Individual pollo", "precio": 12890}, {"tam": "Individual carne", "precio": 13990}, {"tam": "Para compartir pollo", "precio": 28890}, {"tam": "Para compartir carne", "precio": 30890}]},
+            {"id": 10071, "nombre": "A caballo", "detalle": "Salsa, muzzarella, colchón de papas y huevos fritos. Viene con papas fritas", "precios": [{"tam": "Individual pollo", "precio": 12990}, {"tam": "Individual carne", "precio": 13990}, {"tam": "Para compartir pollo", "precio": 28590}, {"tam": "Para compartir carne", "precio": 30990}]},
+            {"id": 10074, "nombre": "Suprema", "detalle": "Muzzarella, bacon en fetas y huevos fritos. Viene con papas fritas", "precios": [{"tam": "Individual pollo", "precio": 12990}, {"tam": "Individual carne", "precio": 13990}, {"tam": "Para compartir pollo", "precio": 28990}, {"tam": "Para compartir carne", "precio": 30990}]}
+          ]
+        },
+        {
+          "rubro": "Hamburguesas",
+          "tipo": "burger",
+          "platos": [
+            {"id": 10051, "nombre": "Bacon Cheddar", "detalle": "Pan de queso, cheddar x2 y bacon. Viene con papas fritas", "precios": [{"tam": "Simple", "precio": 13590}, {"tam": "Doble", "precio": 16590}, {"tam": "Triple", "precio": 19590}], "papas": true},
+            {"id": 10053, "nombre": "Crispy Bacon", "detalle": "Pan brioche, salsa mil islas, cheddar x2, bacon y cebolla crispy. Viene con papas fritas", "precios": [{"tam": "Simple", "precio": 13590}, {"tam": "Doble", "precio": 16590}, {"tam": "Triple", "precio": 19590}], "papas": true},
+            {"id": 10052, "nombre": "Big Soul", "detalle": "Pan de queso, bbq, cheddar, bacon, cebolla caramelizada y pepinos agridulces. Viene con papas fritas", "precios": [{"tam": "Simple", "precio": 13590}, {"tam": "Doble", "precio": 16590}, {"tam": "Triple", "precio": 19590}], "papas": true},
+            {"id": 10057, "nombre": "Cheeseburger", "detalle": "Pan brioche, mayonesa y cheddar x2. Viene con papas fritas", "precios": [{"tam": "Simple", "precio": 12990}, {"tam": "Doble", "precio": 15590}, {"tam": "Triple", "precio": 17990}], "papas": true},
+            {"id": 10055, "nombre": "Gran Tasty Bacon", "detalle": "Pan brioche, salsa tasty, lechuga, tomate, cheddar y bacon. Viene con papas fritas", "precios": [{"tam": "Simple", "precio": 13490}, {"tam": "Doble", "precio": 16090}, {"tam": "Triple", "precio": 19090}], "papas": true},
+            {"id": 10054, "nombre": "Mega Argenta", "detalle": "Pan de queso, provoleta, danbo, lechuga, salsa criolla y alioli. Viene con papas fritas", "precios": [{"tam": "Simple", "precio": 13490}, {"tam": "Doble", "precio": 16090}, {"tam": "Triple", "precio": 19090}], "papas": true},
+            {"id": 10056, "nombre": "Gran Pollo Crispy", "detalle": "Pan brioche, medallón de pollo crispy, salsa mil islas, lechuga, cebolla morada, cheddar y bacon. Viene con papas", "precios": [{"precio": 12990}], "papas": true},
+            {"id": 10058, "nombre": "Vegeta Soul", "detalle": "Pan brioche, salsa mil islas, medallón de quinoa, queso danbo, mix de verdes, cebolla crispy y berenjenas en escabeche. Viene con papas fritas", "precios": [{"tam": "Simple", "precio": 12990}, {"tam": "Doble", "precio": 15490}], "papas": true}
+          ]
+        },
+        {
+          "rubro": "Sándwiches y wraps",
+          "tipo": "sanguche",
+          "platos": [
+            {"id": 10065, "nombre": "Crispy Wrap", "detalle": "Tortilla de trigo, pollo crispy, salsa césar, mix verde, cheddar, bacon picado y crutones. Viene con papas fritas", "precios": [{"precio": 12290}]},
+            {"id": 10059, "nombre": "Shawarma", "detalle": "Pan pita, carne, salsa, lechuga, tomate y cebolla. Viene con papas fritas", "precios": [{"precio": 13290}]},
+            {"id": 10064, "nombre": "César Wrap", "detalle": "Tortilla de trigo, pechuga grillada, salsa césar, mix verde, tomate, queso en hebras y crutones. Viene con papas fritas", "precios": [{"precio": 12290}]},
+            {"id": 24892, "nombre": "Wrap carne y queso", "detalle": "Tortilla de trigo, carne braseada, cheddar y danbo fundidos, cebolla caramelizada y alioli. Va con papas", "precios": [{"precio": 13290}]},
+            {"id": 17953, "nombre": "Wrap palta", "detalle": "Tortilla de trigo, mayonesa de palta, lechuga, tomate, queso en hebras + pollo crispy o pollo grill. Viene con papas", "precios": [{"tam": "Pollo grill", "precio": 12290}, {"tam": "Pollo crispy", "precio": 12290}]},
+            {"id": 10060, "nombre": "Lomito", "detalle": "Pan brioche artesano, carne, mayo, queso, bacon, huevo, lechuga y tomate. Viene con papas fritas", "precios": [{"precio": 13990}]},
+            {"id": 10061, "nombre": "Full Mila", "detalle": "Pan brioche artesano, mila (carne o pollo), mayo, honey mustard, jamón, queso, huevo, lechuga y tomate. Viene con papas fritas", "precios": [{"tam": "Carne", "precio": 13690}, {"tam": "Pollo", "precio": 13690}]},
+            {"id": 10066, "nombre": "Bondiolita Masiva", "detalle": "Pan brioche, bondiola braseada, bbq y cheddar. Viene con papas fritas", "precios": [{"precio": 11590}]},
+            {"id": 10067, "nombre": "Tostado XL jamón y queso", "detalle": "Pan, jamón y queso danbo", "precios": [{"precio": 7290}]},
+            {"id": 10068, "nombre": "Tostado XL jamón y cheddar", "detalle": "Pan, jamón y queso cheddar", "precios": [{"precio": 7290}]}
+          ]
+        },
+        {
+          "rubro": "Pollo frito y papas",
+          "tipo": "pollo",
+          "platos": [
+            {"id": 10046, "nombre": "Pollo frito XL", "detalle": "10 tiras de pollo rebozadas en cereales, papas fritas y 2 salsas a elección", "precios": [{"precio": 16590}]},
+            {"id": 10045, "nombre": "Pollo frito", "detalle": "6 tiras de pollo rebozadas en cereales, papas fritas y 1 salsa a elección", "precios": [{"precio": 12590}]},
+            {"id": 10050, "nombre": "Nuggets", "detalle": "Nuggets de pollo, papas fritas y 1 salsita a elección", "precios": [{"tam": "6 nuggets", "precio": 8490}, {"tam": "10 nuggets", "precio": 11690}, {"tam": "15 nuggets", "precio": 14690}, {"tam": "20 nuggets", "precio": 17890}]},
+            {"id": 10049, "nombre": "Papas Tasty Deluxe", "detalle": "Salsa tasty, ternera desmenuzada y verdeo", "precios": [{"precio": 11990}], "tipo": "papas"},
+            {"id": 10048, "nombre": "Papas cheddar", "detalle": "Cheddar, bacon crispy y verdeo", "precios": [{"precio": 11990}], "tipo": "papas"},
+            {"id": 10047, "nombre": "Papas Soul", "detalle": "Papas fritas con un toque extra", "precios": [{"precio": 10690}], "tipo": "papas"}
+          ]
+        },
+        {
+          "rubro": "Ensaladas",
+          "tipo": "ensalada",
+          "platos": [
+            {"id": 10043, "nombre": "Ensalada César crispy", "detalle": "Mix de lechugas, croutones, pollo crispy, queso en hebras y bacon picado. Aderezo César", "precios": [{"precio": 9990}]},
+            {"id": 10042, "nombre": "Ensalada César grill", "detalle": "Mix de lechugas, croutones, pechuga grillada, queso en hebras y huevo duro. Aderezo César", "precios": [{"precio": 9990}]},
+            {"id": 18038, "nombre": "Ensalada palta fit", "detalle": "Mix de lechugas, rodajas de palta, tomate fresco, huevo duro y pollo crispy o pollo grill. Aderezo César", "precios": [{"tam": "Pollo grill", "precio": 10490}, {"tam": "Pollo crispy", "precio": 10490}]}
+          ]
+        },
+        {
+          "rubro": "Bebidas",
+          "tipo": "bebida",
+          "platos": [
+            {"id": 10036, "nombre": "Coca Cola 500 ml", "detalle": "", "precios": [{"precio": 3790}]},
+            {"id": 10037, "nombre": "Coca Cola 2.25", "detalle": "", "precios": [{"precio": 6990}]},
+            {"id": 10038, "nombre": "Sprite 500 ml", "detalle": "", "precios": [{"precio": 3790}]},
+            {"id": 10039, "nombre": "Sprite 2.25", "detalle": "", "precios": [{"precio": 6990}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mothertrucker",
+      "nombre": "Mother Trucker Berisso",
+      "logo": "logos/mothertrucker.png",
+      "instagram": "elmothertrucker",
+      "direccion": "24 y Montevideo",
+      "telefono": "+54 221 428-3441",
+      "contactoDe": {"dato": "Teléfono", "nombre": "Restaurant Guru, ficha del 10/10/2026", "url": "https://restaurantguru.com/Mother-Trucker-Berisso", "fecha": "2026-12-30"},
+      "pedir": "Carta web o WhatsApp",
+      "entrega": "Delivery y retiro",
+      "demora": "50 min",
+      "horario": [
+        [["19:30", "23:00"]],
+        [],
+        [["12:00", "15:00"], ["19:30", "23:00"]],
+        [["12:00", "15:00"], ["19:30", "23:00"]],
+        [["12:00", "15:00"], ["19:30", "23:00"]],
+        [["12:00", "15:00"], ["19:30", "23:00"]],
+        [["19:30", "23:00"]]
+      ],
+      "notas": ["La carta dice en un lado que cierra 23:00 y en otro 23:30. Acá va 23:00."],
+      "referencia": 4280,
+      "fuente": {"nombre": "Carta web del local", "url": "https://elmothertrucker.restosimple.com/", "fecha": "2026-12-30", "porPlato": true},
+      "menu": [
+        {
+          "rubro": "Promo diciembre",
+          "tipo": "promo",
+          "platos": [
+            {"id": 25438, "nombre": "Promo diciembre: 2 burgers dobles", "detalle": "2 burgers doble carne con queso cheddar, cebolla grillada con manteca, salsa especial y pepinillos, con 2 porciones de papas. Pagando en efectivo; por transferencia, 3% más", "precios": [{"precio": 25000}], "rinde": {"n": 2, "tam": "Doble", "cheddar": true}, "pago": {"recargo": 3}, "mes": "2026-12"}
+          ]
+        },
+        {
+          "rubro": "Hamburguesas con papas",
+          "tipo": "burger",
+          "platos": [
+            {"id": 4280, "nombre": "Simple Cheddar", "detalle": "Medallón de carne de 125g y cheddar. Con papas", "precios": [{"tam": "Simple", "precio": 13000}, {"tam": "Doble", "precio": 16000}, {"tam": "Triple", "precio": 19000}], "papas": true},
+            {"id": 4282, "nombre": "Mother Completa", "detalle": "Medallón de carne, queso dambo, jamón, huevo, lechuga, tomate y cebolla. Con papas", "precios": [{"tam": "Simple", "precio": 14500}, {"tam": "Doble", "precio": 17500}, {"tam": "Triple", "precio": 20500}], "papas": true},
+            {"id": 4283, "nombre": "Doble Mother", "detalle": "Doble carne, cheddar, panceta y cebolla caramelizada. Con papas", "precios": [{"tam": "Doble", "precio": 17000}, {"tam": "Triple", "precio": 20000}], "papas": true},
+            {"id": 4291, "nombre": "Doble Cuarto", "detalle": "Doble carne, cheddar, cebolla morada en cubos, ketchup y mostaza. Con papas", "precios": [{"tam": "Doble", "precio": 17000}, {"tam": "Triple", "precio": 20000}], "papas": true},
+            {"id": 4290, "nombre": "Truckker", "detalle": "Doble carne, cheddar, panceta, ketchup, pepino, cebolla, tomate, lechuga y mayonesa. Con papas", "precios": [{"tam": "Doble", "precio": 17500}, {"tam": "Triple", "precio": 20500}], "papas": true},
+            {"id": 4284, "nombre": "Big Mother", "detalle": "Doble carne, cheddar, lechuga, pepino y salsa Big Mother. Con papas", "precios": [{"tam": "Doble", "precio": 17000}, {"tam": "Triple", "precio": 20000}], "papas": true},
+            {"id": 8728, "nombre": "Onion Grill", "detalle": "Doble carne smasheada, cheddar, cebolla grillada y panceta. Con papas", "precios": [{"tam": "Doble", "precio": 17000}, {"tam": "Triple", "precio": 20000}], "papas": true},
+            {"id": 4289, "nombre": "Mother BBQ", "detalle": "Doble carne, cheddar, panceta, huevo y barbacoa. Con papas", "precios": [{"tam": "Doble", "precio": 17000}, {"tam": "Triple", "precio": 20000}], "papas": true},
+            {"id": 4285, "nombre": "Roque Mother", "detalle": "Doble carne, queso roquefort y panceta. Con papas", "precios": [{"tam": "Doble", "precio": 17000}, {"tam": "Triple", "precio": 20000}], "papas": true},
+            {"id": 4309, "nombre": "Mother Bañada", "detalle": "Doble carne, cheddar, panceta, cebolla caramelizada, baño de cheddar líquido. Con papas", "precios": [{"tam": "Doble", "precio": 19000}, {"tam": "Triple", "precio": 22000}], "papas": true}
+          ]
+        },
+        {
+          "rubro": "Papas fritas",
+          "tipo": "papas",
+          "platos": [
+            {"id": 4293, "nombre": "Papas tradicionales", "detalle": "Porción", "precios": [{"precio": 8000}]},
+            {"id": 4294, "nombre": "Papas a caballo", "detalle": "Porción, con huevos a la plancha", "precios": [{"precio": 9500}]},
+            {"id": 4295, "nombre": "Papas con cheddar y panceta", "detalle": "Porción", "precios": [{"precio": 10000}]}
+          ]
+        },
+        {
+          "rubro": "Nuggets y papas",
+          "tipo": "pollo",
+          "platos": [
+            {"id": 14374, "nombre": "Combo x6 nuggets con papas", "detalle": "Con dip de bbq", "precios": [{"precio": 8500}]},
+            {"id": 14375, "nombre": "Combo x12 nuggets con papas", "detalle": "Con dip de bbq", "precios": [{"precio": 10500}]}
+          ]
+        },
+        {
+          "rubro": "Bebidas",
+          "tipo": "bebida",
+          "platos": [
+            {"id": 27410, "nombre": "Schneider lata", "detalle": "", "precios": [{"precio": 3000}]},
+            {"id": 14377, "nombre": "Heineken lata", "detalle": "", "precios": [{"precio": 4700}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hdb",
+      "nombre": "Hamburguesa de Barrio",
+      "logo": "logos/hdb.jpg",
+      "instagram": "hamburguesadebarrio",
+      "direccion": "167 e/ 14 y 15, N° 1275",
+      "telefono": "+54 221 576-5578",
+      "contactoDe": {"dato": "Teléfono", "nombre": "Restaurant Guru, ficha del 21/09/2026", "url": "https://es.restaurantguru.com/Hamburguesa-de-Barrio-Berisso", "fecha": "2026-12-28"},
+      "pedir": "Carta web o WhatsApp",
+      "entrega": "Delivery y retiro",
+      "demora": "45 min",
+      "horario": [
+        [["19:00", "23:00"]],
+        [],
+        [["19:00", "23:00"]],
+        [["19:00", "23:00"]],
+        [["19:00", "23:00"]],
+        [["19:00", "23:00"]],
+        [["19:00", "23:00"]]
+      ],
+      "notas": ["Pagando en efectivo, la doble y la triple salen menos que su precio de lista: están en el primer rubro."],
+      "referencia": {"Simple": 8853, "Doble": 8857, "Triple": 8857},
+      "fuente": {"nombre": "Carta web del local", "url": "https://hamburguesadebarrio.restosimple.com/", "fecha": "2026-12-30", "porPlato": true},
+      "menu": [
+        {
+          "rubro": "Promos en efectivo",
+          "tipo": "promo",
+          "platos": [
+            {"id": 24602, "nombre": "Banco Provincia doble en efectivo", "detalle": "Hamburguesa doble con carne premium y cheddar, con papas. Pagando en efectivo", "precios": [{"precio": 13000}], "rinde": {"n": 1, "tam": "Doble", "cheddar": true}, "pago": {"soloEfectivo": true}},
+            {"id": 26345, "nombre": "Banco Provincia triple en efectivo", "detalle": "Hamburguesa triple con papas. Pagando en efectivo", "precios": [{"precio": 15000}], "rinde": {"n": 1, "tam": "Triple", "cheddar": true}, "pago": {"soloEfectivo": true}}
+          ]
+        },
+        {
+          "rubro": "Hamburguesas",
+          "tipo": "burger",
+          "platos": [
+            {"id": 8849, "nombre": "San Carlos", "detalle": "Carne premium, cheddar y pepinillos. Con papas", "precios": [{"tam": "Simple", "precio": 14000}, {"tam": "Doble", "precio": 15500}, {"tam": "Triple", "precio": 18000}, {"tam": "Cuádruple", "precio": 20500}], "papas": true},
+            {"id": 8850, "nombre": "Villa Zula", "detalle": "Carne premium, cheddar y panceta. Con papas", "precios": [{"tam": "Simple", "precio": 14000}, {"tam": "Doble", "precio": 15500}, {"tam": "Triple", "precio": 18000}, {"tam": "Cuádruple", "precio": 20500}], "papas": true},
+            {"id": 8851, "nombre": "Juan B. Justo", "detalle": "Carne premium, cheddar, panceta y cebolla caramelizada. Con papas", "precios": [{"tam": "Simple", "precio": 15000}, {"tam": "Doble", "precio": 17000}, {"tam": "Triple", "precio": 18000}, {"tam": "Cuádruple", "precio": 22000}], "papas": true},
+            {"id": 8852, "nombre": "Villa Paula", "detalle": "Carne premium, cheddar, mayonesa de ajo y papas pay. Con papas", "precios": [{"tam": "Simple", "precio": 15000}, {"tam": "Doble", "precio": 17000}, {"tam": "Triple", "precio": 19000}, {"tam": "Cuádruple", "precio": 22000}], "papas": true},
+            {"id": 8853, "nombre": "Hamburguesa simple", "detalle": "Carne premium y cheddar. Con papas", "precios": [{"tam": "Simple", "precio": 13500}], "papas": true},
+            {"id": 8854, "nombre": "Barrio Obrero", "detalle": "Carne premium, cheddar y huevo frito. Con papas", "precios": [{"tam": "Simple", "precio": 14000}, {"tam": "Doble", "precio": 15500}, {"tam": "Triple", "precio": 18000}, {"tam": "Cuádruple", "precio": 20000}], "papas": true},
+            {"id": 8857, "nombre": "Banco Provincia", "detalle": "Carne premium y cheddar. Con papas", "precios": [{"tam": "Doble", "precio": 15000}, {"tam": "Triple", "precio": 17500}, {"tam": "Cuádruple", "precio": 20000}], "papas": true},
+            {"id": 8858, "nombre": "Palo Blanco", "detalle": "Torre de 5 medallones de carne premium y cheddar. Con papas", "precios": [{"precio": 23500}], "papas": true},
+            {"id": 9456, "nombre": "Nueva York", "detalle": "Carne premium, cheddar, panceta y salsa HDB (mayonesa, ketchup, mostaza, cebolla picada, pepinillos picados, pimentón ahumado) y papas", "precios": [{"tam": "Simple", "precio": 15000}, {"tam": "Doble", "precio": 17000}, {"tam": "Triple", "precio": 18500}, {"tam": "Cuádruple", "precio": 21000}], "papas": true}
+          ]
+        },
+        {
+          "rubro": "Papas",
+          "tipo": "papas",
+          "platos": [
+            {"id": 8845, "nombre": "Caja de papas solas", "detalle": "", "precios": [{"precio": 9000}]},
+            {"id": 8846, "nombre": "Caja de papas con cheddar", "detalle": "", "precios": [{"precio": 11000}]},
+            {"id": 8847, "nombre": "Caja de papas con cheddar y panceta", "detalle": "", "precios": [{"precio": 13000}]},
+            {"id": 8848, "nombre": "Extra papas", "detalle": "", "precios": [{"precio": 5000}]}
+          ]
+        },
+        {
+          "rubro": "Extras",
+          "tipo": "extra",
+          "platos": [
+            {"id": 24271, "nombre": "Mayo HDB", "detalle": "", "precios": [{"precio": 1000}]},
+            {"id": 9299, "nombre": "Papas cheddar a tu combo", "detalle": "", "precios": [{"precio": 1000}]},
+            {"id": 9300, "nombre": "Panceta", "detalle": "", "precios": [{"precio": 800}]},
+            {"id": 9301, "nombre": "Pepinillos", "detalle": "", "precios": [{"precio": 800}]},
+            {"id": 9302, "nombre": "Extra cheddar", "detalle": "", "precios": [{"precio": 800}]},
+            {"id": 9303, "nombre": "Tomate", "detalle": "", "precios": [{"precio": 600}]},
+            {"id": 9304, "nombre": "Albahaca", "detalle": "", "precios": [{"precio": 600}]},
+            {"id": 9306, "nombre": "Cebolla caramelizada", "detalle": "", "precios": [{"precio": 600}]},
+            {"id": 9307, "nombre": "Huevo frito", "detalle": "", "precios": [{"precio": 600}]},
+            {"id": 9308, "nombre": "Papas pay", "detalle": "", "precios": [{"precio": 800}]},
+            {"id": 9309, "nombre": "Mayonesa de ajo", "detalle": "", "precios": [{"precio": 1000}]},
+            {"id": 9310, "nombre": "Muzzarella", "detalle": "", "precios": [{"precio": 800}]},
+            {"id": 9455, "nombre": "Pan sin TACC", "detalle": "La carta lo muestra a $ 0. No aclara nada sobre contaminación cruzada: si sos celíaco, preguntale al local", "precios": [{"precio": 0}]}
+          ]
+        },
+        {
+          "rubro": "Bebidas",
+          "tipo": "bebida",
+          "platos": [
+            {"id": 9492, "nombre": "Coca Cola 500 cc", "detalle": "", "precios": [{"precio": null, "estado": "agotado"}]},
+            {"id": 9781, "nombre": "Coca Cola 1.5 L", "detalle": "", "precios": [{"precio": 4500}]},
+            {"id": 10617, "nombre": "Sprite 1.5 L", "detalle": "", "precios": [{"precio": null, "estado": "agotado"}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sanders",
+      "nombre": "Sanders Pollo Frito",
+      "logo": "logos/sanders.png",
+      "instagram": "sanderspollofrito",
+      "direccion": "sin confirmar",
+      "pedir": "Carta web, teléfono o WhatsApp",
+      "entrega": "Delivery (la carta no muestra retiro)",
+      "demora": "50 min",
+      "vuelve": "2027-01-02",
+      "cartel": "Su carta avisa: Volvemos Sábado 2 de Enero.",
+      "horario": [
+        [["19:30", "23:00"]],
+        [["12:00", "15:00"], ["19:30", "23:00"]],
+        [["12:00", "15:00"], ["19:30", "23:00"]],
+        [],
+        [["12:00", "15:00"], ["19:30", "23:00"]],
+        [["12:00", "15:00"], ["19:30", "23:30"]],
+        [["12:00", "15:00"], ["19:30", "23:00"]]
+      ],
+      "notas": [
+        "Sus hamburguesas son de pollo crispy, por eso no entra en la comparación con cheddar.",
+        "El 28/12 su carta ofrecía 15% de descuento en wraps. El 30/12 en ese lugar estaba el aviso de cierre: preguntá antes."
+      ],
+      "referencia": null,
+      "fuente": {"nombre": "Carta web del local", "url": "https://sanders.restosimple.com/", "fecha": "2026-12-30", "porPlato": true},
+      "menu": [
+        {
+          "rubro": "Pollo frito",
+          "tipo": "pollo",
+          "platos": [
+            {"id": 10007, "nombre": "Sanders Strips XL", "detalle": "10 piezas de pollo rebozadas en cereales y tempura, papas fritas y 2 salsas a elección", "precios": [{"precio": 16790}]},
+            {"id": 17231, "nombre": "Sanders Strips Duo", "detalle": "Para compartir: 14 piezas de pollo rebozadas en cereales y tempura, papas fritas y 3 salsas a elección", "precios": [{"precio": 21990}]},
+            {"id": 10006, "nombre": "Sanders Strips", "detalle": "6 piezas de pollo rebozadas en cereales y tempura, papas fritas y 1 salsa a elección", "precios": [{"precio": 12790}]},
+            {"id": 10008, "nombre": "Nuggets", "detalle": "Con papas fritas y 1 salsa a elección", "precios": [{"tam": "6 nuggets", "precio": 8590}, {"tam": "10 nuggets", "precio": 11590}, {"tam": "15 nuggets", "precio": 15290}, {"tam": "20 nuggets", "precio": 17990}]}
+          ]
+        },
+        {
+          "rubro": "Para compartir",
+          "tipo": "papas",
+          "platos": [
+            {"id": 21053, "nombre": "Sanders Pop's", "detalle": "Con papas fritas y salsa a elección", "precios": [{"tam": "15 unidades", "precio": 12290}, {"tam": "20 unidades", "precio": 15490}], "tipo": "pollo"},
+            {"id": 10014, "nombre": "Papas Crispy", "detalle": "Papas fritas, pollo crispy, cheddar fundido y panceta crocante", "precios": [{"precio": 12990}]},
+            {"id": 10013, "nombre": "Papas bacon cheddar", "detalle": "Porción para compartir", "precios": [{"precio": 12990}]},
+            {"id": 10012, "nombre": "Papas fritas", "detalle": "Porción para compartir", "precios": [{"precio": 9990}]}
+          ]
+        },
+        {
+          "rubro": "Wraps",
+          "tipo": "sanguche",
+          "platos": [
+            {"id": 10015, "nombre": "Crunchy Wrap", "detalle": "Tortilla de trigo, pollo frito o grill, lechuga, croutons, cheddar en hebras y aderezo césar. Va con papas fritas", "precios": [{"precio": 10990}]},
+            {"id": 10016, "nombre": "César Wrap", "detalle": "Tortilla de trigo, pollo frito o grill, salsa césar, lechuga, tomate, queso en hebras y croutons. Va con papas fritas", "precios": [{"precio": 10990}]},
+            {"id": 15482, "nombre": "Avowrap", "detalle": "Tortilla de trigo, mayo de palta, pollo frito o grill, lechuga, tomate y queso en hebras. Va con papas fritas", "precios": [{"precio": 10990}]}
+          ]
+        },
+        {
+          "rubro": "Ensaladas",
+          "tipo": "ensalada",
+          "platos": [
+            {"id": 24895, "nombre": "Ensalada Crunchy César", "detalle": "Lechuga, pollo crispy, bacon picado, croutons, queso en hebras y aderezo césar", "precios": [{"precio": 9990}]},
+            {"id": 24896, "nombre": "Ensalada César Chill", "detalle": "Lechuga, pollo grill, croutons, queso en hebras, huevo duro y aderezo césar", "precios": [{"precio": 9990}]}
+          ]
+        },
+        {
+          "rubro": "Burgers de pollo",
+          "tipo": "burger",
+          "platos": [
+            {"id": 10010, "nombre": "BBQ Crunch", "detalle": "Pan brioche, medallón de pollo crispy, salsa bbq, cebolla caramelizada, cheddar y bacon. Va con papas fritas", "precios": [{"precio": 13590}], "papas": true},
+            {"id": 15378, "nombre": "Palta Flow", "detalle": "Pan brioche, medallón de pollo crispy, mayo de palta, cheddar y lechuga. Va con papas fritas", "precios": [{"precio": 13590}], "papas": true},
+            {"id": 10009, "nombre": "Crispy Fresh", "detalle": "Pan brioche, medallón de pollo crispy, salsa mil islas, lechuga, cebolla morada, cheddar y bacon. Va con papas fritas", "precios": [{"precio": 13590}], "papas": true}
+          ]
+        },
+        {
+          "rubro": "Bebidas",
+          "tipo": "bebida",
+          "platos": [
+            {"id": 10020, "nombre": "Sprite 500 ml", "detalle": "", "precios": [{"precio": 3700}]},
+            {"id": 10021, "nombre": "Coca Cola 500 ml", "detalle": "", "precios": [{"precio": 3700}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chevere",
+      "nombre": "Chevere Burger",
+      "logo": "logos/chevere.png",
+      "instagram": "chevere.burger",
+      "direccion": "123 esq. 21",
+      "pedir": "Rappi",
+      "entrega": "Delivery por Rappi",
+      "demora": "sin confirmar",
+      "horario": null,
+      "pausado": true,
+      "notas": ["El 30/12/2026 Rappi lo seguía mostrando sin disponibilidad. Los precios pueden estar viejos, por eso no entra en Comparar."],
+      "referencia": null,
+      "fuente": {"nombre": "Rappi", "url": "https://www.rappi.com.ar/restaurantes/255322-chevere-burger", "fecha": "2026-12-30"},
+      "menu": [
+        {
+          "rubro": "Hamburguesas",
+          "tipo": "burger",
+          "platos": [
+            {"id": 1, "nombre": "Hamburguesa Cheddar", "detalle": "", "precios": [{"precio": 14500}]},
+            {"id": 2, "nombre": "Hamburguesa Chess and Bacon", "detalle": "", "precios": [{"precio": 16000}]},
+            {"id": 3, "nombre": "Hamburguesa doble bacon smash", "detalle": "", "precios": [{"precio": 14500}]},
+            {"id": 4, "nombre": "Hamburguesa triple bacon", "detalle": "", "precios": [{"precio": 17500}]},
+            {"id": 5, "nombre": "Hamburguesa onion", "detalle": "", "precios": [{"precio": 16200}]},
+            {"id": 6, "nombre": "Hamburguesa triple Chevere", "detalle": "", "precios": [{"precio": 16500}]},
+            {"id": 7, "nombre": "Hamburguesa bacon picks", "detalle": "", "precios": [{"precio": 16500}]},
+            {"id": 8, "nombre": "Hamburguesa candy", "detalle": "", "precios": [{"precio": 16000}]}
+          ]
+        },
+        {
+          "rubro": "Papas y combos",
+          "tipo": "papas",
+          "platos": [
+            {"id": 9, "nombre": "Papas", "detalle": "", "precios": [{"precio": 4000}]},
+            {"id": 10, "nombre": "Papas con supremitas", "detalle": "", "precios": [{"precio": 14600}], "tipo": "pollo"},
+            {"id": 11, "nombre": "Combo chicken", "detalle": "", "precios": [{"precio": 14000}], "tipo": "pollo"},
+            {"id": 12, "nombre": "Kid 1", "detalle": "", "precios": [{"precio": 15000}], "tipo": "promo"},
+            {"id": 13, "nombre": "Kids 2", "detalle": "", "precios": [{"precio": 16500}], "tipo": "promo"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mrtasty",
+      "nombre": "Mr. Tasty",
+      "logo": "logos/mrtasty.jpg",
+      "instagram": "mrtasty.ok",
+      "direccion": "Av. Montevideo 1331",
+      "telefono": "+54 221 579-4580",
+      "pedir": "sin confirmar",
+      "entrega": "sin confirmar",
+      "demora": "sin confirmar",
+      "sinPrecios": true,
+      "horario": [
+        [["11:30", "24:00"]],
+        [["11:30", "24:00"]],
+        [["11:30", "24:00"]],
+        [["11:30", "24:00"]],
+        [["11:30", "24:00"]],
+        [["11:30", "24:00"]],
+        [["11:30", "24:00"]]
+      ],
+      "notas": ["Es la sucursal de Berisso de una cadena. No publica los precios, por eso no entra en Comparar."],
+      "referencia": null,
+      "fuente": {"nombre": "BurgerMaps, guía de hamburgueserías", "url": "https://burgermaps.site/#/mr-tasty-berisso", "fecha": "2026-12-30"},
+      "menu": [
+        {
+          "rubro": "Hamburguesas de carne",
+          "tipo": "burger",
+          "platos": [
+            {"id": 1, "nombre": "Burger Queso", "detalle": "Medallón de carne de 80 g y cheddar", "precios": [{"precio": null, "estado": "sin confirmar"}]},
+            {"id": 2, "nombre": "Burger Clásica", "detalle": "Medallón de carne de 80 g, cheddar, lechuga, tomate y mayonesa", "precios": [{"precio": null, "estado": "sin confirmar"}]},
+            {"id": 3, "nombre": "Cuarto con Queso", "detalle": "Medallón de carne de 80 g, cheddar, cebolla y ketchup", "precios": [{"precio": null, "estado": "sin confirmar"}]},
+            {"id": 4, "nombre": "Burger Bacon", "detalle": "Medallón de carne de 80 g, cheddar, panceta y ketchup", "precios": [{"precio": null, "estado": "sin confirmar"}]},
+            {"id": 5, "nombre": "Doble Cuarto", "detalle": "Dos medallones de carne de 80 g, doble cheddar, cebolla y ketchup", "precios": [{"tam": "Doble", "precio": null, "estado": "sin confirmar"}]},
+            {"id": 6, "nombre": "Doble Bacon", "detalle": "Dos medallones de carne de 80 g, doble cheddar, doble panceta y ketchup", "precios": [{"tam": "Doble", "precio": null, "estado": "sin confirmar"}]},
+            {"id": 7, "nombre": "Triple Cuarto", "detalle": "Tres medallones de carne de 80 g, triple cheddar, cebolla y ketchup", "precios": [{"tam": "Triple", "precio": null, "estado": "sin confirmar"}]},
+            {"id": 8, "nombre": "Triple Bacon", "detalle": "Tres medallones de carne de 80 g, triple cheddar, triple panceta y ketchup", "precios": [{"tam": "Triple", "precio": null, "estado": "sin confirmar"}]},
+            {"id": 9, "nombre": "Burger Q+Q", "detalle": "\"Que más querés\": la burger con todo", "precios": [{"precio": null, "estado": "sin confirmar"}]},
+            {"id": 10, "nombre": "Doble Carne, Jamón y Huevo", "detalle": "Dos medallones de carne, jamón y huevo", "precios": [{"tam": "Doble", "precio": null, "estado": "sin confirmar"}]},
+            {"id": 11, "nombre": "Doble Tana", "detalle": "Dos medallones de carne, salsa de tomate, muzzarella y orégano", "precios": [{"tam": "Doble", "precio": null, "estado": "sin confirmar"}]}
+          ]
+        },
+        {
+          "rubro": "Hamburguesas de pollo",
+          "tipo": "burger",
+          "platos": [
+            {"id": 12, "nombre": "Bacon de Pollo", "detalle": "Medallón de pollo, cheddar, panceta y ketchup", "precios": [{"precio": null, "estado": "sin confirmar"}]},
+            {"id": 13, "nombre": "Queso de Pollo", "detalle": "Medallón de pollo y cheddar", "precios": [{"precio": null, "estado": "sin confirmar"}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "berissoburgers",
+      "nombre": "Berisso Burgers",
+      "logo": "logos/berissoburgers.jpg",
+      "instagram": "berissoburgers",
+      "direccion": "sin confirmar",
+      "pedir": "WhatsApp, el enlace está en su Instagram",
+      "entrega": "sin confirmar",
+      "demora": "sin confirmar",
+      "horario": null,
+      "notas": ["Reabrió en diciembre de 2026 y todavía no publica un horario fijo: preguntá antes.", "En Instagram es @berissoburgers."],
+      "referencia": 1,
+      "fuente": {"nombre": "Instagram, carta de diciembre de 2026", "url": "https://www.instagram.com/berissoburgers/", "fecha": "2026-12-30"},
+      "menu": [
+        {
+          "rubro": "Hamburguesas",
+          "tipo": "burger",
+          "platos": [
+            {"id": 1, "nombre": "Smashadita", "detalle": "Carne y cheddar. Con papas", "precios": [{"tam": "Simple", "precio": 11000}, {"tam": "Doble", "precio": 13000}, {"tam": "Triple", "precio": 15500}], "papas": true},
+            {"id": 2, "nombre": "Doble o Nada", "detalle": "Doble carne, panceta, cheddar y cebolla caramelizada. Con papas", "precios": [{"tam": "Doble", "precio": 13000}, {"tam": "Triple", "precio": 15500}], "papas": true},
+            {"id": 3, "nombre": "Reina Roja", "detalle": "Pan de queso, doble carne, aros de cebolla, panceta, ketchup, mostaza y cebollita. Con papas", "precios": [{"tam": "Doble", "precio": 14500}, {"tam": "Triple", "precio": 16500}], "papas": true},
+            {"id": 4, "nombre": "Faia", "detalle": "Carne, cheddar, lechuga, tomate, cebolla y salsa Big M. Con papas", "precios": [{"tam": "Simple", "precio": 11000}, {"tam": "Doble", "precio": 13000}], "papas": true}
+          ]
+        },
+        {
+          "rubro": "Papas",
+          "tipo": "papas",
+          "platos": [
+            {"id": 5, "nombre": "Porción de papas extra", "detalle": "", "precios": [{"precio": 4000}]}
+          ]
+        },
+        {
+          "rubro": "Adicionales",
+          "tipo": "extra",
+          "platos": [
+            {"id": 6, "nombre": "Carne", "detalle": "", "precios": [{"precio": 3500}]},
+            {"id": 7, "nombre": "Panceta", "detalle": "", "precios": [{"precio": 2200}]},
+            {"id": 8, "nombre": "Queso", "detalle": "", "precios": [{"precio": 600}]}
+          ]
+        },
+        {
+          "rubro": "Bebidas",
+          "tipo": "bebida",
+          "platos": [
+            {"id": 9, "nombre": "Agua mineral", "detalle": "", "precios": [{"precio": 2800}]},
+            {"id": 10, "nombre": "Gaseosa Coca o Sprite", "detalle": "", "precios": [{"precio": 2800}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bifu",
+      "nombre": "Bifu Burgers",
+      "logo": "logos/bifu.jpg",
+      "instagram": "bifuburgers",
+      "direccion": "sin confirmar",
+      "telefono": "+54 9 221 201-2601",
+      "contactoDe": {"dato": "Teléfono", "nombre": "Su Instagram, @bifuburgers", "url": "https://www.instagram.com/bifuburgers/", "fecha": "2026-12-30"},
+      "pedir": "WhatsApp",
+      "entrega": "Envíos en Berisso",
+      "demora": "sin confirmar",
+      "horario": [[["19:30", "23:30"]], [["19:30", "23:30"]], [["19:30", "23:30"]], [["19:30", "23:30"]], [["19:30", "23:30"]], [["19:30", "23:30"]], [["19:30", "23:30"]]],
+      "notas": ["Publica la carta y las promos del día en sus historias de Instagram.", "El 30/12 ofrecía 10% menos en efectivo en burgers y nuggets, sin contar las promos: era solo por ese día.", "La carta no dice si las hamburguesas vienen con papas. La Monkycheese sí, según su promo del mismo precio."],
+      "referencia": 3,
+      "fuente": {"nombre": "Instagram, historias del 30/12", "url": "https://www.instagram.com/bifuburgers/", "fecha": "2026-12-30"},
+      "menu": [
+        {
+          "rubro": "Promos",
+          "tipo": "promo",
+          "platos": [
+            {"id": 18, "nombre": "Promo amiguera: 4 Monkycheese dobles", "detalle": "Cuatro hamburguesas Monkycheese dobles: carne y cheddar, con papas. Vista en su historia del 30/12", "precios": [{"precio": 40000}], "rinde": {"n": 4, "tam": "Doble", "cheddar": true}, "mes": "2026-12"}
+          ]
+        },
+        {
+          "rubro": "Hamburguesas",
+          "tipo": "burger",
+          "platos": [
+            {"id": 1, "nombre": "Yeti", "detalle": "Medallón de carne, cheddar, pepinos, chucrut, salsa mostaza y miel", "precios": [{"tam": "Simple", "precio": 12000}, {"tam": "Doble", "precio": 14000}, {"tam": "Triple", "precio": 16000}]},
+            {"id": 2, "nombre": "Hominido", "detalle": "Medallón de carne, provoleta y mayo con chimichurri", "precios": [{"tam": "Simple", "precio": 12500}, {"tam": "Doble", "precio": 14500}, {"tam": "Triple", "precio": 16500}]},
+            {"id": 3, "nombre": "Monkycheese", "detalle": "Medallón de carne y cheddar. Con papas", "precios": [{"tam": "Simple", "precio": 10500}, {"tam": "Doble", "precio": 12000}, {"tam": "Triple", "precio": 14000}], "papas": true},
+            {"id": 4, "nombre": "Primate", "detalle": "Medallón de carne, cheddar, lechuga, tomate y salsa bigmac", "precios": [{"tam": "Simple", "precio": 11500}, {"tam": "Doble", "precio": 13500}, {"tam": "Triple", "precio": 15500}]},
+            {"id": 5, "nombre": "Del Bosque", "detalle": "Medallón de carne, cheddar, lechuga, tomate, cebolla, pepinos y salsa bigmac", "precios": [{"tam": "Simple", "precio": 12500}, {"tam": "Doble", "precio": 14500}, {"tam": "Triple", "precio": 16500}]},
+            {"id": 6, "nombre": "Monaco", "detalle": "Medallón de carne, cheddar y panceta", "precios": [{"tam": "Simple", "precio": 11500}, {"tam": "Doble", "precio": 13500}, {"tam": "Triple", "precio": 15500}]},
+            {"id": 7, "nombre": "Cuarto del Mono", "detalle": "Medallón de carne, cheddar y salsa cuarto de libra", "precios": [{"tam": "Simple", "precio": 11500}, {"tam": "Doble", "precio": 13500}, {"tam": "Triple", "precio": 15500}]},
+            {"id": 8, "nombre": "Eslabón Perdido", "detalle": "Medallón de carne, queso cheddar, morrones al ajillo y salsa tasty", "precios": [{"tam": "Simple", "precio": 12000}, {"tam": "Doble", "precio": 14000}, {"tam": "Triple", "precio": 16000}]},
+            {"id": 9, "nombre": "Bifu", "detalle": "Medallón de carne, cheddar, aros de cebolla, panceta, cebolla salteada y barbacoa", "precios": [{"tam": "Simple", "precio": 13000}, {"tam": "Doble", "precio": 15000}, {"tam": "Triple", "precio": 17000}]}
+          ]
+        },
+        {
+          "rubro": "Wraps y nuggets",
+          "tipo": "pollo",
+          "platos": [
+            {"id": 10, "nombre": "NotWrap", "detalle": "Tortilla de trigo, pollo salteado con miel y mostaza, cheddar, lechuga, tomate, cebolla y salsa cesar", "precios": [{"tam": "Sin papas", "precio": 12000}, {"tam": "Con papas", "precio": 14000}], "tipo": "sanguche"},
+            {"id": 11, "nombre": "Nuggets x10", "detalle": "Nuggets crocantes con un dip a elección, con papas", "precios": [{"precio": 10500}]},
+            {"id": 12, "nombre": "Nuggets x15", "detalle": "Nuggets crocantes con dos dips a elección, con papas", "precios": [{"precio": 12000}]},
+            {"id": 13, "nombre": "Aros de cebolla", "detalle": "10 aros de cebolla con un dip a elección", "precios": [{"tam": "Sin papas", "precio": 10000}, {"tam": "Con papas", "precio": 12000}], "tipo": "papas"}
+          ]
+        },
+        {
+          "rubro": "Extras",
+          "tipo": "extra",
+          "platos": [
+            {"id": 14, "nombre": "Huevo a la plancha", "detalle": "", "precios": [{"precio": 1000}]},
+            {"id": 15, "nombre": "Panceta", "detalle": "", "precios": [{"precio": 1500}]},
+            {"id": 16, "nombre": "Cheddar y bacon a las papas", "detalle": "", "precios": [{"precio": 3500}]},
+            {"id": 17, "nombre": "Medallón de carne y cheddar", "detalle": "", "precios": [{"precio": 3500}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sashas",
+      "nombre": "Sasha's",
+      "logo": "logos/sashas.jpg",
+      "instagram": "sashasburgers.bsso",
+      "direccion": "sin confirmar",
+      "pedir": "WhatsApp, el enlace está en su Instagram",
+      "entrega": "Delivery, según una cuenta de deliverys de Berisso",
+      "demora": "sin confirmar",
+      "horario": [[["20:30", "23:30"]], [["20:30", "23:30"]], [["20:30", "23:30"]], [], [["20:30", "23:30"]], [["20:30", "23:30"]], [["20:30", "23:30"]]],
+      "notas": ["La carta es un destacado de Instagram de septiembre de 2026: los precios pueden haber cambiado, confirmalos.", "En Instagram es @sashasburgers.bsso."],
+      "referencia": 1,
+      "fuente": {"nombre": "Instagram, carta de septiembre de 2026", "url": "https://www.instagram.com/sashasburgers.bsso/", "fecha": "2026-12-30"},
+      "menu": [
+        {
+          "rubro": "Hamburguesas",
+          "tipo": "burger",
+          "platos": [
+            {"id": 1, "nombre": "Cheese", "detalle": "Medallón de carne, cheddar y salsa Sashas (mayonesa, ketchup y mostaza). Con papas", "precios": [{"tam": "Simple", "precio": 12200}, {"tam": "Doble", "precio": 15200}, {"tam": "Triple", "precio": 18200}], "papas": true},
+            {"id": 2, "nombre": "Bacon", "detalle": "Medallón de carne, cheddar, bacon y barbacoa. Con papas", "precios": [{"tam": "Simple", "precio": 12700}, {"tam": "Doble", "precio": 15700}, {"tam": "Triple", "precio": 18700}], "papas": true},
+            {"id": 3, "nombre": "Cuarto de Libra", "detalle": "Medallón de carne, cheddar, cebolla, ketchup y mostaza. Con papas", "precios": [{"tam": "Simple", "precio": 12500}, {"tam": "Doble", "precio": 15500}, {"tam": "Triple", "precio": 18500}], "papas": true},
+            {"id": 4, "nombre": "Mega Egg", "detalle": "Medallón de carne, cheddar, huevo, cebolla salteada y barbacoa. Con papas", "precios": [{"tam": "Simple", "precio": 12800}, {"tam": "Doble", "precio": 15800}, {"tam": "Triple", "precio": 18800}], "papas": true},
+            {"id": 5, "nombre": "American", "detalle": "Medallón de carne, cheddar, salsa Sasha, pepinillos, tomate y lechuga. Con papas", "precios": [{"tam": "Simple", "precio": 13300}, {"tam": "Doble", "precio": 16300}, {"tam": "Triple", "precio": null, "estado": "sin confirmar"}], "papas": true}
+          ]
+        },
+        {
+          "rubro": "Extras",
+          "tipo": "extra",
+          "platos": [
+            {"id": 6, "nombre": "Huevo", "detalle": "", "precios": [{"precio": 700}]},
+            {"id": 7, "nombre": "Bacon", "detalle": "", "precios": [{"precio": 700}]},
+            {"id": 8, "nombre": "Cebolla", "detalle": "", "precios": [{"precio": 500}]},
+            {"id": 9, "nombre": "Pepinos", "detalle": "", "precios": [{"precio": 700}]},
+            {"id": 10, "nombre": "Lechuga", "detalle": "", "precios": [{"precio": 700}]},
+            {"id": 11, "nombre": "Tomate", "detalle": "", "precios": [{"precio": 700}]},
+            {"id": 12, "nombre": "Medallón con cheddar x2", "detalle": "", "precios": [{"precio": 3500}]},
+            {"id": 13, "nombre": "Cheddar en las papas", "detalle": "", "precios": [{"precio": 2500}]}
+          ]
+        }
+      ]
+    }
+  ],
+  "pendientes": [
+    {
+      "nombre": "Gebum Smash Burgers",
+      "instagram": "gebum.burgers",
+      "direccion": "sin confirmar",
+      "horario": "Martes a sábados de 12:00 a 15:00 y de 19:30 a 23:00, domingos de 19:30 a 23:00. El lunes no figura",
+      "telefono": "sin confirmar",
+      "delivery": "Sí, su página marcaba entre 35 y 95 min",
+      "nota": "Con la página cerrada muestra los precios, pero no a qué tamaño corresponde cada uno: la Cheeseburger va de $ 15.220 a $ 19.450, con papas, y 10% menos en efectivo. Toma pedidos en gebum.com.ar.",
+      "fuente": {"nombre": "Su Instagram, @gebum.burgers, y su página", "url": "https://gebum.com.ar/", "fecha": "2026-12-30"}
+    },
+    {
+      "nombre": "Ambrosía Burgers",
+      "instagram": "ambrosiaburgers",
+      "direccion": "sin confirmar",
+      "horario": "Todos los días de 19:00 a 23:15, martes cerrado",
+      "telefono": "+54 9 221 545-9872",
+      "delivery": "Sí, según su Instagram",
+      "nota": "El 20/12 anunció burgers con papas desde $ 7.999. Los demás precios los muestra solo en historias. Toma pedidos por WhatsApp. En Instagram es @ambrosiaburgers.",
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/ambrosiaburgers/", "fecha": "2026-12-30"}
+    },
+    {
+      "nombre": "Mordisco",
+      "instagram": "mordisco.cc",
+      "direccion": "sin confirmar",
+      "horario": "Todos los días de 20:00 a 1:30",
+      "telefono": "+54 9 221 418-1367",
+      "delivery": "Figura en una cuenta de deliverys de Berisso",
+      "nota": "Vende hamburguesas, pizzas, empanadas, milanesas, papas y tortillas. La carta que publica en Instagram, @mordisco.cc, es de junio de 2026: no cargamos esos precios porque pueden haber cambiado. Toma pedidos por WhatsApp.",
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/mordisco.cc/", "fecha": "2026-12-30"}
+    },
+    {
+      "nombre": "Andrelo Pizzería y Hamburguesería",
+      "instagram": "andrelopizzeria",
+      "direccion": "Calle 11 (Guayaquil) e/ 157 y 158, N° 3415",
+      "horario": "Martes a domingo de 19:00 a 23:00, según su Instagram",
+      "telefono": "+54 221 558-8830",
+      "delivery": "Sí, sin cargo según su Instagram",
+      "nota": "No confirmamos que siga igual: su última publicación es de julio de 2022 y la carta que muestra es de ese año.",
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/andrelopizzeria/", "fecha": "2026-12-30"}
+    },
+    {
+      "nombre": "Paty Fiesta Berisso",
+      "instagram": "patyfiesta_berisso",
+      "direccion": "Génova entre Montevideo y 166",
+      "horario": "Todos los días de 11:00 a 23:00",
+      "telefono": "+54 221 461-2955, WhatsApp +54 9 221 594-1442",
+      "delivery": "sin confirmar",
+      "nota": "Su Instagram, @patyfiesta_berisso, está activo pero no muestra una carta con precios.",
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/patyfiesta_berisso/", "fecha": "2026-12-30"}
+    },
+    {
+      "nombre": "Kingdom Burger",
+      "instagram": "kingdomburgerrr",
+      "direccion": "sin confirmar",
+      "horario": "sin confirmar",
+      "telefono": "sin confirmar",
+      "delivery": "Sí, sin cargo según su Instagram",
+      "nota": "Su última publicación es de mayo de 2022 y la carta que muestra es de ese año. Falta confirmar que siga abierta.",
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/kingdomburgerrr/", "fecha": "2026-12-30"}
+    },
+    {
+      "nombre": "Wimpy Burger",
+      "direccion": "Calle 10 N° 4478",
+      "horario": "Jueves a domingo de 19:00 a 23:00",
+      "telefono": "sin confirmar",
+      "delivery": "sin confirmar",
+      "nota": "Una ficha dice que cerró para siempre. Otra, de enero de 2026, todavía da horarios.",
+      "fuente": {"nombre": "Carta.menu, ficha del 17/01/2026", "url": "https://carta.menu/restaurants/berisso/wimpy-burger-2", "fecha": "2026-12-28"}
+    },
+    {
+      "nombre": "Raíces del Dawson",
+      "instagram": "raicesdeldawson",
+      "direccion": "Calle 2 (Nueva York) y 169 (Marsella)",
+      "horario": "Jueves a sábado de 19:00 a 1:00",
+      "telefono": "+54 221 506-6978",
+      "delivery": "No figura; sí para llevar",
+      "nota": "Es un bar cultural. La carta que tiene en Instagram es de principios de 2025: no cargamos esos precios.",
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/raicesdeldawson/", "fecha": "2026-12-30"}
+    },
+    {
+      "nombre": "El Chaparral",
+      "direccion": "Génova 4231",
+      "horario": "Martes a jueves y domingos de 11:00 a 15:00 y de 19:00 a 0:00, viernes y sábados hasta la 1:00, lunes cerrado",
+      "telefono": "+54 221 319-9329",
+      "delivery": "sin confirmar",
+      "nota": "Sus reseñas nombran la hamburguesa con papas, la ficha no muestra precios.",
+      "fuente": {"nombre": "Restaurant Guru, ficha del 28/11/2026", "url": "https://restaurantguru.com/El-Chaparral-Berisso", "fecha": "2026-12-30"}
+    },
+    {
+      "nombre": "Taura",
+      "direccion": "sin confirmar",
+      "horario": "sin confirmar",
+      "telefono": "sin confirmar",
+      "delivery": "Reparte en el casco urbano",
+      "nota": "Emprendimiento de hamburguesas veganas sin gluten: garbanzos, ajo, porotos negros ahumados y mijo al curry. Se piden por redes, con anticipación.",
+      "fuente": {"nombre": "La Región Capital, nota del 31/05/2026", "url": "https://laregioncapital.com.ar/2026/05/31/berisso-celebro-el-dia-de-la-hamburguesa-con-opciones-clasicas-y-veganas/", "fecha": "2026-12-30"}
+    },
+    {
+      "nombre": "Kame House",
+      "direccion": "sin confirmar",
+      "horario": "sin confirmar",
+      "telefono": "sin confirmar",
+      "delivery": "Está en Rappi, sin disponibilidad",
+      "nota": "Falta confirmar que sea de Berisso y que siga abierta.",
+      "fuente": {"nombre": "Rappi", "url": "https://www.rappi.com.ar/restaurantes/225179-kame-house", "fecha": "2026-12-30"}
+    },
+    {
+      "nombre": "Promo Fiesta",
+      "direccion": "Montevideo 1374, y Av. 122 e/ 78 y 79 (Villa Progreso)",
+      "horario": "Montevideo: todos los días de 10:00 a 13:30 y de 16:00 a 20:00. Av. 122: lunes a sábados de 9:00 a 20:00, feriados de 9:00 a 13:00",
+      "telefono": "0221 461-2029 (Montevideo), +54 9 221 504-0400 (Av. 122)",
+      "delivery": "Sí, en la de Av. 122",
+      "nota": "Vende packs congelados para hacer en casa, no comida lista, así que no se compara con los demás.",
+      "fuente": {"nombre": "Sucursales en su web", "url": "https://promofiesta.com.ar/sucursales", "fecha": "2026-12-28"}
+    }
+  ],
+  "masAdelante": [
+    {"nombre": "Malena", "que": "Sándwiches de miga", "dato": "Av. Montevideo 2794, con carta web"},
+    {"nombre": "Vitto Pizzerie", "que": "Pizzas", "dato": "Montevideo y 24, @vittopizzerie"},
+    {"nombre": "Varsovia Pizzería", "que": "Pizzas", "dato": "Industria 3258, figura con delivery"},
+    {"nombre": "El Ceibo", "que": "Pizzas", "dato": "@elceibopizze"},
+    {"nombre": "Tucu Milanesas", "que": "Milanesas", "dato": "Envíos a domicilio, @tucu_milas"},
+    {"nombre": "Me Derrito, La Milanesa Loca", "que": "Milanesas", "dato": "Falta el Instagram"},
+    {"nombre": "La Nueva Berisso", "que": "Falta confirmar qué vende", "dato": "@lanueva.berisso"}
+  ],
+  "cambios": [
+    {
+      "fecha": "2026-12-30",
+      "local": "Carne y Chapa",
+      "plato": "Cheeseburger, doble",
+      "antes": 14690,
+      "ahora": 12990,
+      "nota": "Entró en oferta"
+    },
+    {
+      "fecha": "2026-12-30",
+      "local": "Carne y Chapa",
+      "plato": "La Posta, doble",
+      "antes": 12990,
+      "ahora": 15990,
+      "nota": "Terminó la oferta"
+    }
+  ]
+}

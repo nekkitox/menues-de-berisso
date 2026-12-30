@@ -1,0 +1,49 @@
+{
+  "name": "Menúes de Berisso",
+  "short_name": "Menúes",
+  "description": "Menúes y precios de las hamburgueserías de Berisso",
+  "lang": "es-AR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffcf3f",
+  "theme_color": "#ffcf3f",
+  "icons": [
+    {
+      "src": "icono-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icono-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icono-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Comparar precios",
+      "url": "./#comparar"
+    },
+    {
+      "name": "Que elija la app",
+      "url": "./#elegir"
+    },
+    {
+      "name": "El pedido",
+      "url": "./#pedido"
+    },
+    {
+      "name": "Mi perfil",
+      "url": "./#perfil"
+    }
+  ]
+}
