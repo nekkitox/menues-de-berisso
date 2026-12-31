@@ -9,8 +9,8 @@
       "direccion": "Av. Montevideo y esquina 20",
       "pedir": "Carta web, teléfono o WhatsApp",
       "entrega": "Delivery y retiro",
-      "demora": "45 min",
-      "descEfectivo": {"pct": 10, "visto": "2026-12-28"},
+      "demora": "50 min",
+      "descEfectivo": {"pct": 10, "visto": "2026-12-30"},
       "horario": [
         [["19:30", "23:30"]],
         [["11:00", "14:00"], ["19:30", "23:30"]],
@@ -21,7 +21,7 @@
         [["11:30", "15:00"], ["19:30", "23:30"]]
       ],
       "notas": [
-        "El 28/12 su carta ofrecía 10% de descuento en efectivo. El 30/12, leída con el local cerrado, no se veía: preguntá antes."
+        "Su carta ofrece 10% de descuento en efectivo."
       ],
       "referencia": 10952,
       "fuente": {"nombre": "Carta web del local", "url": "https://conos.restosimple.com/", "fecha": "2026-12-30", "porPlato": true},
@@ -199,7 +199,7 @@
       "contactoDe": {"dato": "Dirección y teléfono", "nombre": "Restaurant Guru, ficha del 12/11/2026", "url": "https://restaurantguru.com/La-Burguesita-Berisso-Berisso", "fecha": "2026-12-28"},
       "pedir": "Carta web o WhatsApp",
       "entrega": "Delivery y retiro",
-      "demora": "45 min",
+      "demora": "75 min",
       "horario": [
         [["19:00", "23:30"]],
         [["19:00", "23:30"]],
@@ -242,24 +242,14 @@
           ]
         },
         {
-          "rubro": "Empanadas",
-          "tipo": "empanada",
-          "platos": [
-            {"id": 8684, "nombre": "Empanada de carne", "detalle": "", "precios": [{"precio": 3000}]},
-            {"id": 8685, "nombre": "Empanada de pollo", "detalle": "", "precios": [{"precio": 3000}]},
-            {"id": 8687, "nombre": "Empanada de jamón y queso", "detalle": "", "precios": [{"precio": 3000}]},
-            {"id": 8689, "nombre": "Empanada de super roquefort", "detalle": "Jamón, queso, muzzarella, nueces", "precios": [{"precio": 3000}]},
-            {"id": 8686, "nombre": "Empanada de humita", "detalle": "", "precios": [{"precio": 3000}], "sinCarne": true},
-            {"id": 8688, "nombre": "Empanada de roquefort", "detalle": "", "precios": [{"precio": 3000}], "sinCarne": true},
-            {"id": 10526, "nombre": "Empanada de verdura", "detalle": "Acelga", "precios": [{"precio": 3000}], "sinCarne": true},
-            {"id": 10728, "nombre": "Empanada de pollo y verdeo", "detalle": "Pollo con crema de verdeo", "precios": [{"precio": 3000}]},
-            {"id": 10730, "nombre": "Empanada de cebolla y muzzarella", "detalle": "", "precios": [{"precio": 3000}], "sinCarne": true}
-          ]
-        },
-        {
           "rubro": "Pizzas",
           "tipo": "pizza",
           "platos": [
+            {"id": 8679, "nombre": "Pizza muzzarella", "detalle": "Salsa de tomate, muzzarella", "precios": [{"precio": 16000}], "sinCarne": true},
+            {"id": 8680, "nombre": "Pizza calabresa", "detalle": "Muzzarella, longaniza, aceitunas negras", "precios": [{"precio": 18000}]},
+            {"id": 8681, "nombre": "Pizza de jamón y morrón", "detalle": "Salsa de tomate, muzzarella, jamón, morrón asado", "precios": [{"precio": 19600}]},
+            {"id": 8683, "nombre": "Pizza primavera", "detalle": "Salsa de tomate, muzzarella, tomate, huevos, morrones", "precios": [{"precio": 19500}], "sinCarne": true},
+            {"id": 22800, "nombre": "Pizza 4 quesos", "detalle": "Muzzarella, queso azul, parmesano, provolone, morrones asados y aceitunas", "precios": [{"precio": 19500}], "sinCarne": true},
             {"id": 8682, "nombre": "Pizza roquefort", "detalle": "Salsa de tomate, muzzarella, roquefort", "precios": [{"precio": 18000}], "sinCarne": true},
             {"id": 25467, "nombre": "Pizza individual 4 quesos", "detalle": "", "precios": [{"precio": 11700}], "sinCarne": true},
             {"id": 25462, "nombre": "Pizza individual de calabresa", "detalle": "", "precios": [{"precio": 10800}]},
@@ -390,7 +380,7 @@
       "contactoDe": {"dato": "Teléfono", "nombre": "Restaurant Guru, ficha del 10/10/2026", "url": "https://restaurantguru.com/Mother-Trucker-Berisso", "fecha": "2026-12-30"},
       "pedir": "Carta web o WhatsApp",
       "entrega": "Delivery y retiro",
-      "demora": "50 min",
+      "demora": "60 min",
       "horario": [
         [["19:30", "23:00"]],
         [],
@@ -544,9 +534,9 @@
           "rubro": "Bebidas",
           "tipo": "bebida",
           "platos": [
-            {"id": 9492, "nombre": "Coca Cola 500 cc", "detalle": "", "precios": [{"precio": null, "estado": "agotado"}]},
+            {"id": 9492, "nombre": "Coca Cola 500 cc", "detalle": "", "precios": [{"precio": 2500}]},
             {"id": 9781, "nombre": "Coca Cola 1.5 L", "detalle": "", "precios": [{"precio": 4500}]},
-            {"id": 10617, "nombre": "Sprite 1.5 L", "detalle": "", "precios": [{"precio": null, "estado": "agotado"}]}
+            {"id": 10617, "nombre": "Sprite 1.5 L", "detalle": "", "precios": [{"precio": 4500}]}
           ]
         }
       ],
@@ -1019,6 +1009,10 @@
             {"id": 18562, "nombre": "Porchetta", "detalle": "Pomodoro italiano, mozzarella, albahaca, panceta y reggianito", "precios": [{"precio": 23667}]},
             {"id": 18543, "nombre": "Rucola", "detalle": "Pomodoro italiano, mozzarella, rúcula, jamón crudo, tomates confitados y reggianito", "precios": [{"precio": 25223}]},
             {"id": 18541, "nombre": "Tre formaggi", "detalle": "Pomodoro italiano, mozzarella, roquefort, reggianito y garrapiñadas", "precios": [{"precio": 23667}], "sinCarne": true},
+            {"id": 18572, "nombre": "Prosciutto e portobello", "detalle": "Pomodoro italiano, fior di latte, jamón, portobellos, pesto de tomates secos, perejil y oliva", "precios": [{"precio": 25223}]},
+            {"id": 18545, "nombre": "Provola affumicata", "detalle": "Salsa bechamel, mozzarella, provola ahumada, papa, romero y oliva", "precios": [{"precio": 25223}], "sinCarne": true},
+            {"id": 25451, "nombre": "Fungi Di Bosco", "detalle": "Crema de hongos, mozzarella, jamón, portobellos marinados, albahaca, pimienta y aceite de trufa", "precios": [{"precio": 27780}]},
+            {"id": 23601, "nombre": "Provola e Peppe", "detalle": "Pomodoro italiano, mozzarella fior di latte, provola ahumada, albahaca, pimienta negra y oliva", "precios": [{"precio": 25223}], "sinCarne": true},
             {"id": 24321, "nombre": "Pera Ribelle", "detalle": "Bechamel, mozzarella, queso azul, peras asadas, nueces picadas y miel picante", "precios": [{"precio": 25223}], "sinCarne": true}
           ]
         },
@@ -1446,7 +1440,6 @@
           "platos": [
             {"id": 1, "nombre": "Combo Cheese doble", "detalle": "Una hamburguesa doble con queso, papas y gaseosa", "precios": [{"precio": 17900}], "pago": {"recargo": 14.189944}},
             {"id": 2, "nombre": "Dos Cuarto de Libra dobles", "detalle": "Dos dobles con queso, cebolla morada, ketchup y mostaza, con papas", "precios": [{"precio": 29500}], "rinde": {"n": 2, "tam": "Doble", "cheddar": true}, "pago": {"recargo": 16.745763}},
-            {"id": 3, "nombre": "Dos Bacon Cheese", "detalle": "Dos con queso, salsa gebum y panceta, con papas. La carta no aclara si son simples o dobles", "precios": [{"precio": 30500}], "pago": {"recargo": 14.42623}},
             {"id": 4, "nombre": "Dos Big dobles", "detalle": "Dos dobles con cheddar, lechuga, cebolla, pepinillos y salsa big, con papas", "precios": [{"precio": 30500}], "rinde": {"n": 2, "tam": "Doble", "cheddar": true}, "pago": {"recargo": 14.42623}}
           ]
         },
@@ -1457,8 +1450,6 @@
             {"id": 5, "nombre": "Cheeseburger", "detalle": "Carne y queso. Con papas", "precios": [{"tam": "Simple", "precio": 15220}, {"tam": "Doble", "precio": 17220}, {"tam": "Triple", "precio": 19450}], "papas": true},
             {"id": 6, "nombre": "Cuarto de Libra", "detalle": "Queso, cebolla morada, ketchup y mostaza. Con papas", "precios": [{"tam": "Simple", "precio": 15220}, {"tam": "Doble", "precio": 17220}], "papas": true},
             {"id": 7, "nombre": "Tasty", "detalle": "Queso, cebolla morada, lechuga, tomate y salsa tasty. Con papas", "precios": [{"tam": "Simple", "precio": 15220}, {"tam": "Deluxe simple", "precio": 16450}, {"tam": "Doble", "precio": 17220}, {"tam": "Deluxe doble", "precio": 18450}], "papas": true},
-            {"id": 8, "nombre": "Bacon Cheese", "detalle": "Queso, salsa gebum y panceta. Con papas", "precios": [{"tam": "Simple", "precio": 15450}, {"tam": "Doble", "precio": 17450}], "papas": true},
-            {"id": 9, "nombre": "Crispy", "detalle": "Queso, cebolla crispy, salsa gebum y panceta. Con papas", "precios": [{"tam": "Simple", "precio": 15450}, {"tam": "Doble", "precio": 17450}], "papas": true},
             {"id": 10, "nombre": "Big", "detalle": "Edición limitada. Pan de papa con sésamo, cheddar, lechuga, cebolla, pepinillos y salsa big. Con papas", "precios": [{"tam": "Simple", "precio": 15450}, {"tam": "Doble", "precio": 17450}], "papas": true}
           ]
         },
@@ -1489,7 +1480,6 @@
           "platos": [
             {"id": 20, "nombre": "Medallón con queso", "detalle": "", "precios": [{"precio": 3900}]},
             {"id": 21, "nombre": "Medallón veggie", "detalle": "NotCo", "precios": [{"precio": 3900}], "apto": {"vegetariano": true}},
-            {"id": 22, "nombre": "Panceta", "detalle": "", "precios": [{"precio": 1600}]},
             {"id": 23, "nombre": "Queso", "detalle": "", "precios": [{"precio": 1500}]},
             {"id": 24, "nombre": "Pepinillos", "detalle": "", "precios": [{"precio": 400}]},
             {"id": 25, "nombre": "Dip gebum", "detalle": "", "precios": [{"precio": 900}]},
@@ -1573,10 +1563,10 @@
       "direccion": "Av. Montevideo 1882, entre 20 y 21 (en Delle Arti)",
       "pedir": "Carta web",
       "entrega": "Delivery y retiro por Delle Arti",
-      "demora": "sin confirmar",
+      "demora": "30 a 45 min",
       "horario": null,
       "notas": [
-        "Es la hamburguesería de Delle Arti. Dice que abre de lunes a lunes, sin dar la hora: Delle Arti atiende de 19:30 a 22:50.",
+        "Es la hamburguesería de Delle Arti. Dice que abre de lunes a lunes. El 30/12 su carta decía abierto hasta las 22:50, como Delle Arti, que atiende de 19:30 a 22:50.",
         "En efectivo, la de un medallón baja de $ 15.500 a $ 14.000."
       ],
       "referencia": 2,
