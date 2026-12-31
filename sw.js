@@ -1,8 +1,8 @@
 /* Guarda la app en el teléfono para que abra sin conexión.
    La página, el código y los precios se piden siempre a la red primero; si no hay, se usa la última copia.
    Las letras y los íconos no cambian: salen de la copia. */
-const COPIA = 'menues-v6';
-const FIJOS = ['fuentes/bagel.woff2', 'fuentes/figtree.woff2', 'icono-192.png', 'icono-512.png'];
+const COPIA = 'menues-v7';
+const FIJOS = ['fuentes/gabarito.woff2', 'icono-192.png', 'icono-512.png'];
 const ARCHIVOS = ['./', 'estilo.css', 'dibujos.js', 'app.js', 'datos.json', 'manifest.json', ...FIJOS];
 
 self.addEventListener('install', e => e.waitUntil(

@@ -3,11 +3,10 @@
 <head>
 <meta charset="utf-8">
 <title>Menúes de Berisso</title>
-<meta name="claude:search" content="Guía de menúes de deliverys de Berisso, Argentina: hamburguesas, pizzas, empanadas, sushi, milanesas, wraps y más, con el precio que publica cada local, de dónde salió y la fecha. Se comparan precios por tamaño y para varias personas, se ve quién está abierto, se sortea qué pedir, se arma un pedido y se divide la cuenta, y se guardan locales, pedidos y platos favoritos en perfiles opcionales, con un álbum de hamburguesas probadas. Fondo amarillo cheddar con hamburguesas dibujadas capa por capa. También: comparador de delivery, carta digital, food menu finder.">
+<meta name="claude:search" content="Guía de menúes de deliverys de Berisso, Argentina: hamburguesas, pizzas, empanadas, sushi, milanesas, wraps y más, con el precio que publica cada local, de dónde salió y la fecha. Se comparan precios por tamaño y para varias personas, se ve quién está abierto, se sortea qué pedir, se arma un pedido y se divide la cuenta, y se guardan locales, pedidos y platos favoritos en perfiles opcionales, con un álbum de hamburguesas probadas. Muestra un plato por pantalla, en rojo tomate y amarillo, con hamburguesas dibujadas capa por capa; también un duelo para decidir y una lista de precios. También: comparador de delivery, carta digital, food menu finder.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#ffcf3f" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#42204a" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#d42d14">
 <meta name="apple-mobile-web-app-title" content="Menúes">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" href="icono-192.png">
@@ -15,23 +14,16 @@
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-<header class="campo"><div class="w top">
-  <h1>Menúes de Berisso</h1>
-  <p>Dónde pedir, con el precio de cada carta.</p>
-  <label class="busca"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="9.5" cy="9.5" r="6.5"/><path d="m14.5 14.5 5 5"/></svg>
-  <input id="q" type="search" placeholder="Buscar: roquefort, sushi, pizza" aria-label="Buscar plato, ingrediente o local" autocomplete="off" list="sug" enterkeyhint="search"></label><datalist id="sug"></datalist>
+<header id="arriba"></header>
+<div class="buscador"><div class="w">
+  <label class="busca"><svg width="26" height="26" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="9.5" cy="9.5" r="6.5"/><path d="m14.5 14.5 5 5"/></svg>
+  <input id="q" type="search" placeholder="Roquefort, sushi, Gebum" aria-label="Buscar plato, ingrediente o local" autocomplete="off" list="sug" enterkeyhint="search"></label><datalist id="sug"></datalist>
   <div class="inst" id="inst" hidden><span id="insttxt">Tenela como app en tu teléfono.</span><button class="btn" id="instbtn">Instalar</button></div>
-</div></header>
-<nav aria-label="Secciones"><div class="w">
-  <a href="#locales"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.500 12 4l9 7.500M5.500 9.500V20h13V9.500M10 20v-5.500h4V20"/></svg>Inicio</a>
-  <a href="#comparar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h8M4 12h12M4 18h16"/></svg>Comparar</a>
-  <a href="#promos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 4.500h8l9 9-7 7-9-9z"/><path d="M8 9h.01"/></svg>Promos</a>
-  <a href="#pedido"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4zM8.500 8a3.500 4 0 0 1 7 0"/></svg>Pedido<b id="cant" hidden></b></a>
-  <a href="#perfil"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.500C5 15.500 3 12 3 8.700A4.700 4.700 0 0 1 12 6.800a4.700 4.700 0 0 1 9 1.900c0 3.300-2 6.800-9 11.800z"/></svg>Guardados</a>
-</div></nav>
-<main id="m"><div class="w sec"><p>Cargando los menúes.</p></div></main>
+</div></div>
+<main id="m"><div class="w hoja1"><p>Cargando los menúes.</p></div></main>
 <footer><div class="w"><p>Página independiente, sin relación con los locales. Los dibujos se arman con los ingredientes que nombra cada carta, no son fotos del plato. Antes de pedir, mirá el precio en la carta del local. <a href="#fuentes">De dónde sale cada dato</a>.</p></div></footer>
 <dialog id="hoja" class="hoja" aria-label="Plato"></dialog>
+<dialog id="filt" class="filt" aria-label="Qué buscás"></dialog>
 <div id="toast" class="toast" role="status" hidden></div>
 <script src="dibujos.js"></script>
 <script src="app.js"></script>

@@ -6,8 +6,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#ffcf3f",
-  "theme_color": "#ffcf3f",
+  "background_color": "#d42d14",
+  "theme_color": "#d42d14",
   "icons": [
     {
       "src": "icono-192.png",
@@ -30,19 +30,19 @@
   ],
   "shortcuts": [
     {
-      "name": "Comparar precios",
-      "url": "./#comparar"
+      "name": "Lista de precios",
+      "url": "./#lista"
     },
     {
-      "name": "Que elija la app",
-      "url": "./#elegir"
+      "name": "Duelo",
+      "url": "./#duelo"
     },
     {
       "name": "El pedido",
       "url": "./#pedido"
     },
     {
-      "name": "Mi perfil",
+      "name": "Guardados",
       "url": "./#perfil"
     }
   ]
