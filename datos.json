@@ -20,7 +20,9 @@
         [["11:00", "14:00"], ["19:30", "23:30"]],
         [["11:30", "15:00"], ["19:30", "23:30"]]
       ],
-      "notas": ["El 28/12 su carta ofrecía 10% de descuento en efectivo. El 30/12, leída con el local cerrado, no se veía: preguntá antes."],
+      "notas": [
+        "El 28/12 su carta ofrecía 10% de descuento en efectivo. El 30/12, leída con el local cerrado, no se veía: preguntá antes."
+      ],
       "referencia": 10952,
       "fuente": {"nombre": "Carta web del local", "url": "https://conos.restosimple.com/", "fecha": "2026-12-30", "porPlato": true},
       "menu": [
@@ -55,11 +57,11 @@
           "rubro": "Papas fritas",
           "tipo": "papas",
           "platos": [
-            {"id": 19031, "nombre": "Aros de cebolla", "detalle": "Con papas fritas", "precios": [{"precio": 12500}]},
+            {"id": 19031, "nombre": "Aros de cebolla", "detalle": "Con papas fritas", "precios": [{"precio": 12500}], "sinCarne": true},
             {"id": 18129, "nombre": "Nuggets", "detalle": "Con papas fritas", "precios": [{"precio": 13000}], "tipo": "pollo"},
-            {"id": 8436, "nombre": "Papas clásicas", "detalle": "Papas fritas clásicas", "precios": [{"precio": 13500}]},
+            {"id": 8436, "nombre": "Papas clásicas", "detalle": "Papas fritas clásicas", "precios": [{"precio": 13500}], "sinCarne": true},
             {"id": 8437, "nombre": "Papas cheddar, panceta y verdeo", "detalle": "Cheddar, panceta y verdeo", "precios": [{"precio": 15500}]},
-            {"id": 8439, "nombre": "Papas huevo", "detalle": "Dos huevos a la plancha, verdeo", "precios": [{"precio": 15500}]}
+            {"id": 8439, "nombre": "Papas huevo", "detalle": "Dos huevos a la plancha, verdeo", "precios": [{"precio": 15500}], "sinCarne": true}
           ]
         },
         {
@@ -93,7 +95,8 @@
             {"id": 17781, "nombre": "Sprite lata 354 ml", "detalle": "", "precios": [{"precio": 2500}]}
           ]
         }
-      ]
+      ],
+      "ig": {"seg": 16725, "gusta": 100, "n": 12, "ultima": "2026-12-21", "visto": "2026-12-30"}
     },
     {
       "id": "carneychapa",
@@ -134,7 +137,7 @@
             {"id": 10365, "nombre": "Crispy Krush", "detalle": "Pan de papa, medallón smasheado, cheddar, cebolla crispy y alioli. Va con papas", "precios": [{"tam": "Simple", "precio": 12900}, {"tam": "Doble", "precio": 15590}, {"tam": "Triple", "precio": 17990}], "papas": true},
             {"id": 10362, "nombre": "La Criolla", "detalle": "Pan de papa, medallón smasheado, provoleta, queso danbo, lechuga, cebolla salteada y salsa criolla. Va con papas", "precios": [{"tam": "Simple", "precio": 12900}, {"tam": "Doble", "precio": 15590}, {"tam": "Triple", "precio": 17990}], "papas": true},
             {"id": 10364, "nombre": "Pollo Crunch BBQ", "detalle": "Pan de papa, medallón de pollo crispy, bbq, cebolla caramelizada, cheddar y bacon. Va con papas", "precios": [{"precio": 13490}], "papas": true},
-            {"id": 10366, "nombre": "Green Quinoa", "detalle": "Pan de papa, medallón de quinoa y provenzal, alioli, berenjenas en escabeche, lechuga y queso danbo. Va con papas", "precios": [{"tam": "Simple", "precio": 13490}, {"tam": "Doble", "precio": 14190}], "papas": true}
+            {"id": 10366, "nombre": "Green Quinoa", "detalle": "Pan de papa, medallón de quinoa y provenzal, alioli, berenjenas en escabeche, lechuga y queso danbo. Va con papas", "precios": [{"tam": "Simple", "precio": 13490}, {"tam": "Doble", "precio": 14190}], "papas": true, "apto": {"vegetariano": true}}
           ]
         },
         {
@@ -162,7 +165,7 @@
             {"id": 10346, "nombre": "Papas Dallas", "detalle": "Papas fritas, ternera desmenuzada, cheddar fundido, huevos a la chapa y chimi ahumado. Para compartir", "precios": [{"precio": 12290}], "tipo": "papas"},
             {"id": 10347, "nombre": "Papas Crispy", "detalle": "Papas fritas, cubos de pollo crispy, cheddar fundido, panceta crocante y verdeo. Para compartir", "precios": [{"precio": 12290}], "tipo": "papas"},
             {"id": 10345, "nombre": "Papas bacon cheddar", "detalle": "Papas fritas con cheddar fundido, lluvia de panceta crocante y verdeo. Para compartir", "precios": [{"precio": 12290}], "tipo": "papas"},
-            {"id": 10344, "nombre": "Papas CyC", "detalle": "Papas crujientes. Para compartir", "precios": [{"precio": 9990}], "tipo": "papas"}
+            {"id": 10344, "nombre": "Papas CyC", "detalle": "Papas crujientes. Para compartir", "precios": [{"precio": 9990}], "tipo": "papas", "sinCarne": true}
           ]
         },
         {
@@ -183,7 +186,8 @@
             {"id": 10326, "nombre": "Sprite 2.25", "detalle": "", "precios": [{"precio": 6990}]}
           ]
         }
-      ]
+      ],
+      "ig": {"seg": 9140, "gusta": 20, "n": 12, "ultima": "2026-12-20", "visto": "2026-12-30"}
     },
     {
       "id": "burguesita",
@@ -196,8 +200,18 @@
       "pedir": "Carta web o WhatsApp",
       "entrega": "Delivery y retiro",
       "demora": "45 min",
-      "horario": [[["19:00", "23:30"]], [["19:00", "23:30"]], [], [["19:00", "23:30"]], [["19:00", "23:30"]], [], [["19:00", "23:00"]]],
-      "notas": ["La carta no dice si las hamburguesas vienen con papas."],
+      "horario": [
+        [["19:00", "23:30"]],
+        [["19:00", "23:30"]],
+        [],
+        [["19:00", "23:30"]],
+        [["19:00", "23:30"]],
+        [],
+        [["19:00", "23:00"]]
+      ],
+      "notas": [
+        "La carta no dice si las hamburguesas vienen con papas."
+      ],
       "referencia": 8693,
       "fuente": {"nombre": "Carta web del local", "url": "https://burguesita.restosimple.com/", "fecha": "2026-12-30", "porPlato": true},
       "menu": [
@@ -220,7 +234,7 @@
             {"id": 8694, "nombre": "La Burguesita", "detalle": "Medallón de carne 180gr, lechuga, tomate, cheddar, bacon, cebolla morada, huevo, salsa americana", "precios": [{"tam": "Simple", "precio": 15000}, {"tam": "Doble", "precio": 18000}, {"tam": "Triple", "precio": 21000}]},
             {"id": 8695, "nombre": "Bacon", "detalle": "Medallón de carne 120gr, cheddar, bacon, cebolla morada, salsa americana", "precios": [{"tam": "Simple", "precio": 13000}, {"tam": "Doble", "precio": 16000}, {"tam": "Triple", "precio": 19000}]},
             {"id": 8696, "nombre": "Oklahoma", "detalle": "Medallón de carne 120gr, cheddar, cebolla, pepinillos, mostaza", "precios": [{"tam": "Simple", "precio": 12500}, {"tam": "Doble", "precio": 15500}, {"tam": "Triple", "precio": 18500}]},
-            {"id": 8697, "nombre": "Vegetariana", "detalle": "Medallón veggie, lechuga, tomate, cheddar, cebolla morada, huevo, salsa Burguesita", "precios": [{"precio": 13500}]},
+            {"id": 8697, "nombre": "Vegetariana", "detalle": "Medallón veggie, lechuga, tomate, cheddar, cebolla morada, huevo, salsa Burguesita", "precios": [{"precio": 13500}], "apto": {"vegetariano": true}},
             {"id": 8698, "nombre": "Americana", "detalle": "Medallón de carne 120gr, cheddar, salsa americana, lechuga, tomate, cebolla", "precios": [{"tam": "Simple", "precio": 13000}, {"tam": "Doble", "precio": 16000}, {"tam": "Triple", "precio": 19000}]},
             {"id": 8699, "nombre": "Crispy", "detalle": "Medallón de carne 120gr, queso dambo, queso azul, cebolla crispy, salsa aioli", "precios": [{"tam": "Simple", "precio": 13500}, {"tam": "Doble", "precio": 16500}, {"tam": "Triple", "precio": 19500}]},
             {"id": 15079, "nombre": "Cuarto de Libra", "detalle": "Medallón de carne 120gr, cheddar, pepinillos, cebolla morada, mostaza, ketchup", "precios": [{"tam": "Simple", "precio": 13500}, {"tam": "Doble", "precio": 16500}, {"tam": "Triple", "precio": 19500}]},
@@ -235,33 +249,36 @@
             {"id": 8685, "nombre": "Empanada de pollo", "detalle": "", "precios": [{"precio": 3000}]},
             {"id": 8687, "nombre": "Empanada de jamón y queso", "detalle": "", "precios": [{"precio": 3000}]},
             {"id": 8689, "nombre": "Empanada de super roquefort", "detalle": "Jamón, queso, muzzarella, nueces", "precios": [{"precio": 3000}]},
-            {"id": 8686, "nombre": "Empanada de humita", "detalle": "", "precios": [{"precio": 3000}]},
-            {"id": 8688, "nombre": "Empanada de roquefort", "detalle": "", "precios": [{"precio": 3000}]},
-            {"id": 10526, "nombre": "Empanada de verdura", "detalle": "Acelga", "precios": [{"precio": 3000}]},
+            {"id": 8686, "nombre": "Empanada de humita", "detalle": "", "precios": [{"precio": 3000}], "sinCarne": true},
+            {"id": 8688, "nombre": "Empanada de roquefort", "detalle": "", "precios": [{"precio": 3000}], "sinCarne": true},
+            {"id": 10526, "nombre": "Empanada de verdura", "detalle": "Acelga", "precios": [{"precio": 3000}], "sinCarne": true},
             {"id": 10728, "nombre": "Empanada de pollo y verdeo", "detalle": "Pollo con crema de verdeo", "precios": [{"precio": 3000}]},
-            {"id": 10730, "nombre": "Empanada de cebolla y muzzarella", "detalle": "", "precios": [{"precio": 3000}]}
+            {"id": 10730, "nombre": "Empanada de cebolla y muzzarella", "detalle": "", "precios": [{"precio": 3000}], "sinCarne": true}
           ]
         },
         {
           "rubro": "Pizzas",
           "tipo": "pizza",
           "platos": [
-            {"id": 8682, "nombre": "Pizza roquefort", "detalle": "Salsa de tomate, muzzarella, roquefort", "precios": [{"precio": 18000}]},
-            {"id": 25467, "nombre": "Pizza individual 4 quesos", "detalle": "", "precios": [{"precio": 11700}]},
+            {"id": 8682, "nombre": "Pizza roquefort", "detalle": "Salsa de tomate, muzzarella, roquefort", "precios": [{"precio": 18000}], "sinCarne": true},
+            {"id": 25467, "nombre": "Pizza individual 4 quesos", "detalle": "", "precios": [{"precio": 11700}], "sinCarne": true},
             {"id": 25462, "nombre": "Pizza individual de calabresa", "detalle": "", "precios": [{"precio": 10800}]},
             {"id": 25463, "nombre": "Pizza individual de jamón y morrón", "detalle": "", "precios": [{"precio": 11800}]},
-            {"id": 25468, "nombre": "Pizza individual de verdura", "detalle": "", "precios": [{"precio": 11700}]},
-            {"id": 25464, "nombre": "Pizza individual muzzarella", "detalle": "", "precios": [{"precio": 9600}]},
+            {"id": 25468, "nombre": "Pizza individual de verdura", "detalle": "", "precios": [{"precio": 11700}], "sinCarne": true},
+            {"id": 25464, "nombre": "Pizza individual muzzarella", "detalle": "", "precios": [{"precio": 9600}], "sinCarne": true},
             {"id": 25466, "nombre": "Pizza individual primavera", "detalle": "", "precios": [{"precio": 11700}]},
-            {"id": 25465, "nombre": "Pizza individual roquefort", "detalle": "", "precios": [{"precio": 10800}]}
+            {"id": 25465, "nombre": "Pizza individual roquefort", "detalle": "", "precios": [{"precio": 10800}], "sinCarne": true}
           ]
         },
         {
           "rubro": "Acompañamientos",
           "tipo": "papas",
-          "platos": [{"id": 8701, "nombre": "Porción de papas fritas", "detalle": "", "precios": [{"precio": 15000}]}]
+          "platos": [
+            {"id": 8701, "nombre": "Porción de papas fritas", "detalle": "", "precios": [{"precio": 15000}], "sinCarne": true}
+          ]
         }
-      ]
+      ],
+      "ig": {"seg": 7740, "gusta": 46, "n": 10, "ultima": "2026-12-21", "visto": "2026-12-30"}
     },
     {
       "id": "soul",
@@ -310,7 +327,7 @@
             {"id": 10055, "nombre": "Gran Tasty Bacon", "detalle": "Pan brioche, salsa tasty, lechuga, tomate, cheddar y bacon. Viene con papas fritas", "precios": [{"tam": "Simple", "precio": 13490}, {"tam": "Doble", "precio": 16090}, {"tam": "Triple", "precio": 19090}], "papas": true},
             {"id": 10054, "nombre": "Mega Argenta", "detalle": "Pan de queso, provoleta, danbo, lechuga, salsa criolla y alioli. Viene con papas fritas", "precios": [{"tam": "Simple", "precio": 13490}, {"tam": "Doble", "precio": 16090}, {"tam": "Triple", "precio": 19090}], "papas": true},
             {"id": 10056, "nombre": "Gran Pollo Crispy", "detalle": "Pan brioche, medallón de pollo crispy, salsa mil islas, lechuga, cebolla morada, cheddar y bacon. Viene con papas", "precios": [{"precio": 12990}], "papas": true},
-            {"id": 10058, "nombre": "Vegeta Soul", "detalle": "Pan brioche, salsa mil islas, medallón de quinoa, queso danbo, mix de verdes, cebolla crispy y berenjenas en escabeche. Viene con papas fritas", "precios": [{"tam": "Simple", "precio": 12990}, {"tam": "Doble", "precio": 15490}], "papas": true}
+            {"id": 10058, "nombre": "Vegeta Soul", "detalle": "Pan brioche, salsa mil islas, medallón de quinoa, queso danbo, mix de verdes, cebolla crispy y berenjenas en escabeche. Viene con papas fritas", "precios": [{"tam": "Simple", "precio": 12990}, {"tam": "Doble", "precio": 15490}], "papas": true, "apto": {"vegetariano": true}}
           ]
         },
         {
@@ -360,7 +377,8 @@
             {"id": 10039, "nombre": "Sprite 2.25", "detalle": "", "precios": [{"precio": 6990}]}
           ]
         }
-      ]
+      ],
+      "ig": {"seg": 8975, "gusta": 12, "n": 12, "ultima": "2026-12-22", "visto": "2026-12-30"}
     },
     {
       "id": "mothertrucker",
@@ -382,7 +400,9 @@
         [["12:00", "15:00"], ["19:30", "23:00"]],
         [["19:30", "23:00"]]
       ],
-      "notas": ["La carta dice en un lado que cierra 23:00 y en otro 23:30. Acá va 23:00."],
+      "notas": [
+        "La carta dice en un lado que cierra 23:00 y en otro 23:30. Acá va 23:00."
+      ],
       "referencia": 4280,
       "fuente": {"nombre": "Carta web del local", "url": "https://elmothertrucker.restosimple.com/", "fecha": "2026-12-30", "porPlato": true},
       "menu": [
@@ -413,8 +433,8 @@
           "rubro": "Papas fritas",
           "tipo": "papas",
           "platos": [
-            {"id": 4293, "nombre": "Papas tradicionales", "detalle": "Porción", "precios": [{"precio": 8000}]},
-            {"id": 4294, "nombre": "Papas a caballo", "detalle": "Porción, con huevos a la plancha", "precios": [{"precio": 9500}]},
+            {"id": 4293, "nombre": "Papas tradicionales", "detalle": "Porción", "precios": [{"precio": 8000}], "sinCarne": true},
+            {"id": 4294, "nombre": "Papas a caballo", "detalle": "Porción, con huevos a la plancha", "precios": [{"precio": 9500}], "sinCarne": true},
             {"id": 4295, "nombre": "Papas con cheddar y panceta", "detalle": "Porción", "precios": [{"precio": 10000}]}
           ]
         },
@@ -434,7 +454,13 @@
             {"id": 14377, "nombre": "Heineken lata", "detalle": "", "precios": [{"precio": 4700}]}
           ]
         }
-      ]
+      ],
+      "promos": [
+        {"dias": [2], "titulo": "Onion Grill con 15% menos", "detalle": "Es la burger del día de los martes, con cualquier medio de pago.", "plato": 8728, "pct": 15, "visto": "2026-12-30", "publicado": "2026-10-13", "url": "https://www.instagram.com/elmothertrucker/p/Dec51NbO88V/"},
+        {"dias": [2, 3, 4, 5], "titulo": "Mediodía: cheddar con papas", "detalle": "Simple a $ 8.500 y doble a $ 10.000, de 12:00 a 15:00. Está en un destacado de noviembre de 2026.", "visto": "2026-12-30", "url": "https://www.instagram.com/elmothertrucker/"},
+        {"dias": [6, 0], "titulo": "25% de reintegro con Cuenta DNI", "detalle": "Pagando con QR. Tope de $ 8.000 por semana y por persona.", "visto": "2026-12-30", "publicado": "2026-10-24", "url": "https://www.instagram.com/elmothertrucker/p/De5OtJLuQqH/"}
+      ],
+      "ig": {"seg": 16870, "gusta": 94, "n": 12, "ultima": "2026-12-20", "visto": "2026-12-30", "nota": "La cuenta es también de la sucursal de La Plata."}
     },
     {
       "id": "hdb",
@@ -456,7 +482,9 @@
         [["19:00", "23:00"]],
         [["19:00", "23:00"]]
       ],
-      "notas": ["Pagando en efectivo, la doble y la triple salen menos que su precio de lista: están en el primer rubro."],
+      "notas": [
+        "Pagando en efectivo, la doble y la triple salen menos que su precio de lista: están en el primer rubro."
+      ],
       "referencia": {"Simple": 8853, "Doble": 8857, "Triple": 8857},
       "fuente": {"nombre": "Carta web del local", "url": "https://hamburguesadebarrio.restosimple.com/", "fecha": "2026-12-30", "porPlato": true},
       "menu": [
@@ -487,10 +515,10 @@
           "rubro": "Papas",
           "tipo": "papas",
           "platos": [
-            {"id": 8845, "nombre": "Caja de papas solas", "detalle": "", "precios": [{"precio": 9000}]},
-            {"id": 8846, "nombre": "Caja de papas con cheddar", "detalle": "", "precios": [{"precio": 11000}]},
+            {"id": 8845, "nombre": "Caja de papas solas", "detalle": "", "precios": [{"precio": 9000}], "sinCarne": true},
+            {"id": 8846, "nombre": "Caja de papas con cheddar", "detalle": "", "precios": [{"precio": 11000}], "sinCarne": true},
             {"id": 8847, "nombre": "Caja de papas con cheddar y panceta", "detalle": "", "precios": [{"precio": 13000}]},
-            {"id": 8848, "nombre": "Extra papas", "detalle": "", "precios": [{"precio": 5000}]}
+            {"id": 8848, "nombre": "Extra papas", "detalle": "", "precios": [{"precio": 5000}], "sinCarne": true}
           ]
         },
         {
@@ -509,7 +537,7 @@
             {"id": 9308, "nombre": "Papas pay", "detalle": "", "precios": [{"precio": 800}]},
             {"id": 9309, "nombre": "Mayonesa de ajo", "detalle": "", "precios": [{"precio": 1000}]},
             {"id": 9310, "nombre": "Muzzarella", "detalle": "", "precios": [{"precio": 800}]},
-            {"id": 9455, "nombre": "Pan sin TACC", "detalle": "La carta lo muestra a $ 0. No aclara nada sobre contaminación cruzada: si sos celíaco, preguntale al local", "precios": [{"precio": 0}]}
+            {"id": 9455, "nombre": "Pan sin TACC", "detalle": "La carta lo muestra a $ 0. No aclara nada sobre contaminación cruzada: si sos celíaco, preguntale al local", "precios": [{"precio": 0}], "apto": {"tacc": "es solo el pan: preguntá por el resto y por la contaminación cruzada"}}
           ]
         },
         {
@@ -521,7 +549,8 @@
             {"id": 10617, "nombre": "Sprite 1.5 L", "detalle": "", "precios": [{"precio": null, "estado": "agotado"}]}
           ]
         }
-      ]
+      ],
+      "ig": {"seg": 15388, "gusta": 44, "n": 12, "ultima": "2026-12-02", "visto": "2026-12-30"}
     },
     {
       "id": "sanders",
@@ -567,7 +596,7 @@
             {"id": 21053, "nombre": "Sanders Pop's", "detalle": "Con papas fritas y salsa a elección", "precios": [{"tam": "15 unidades", "precio": 12290}, {"tam": "20 unidades", "precio": 15490}], "tipo": "pollo"},
             {"id": 10014, "nombre": "Papas Crispy", "detalle": "Papas fritas, pollo crispy, cheddar fundido y panceta crocante", "precios": [{"precio": 12990}]},
             {"id": 10013, "nombre": "Papas bacon cheddar", "detalle": "Porción para compartir", "precios": [{"precio": 12990}]},
-            {"id": 10012, "nombre": "Papas fritas", "detalle": "Porción para compartir", "precios": [{"precio": 9990}]}
+            {"id": 10012, "nombre": "Papas fritas", "detalle": "Porción para compartir", "precios": [{"precio": 9990}], "sinCarne": true}
           ]
         },
         {
@@ -604,7 +633,8 @@
             {"id": 10021, "nombre": "Coca Cola 500 ml", "detalle": "", "precios": [{"precio": 3700}]}
           ]
         }
-      ]
+      ],
+      "ig": {"seg": 4218, "gusta": 37, "n": 12, "ultima": "2026-12-29", "visto": "2026-12-30"}
     },
     {
       "id": "chevere",
@@ -617,7 +647,9 @@
       "demora": "sin confirmar",
       "horario": null,
       "pausado": true,
-      "notas": ["El 30/12/2026 Rappi lo seguía mostrando sin disponibilidad. Los precios pueden estar viejos, por eso no entra en Comparar."],
+      "notas": [
+        "El 30/12/2026 Rappi lo seguía mostrando sin disponibilidad. Los precios pueden estar viejos, por eso no entra en Comparar."
+      ],
       "referencia": null,
       "fuente": {"nombre": "Rappi", "url": "https://www.rappi.com.ar/restaurantes/255322-chevere-burger", "fecha": "2026-12-30"},
       "menu": [
@@ -639,14 +671,15 @@
           "rubro": "Papas y combos",
           "tipo": "papas",
           "platos": [
-            {"id": 9, "nombre": "Papas", "detalle": "", "precios": [{"precio": 4000}]},
+            {"id": 9, "nombre": "Papas", "detalle": "", "precios": [{"precio": 4000}], "sinCarne": true},
             {"id": 10, "nombre": "Papas con supremitas", "detalle": "", "precios": [{"precio": 14600}], "tipo": "pollo"},
             {"id": 11, "nombre": "Combo chicken", "detalle": "", "precios": [{"precio": 14000}], "tipo": "pollo"},
             {"id": 12, "nombre": "Kid 1", "detalle": "", "precios": [{"precio": 15000}], "tipo": "promo"},
             {"id": 13, "nombre": "Kids 2", "detalle": "", "precios": [{"precio": 16500}], "tipo": "promo"}
           ]
         }
-      ]
+      ],
+      "ig": {"seg": 13658, "gusta": 40, "n": 12, "ultima": "2026-06-16", "visto": "2026-12-30"}
     },
     {
       "id": "mrtasty",
@@ -668,7 +701,9 @@
         [["11:30", "24:00"]],
         [["11:30", "24:00"]]
       ],
-      "notas": ["Es la sucursal de Berisso de una cadena. No publica los precios, por eso no entra en Comparar."],
+      "notas": [
+        "Es la sucursal de Berisso de una cadena. No publica los precios, por eso no entra en Comparar."
+      ],
       "referencia": null,
       "fuente": {"nombre": "BurgerMaps, guía de hamburgueserías", "url": "https://burgermaps.site/#/mr-tasty-berisso", "fecha": "2026-12-30"},
       "menu": [
@@ -697,7 +732,8 @@
             {"id": 13, "nombre": "Queso de Pollo", "detalle": "Medallón de pollo y cheddar", "precios": [{"precio": null, "estado": "sin confirmar"}]}
           ]
         }
-      ]
+      ],
+      "ig": {"seg": 911139, "gusta": 2508, "n": 9, "ultima": "2026-12-29", "visto": "2026-12-30", "nota": "Es la cuenta de toda la cadena, no solo de Berisso."}
     },
     {
       "id": "berissoburgers",
@@ -709,7 +745,10 @@
       "entrega": "sin confirmar",
       "demora": "sin confirmar",
       "horario": null,
-      "notas": ["Reabrió en diciembre de 2026 y todavía no publica un horario fijo: preguntá antes.", "En Instagram es @berissoburgers."],
+      "notas": [
+        "Reabrió en diciembre de 2026 y todavía no publica un horario fijo: preguntá antes.",
+        "En Instagram es @berissoburgers."
+      ],
       "referencia": 1,
       "fuente": {"nombre": "Instagram, carta de diciembre de 2026", "url": "https://www.instagram.com/berissoburgers/", "fecha": "2026-12-30"},
       "menu": [
@@ -727,7 +766,7 @@
           "rubro": "Papas",
           "tipo": "papas",
           "platos": [
-            {"id": 5, "nombre": "Porción de papas extra", "detalle": "", "precios": [{"precio": 4000}]}
+            {"id": 5, "nombre": "Porción de papas extra", "detalle": "", "precios": [{"precio": 4000}], "sinCarne": true}
           ]
         },
         {
@@ -747,7 +786,8 @@
             {"id": 10, "nombre": "Gaseosa Coca o Sprite", "detalle": "", "precios": [{"precio": 2800}]}
           ]
         }
-      ]
+      ],
+      "ig": {"seg": 8766, "gusta": 30, "n": 4, "ultima": "2026-12-23", "visto": "2026-12-30"}
     },
     {
       "id": "bifu",
@@ -760,8 +800,20 @@
       "pedir": "WhatsApp",
       "entrega": "Envíos en Berisso",
       "demora": "sin confirmar",
-      "horario": [[["19:30", "23:30"]], [["19:30", "23:30"]], [["19:30", "23:30"]], [["19:30", "23:30"]], [["19:30", "23:30"]], [["19:30", "23:30"]], [["19:30", "23:30"]]],
-      "notas": ["Publica la carta y las promos del día en sus historias de Instagram.", "El 30/12 ofrecía 10% menos en efectivo en burgers y nuggets, sin contar las promos: era solo por ese día.", "La carta no dice si las hamburguesas vienen con papas. La Monkycheese sí, según su promo del mismo precio."],
+      "horario": [
+        [["19:30", "23:30"]],
+        [["19:30", "23:30"]],
+        [["19:30", "23:30"]],
+        [["19:30", "23:30"]],
+        [["19:30", "23:30"]],
+        [["19:30", "23:30"]],
+        [["19:30", "23:30"]]
+      ],
+      "notas": [
+        "Publica la carta y las promos del día en sus historias de Instagram.",
+        "El 30/12 ofrecía 10% menos en efectivo en burgers y nuggets, sin contar las promos: era solo por ese día.",
+        "La carta no dice si las hamburguesas vienen con papas. La Monkycheese sí, según su promo del mismo precio."
+      ],
       "referencia": 3,
       "fuente": {"nombre": "Instagram, historias del 30/12", "url": "https://www.instagram.com/bifuburgers/", "fecha": "2026-12-30"},
       "menu": [
@@ -794,7 +846,7 @@
             {"id": 10, "nombre": "NotWrap", "detalle": "Tortilla de trigo, pollo salteado con miel y mostaza, cheddar, lechuga, tomate, cebolla y salsa cesar", "precios": [{"tam": "Sin papas", "precio": 12000}, {"tam": "Con papas", "precio": 14000}], "tipo": "sanguche"},
             {"id": 11, "nombre": "Nuggets x10", "detalle": "Nuggets crocantes con un dip a elección, con papas", "precios": [{"precio": 10500}]},
             {"id": 12, "nombre": "Nuggets x15", "detalle": "Nuggets crocantes con dos dips a elección, con papas", "precios": [{"precio": 12000}]},
-            {"id": 13, "nombre": "Aros de cebolla", "detalle": "10 aros de cebolla con un dip a elección", "precios": [{"tam": "Sin papas", "precio": 10000}, {"tam": "Con papas", "precio": 12000}], "tipo": "papas"}
+            {"id": 13, "nombre": "Aros de cebolla", "detalle": "10 aros de cebolla con un dip a elección", "precios": [{"tam": "Sin papas", "precio": 10000}, {"tam": "Con papas", "precio": 12000}], "tipo": "papas", "sinCarne": true}
           ]
         },
         {
@@ -807,7 +859,8 @@
             {"id": 17, "nombre": "Medallón de carne y cheddar", "detalle": "", "precios": [{"precio": 3500}]}
           ]
         }
-      ]
+      ],
+      "ig": {"seg": 1184, "gusta": 15, "n": 11, "ultima": "2026-12-12", "visto": "2026-12-30"}
     },
     {
       "id": "sashas",
@@ -818,8 +871,19 @@
       "pedir": "WhatsApp, el enlace está en su Instagram",
       "entrega": "Delivery, según una cuenta de deliverys de Berisso",
       "demora": "sin confirmar",
-      "horario": [[["20:30", "23:30"]], [["20:30", "23:30"]], [["20:30", "23:30"]], [], [["20:30", "23:30"]], [["20:30", "23:30"]], [["20:30", "23:30"]]],
-      "notas": ["La carta es un destacado de Instagram de septiembre de 2026: los precios pueden haber cambiado, confirmalos.", "En Instagram es @sashasburgers.bsso."],
+      "horario": [
+        [["20:30", "23:30"]],
+        [["20:30", "23:30"]],
+        [["20:30", "23:30"]],
+        [],
+        [["20:30", "23:30"]],
+        [["20:30", "23:30"]],
+        [["20:30", "23:30"]]
+      ],
+      "notas": [
+        "La carta es un destacado de Instagram de septiembre de 2026: los precios pueden haber cambiado, confirmalos.",
+        "En Instagram es @sashasburgers.bsso."
+      ],
       "referencia": 1,
       "fuente": {"nombre": "Instagram, carta de septiembre de 2026", "url": "https://www.instagram.com/sashasburgers.bsso/", "fecha": "2026-12-30"},
       "menu": [
@@ -848,7 +912,8 @@
             {"id": 13, "nombre": "Cheddar en las papas", "detalle": "", "precios": [{"precio": 2500}]}
           ]
         }
-      ]
+      ],
+      "ig": {"seg": 2444, "gusta": 5, "n": 1, "ultima": "2026-11-26", "visto": "2026-12-30"}
     },
     {
       "id": "uma",
@@ -861,7 +926,15 @@
       "demora": "50 min",
       "vuelve": "2027-01-02",
       "cartel": "Su carta avisa: Volvemos Sábado 2 de Enero.",
-      "horario": [[["19:30", "23:00"]], [["12:00", "15:00"], ["19:30", "23:00"]], [["12:00", "15:00"], ["19:30", "23:00"]], [], [["12:00", "15:00"], ["19:30", "23:00"]], [["12:00", "15:00"], ["19:30", "23:00"]], [["12:00", "15:00"], ["19:30", "23:00"]]],
+      "horario": [
+        [["19:30", "23:00"]],
+        [["12:00", "15:00"], ["19:30", "23:00"]],
+        [["12:00", "15:00"], ["19:30", "23:00"]],
+        [],
+        [["12:00", "15:00"], ["19:30", "23:00"]],
+        [["12:00", "15:00"], ["19:30", "23:00"]],
+        [["12:00", "15:00"], ["19:30", "23:00"]]
+      ],
       "notas": [],
       "referencia": null,
       "fuente": {"nombre": "Carta web del local", "url": "https://umawraps.restosimple.com/", "fecha": "2026-12-30", "porPlato": true},
@@ -876,7 +949,8 @@
             {"id": 25329, "nombre": "Wrap BBQ pulled pork", "detalle": "Cerdo desmechado, danbo y cheddar, bacon y salsa BBQ", "precios": [{"precio": 8490}]}
           ]
         }
-      ]
+      ],
+      "ig": {"seg": 1940, "gusta": 12, "n": 12, "ultima": "2026-12-29", "visto": "2026-12-30"}
     },
     {
       "id": "lauro",
@@ -888,8 +962,19 @@
       "entrega": "Delivery y retiro",
       "demora": "45 min",
       "descEfectivo": {"pct": 10, "visto": "2026-12-30"},
-      "horario": [[["19:00", "24:00"]], [["19:00", "23:00"]], [["19:00", "23:00"]], [["19:00", "23:00"]], [["19:00", "23:00"]], [["19:00", "24:00"]], [["19:00", "24:00"]]],
-      "notas": ["Pizza napolitana en horno a leña.", "En Instagram dice que atiende desde las 20: confirmá la hora."],
+      "horario": [
+        [["19:00", "24:00"]],
+        [["19:00", "23:00"]],
+        [["19:00", "23:00"]],
+        [["19:00", "23:00"]],
+        [["19:00", "23:00"]],
+        [["19:00", "24:00"]],
+        [["19:00", "24:00"]]
+      ],
+      "notas": [
+        "Pizza napolitana en horno a leña.",
+        "En Instagram dice que atiende desde las 20: confirmá la hora."
+      ],
       "referencia": null,
       "fuente": {"nombre": "Carta web del local", "url": "https://lauropizzerie.restosimple.com/", "fecha": "2026-12-30", "porPlato": true},
       "menu": [
@@ -909,7 +994,7 @@
             {"id": 18528, "nombre": "Empanada de carne braseada", "detalle": "Carne braseada al malbec en horno a leña, con verduras caramelizadas", "precios": [{"precio": 4200}]},
             {"id": 18529, "nombre": "Empanada de jamón y queso", "detalle": "Jamón natural y extra mozzarella", "precios": [{"precio": 4200}]},
             {"id": 18527, "nombre": "Empanada de pollo", "detalle": "Pollo braseado al vino blanco con verduras caramelizadas", "precios": [{"precio": 4200}]},
-            {"id": 19679, "nombre": "Empanada de cebolla al malbec", "detalle": "Cebolla morada caramelizada, queso azul y mozzarella", "precios": [{"precio": 4200}]},
+            {"id": 19679, "nombre": "Empanada de cebolla al malbec", "detalle": "Cebolla morada caramelizada, queso azul y mozzarella", "precios": [{"precio": 4200}], "sinCarne": true},
             {"id": 18825, "nombre": "Media docena de empanadas", "detalle": "Variedades a elección", "precios": [{"precio": 22100}]},
             {"id": 18824, "nombre": "Docena de empanadas", "detalle": "Variedades a elección", "precios": [{"precio": 38890}]}
           ]
@@ -918,23 +1003,23 @@
           "rubro": "Pizzas",
           "tipo": "pizza",
           "platos": [
-            {"id": 18570, "nombre": "4 Formaggi", "detalle": "Salsa bechamel, mozzarella, reggianito, provoleta, queso azul y nueces caramelizadas", "precios": [{"precio": 25223}]},
+            {"id": 18570, "nombre": "4 Formaggi", "detalle": "Salsa bechamel, mozzarella, reggianito, provoleta, queso azul y nueces caramelizadas", "precios": [{"precio": 25223}], "sinCarne": true},
             {"id": 18564, "nombre": "Argenta", "detalle": "Pomodoro italiano, mozzarella, jamón, orégano, pesto de morrón y aceite de ajo", "precios": [{"precio": 23667}]},
             {"id": 18540, "nombre": "Asadette", "detalle": "Base blanca, fior di latte, provoleta ahumada, cebolla caramelizada al malbec, asado ahumado y ralladura de limón", "precios": [{"precio": 25223}]},
-            {"id": 18576, "nombre": "Caprese", "detalle": "Pomodoro italiano, mozzarella, tomates, pesto de albahaca, parmesano y albahaca", "precios": [{"precio": 23666}]},
-            {"id": 18547, "nombre": "Cipolla caramellata", "detalle": "Cebolla caramelizada, mozzarella, reggianito y mix de semillas", "precios": [{"precio": 23667}]},
-            {"id": 18539, "nombre": "Corazón de burrata", "detalle": "Extra pomodoro, corazón de burrata, pesto de albahaca, miel picante, reggianito y oliva", "precios": [{"precio": 25223}]},
-            {"id": 18563, "nombre": "Margherita especial", "detalle": "Pomodoro italiano, mozzarella, tomate confitado y pesto de albahaca", "precios": [{"precio": 23667}]},
-            {"id": 18538, "nombre": "Margherita Fiordi", "detalle": "Pomodoro italiano, fior di latte, albahaca fresca, pimienta negra y oliva", "precios": [{"precio": 23667}]},
-            {"id": 18560, "nombre": "Marinara (sin queso)", "detalle": "Extra pomodoro italiano, láminas de ajo, orégano, albahaca y oliva", "precios": [{"precio": 20000}]},
+            {"id": 18576, "nombre": "Caprese", "detalle": "Pomodoro italiano, mozzarella, tomates, pesto de albahaca, parmesano y albahaca", "precios": [{"precio": 23666}], "sinCarne": true},
+            {"id": 18547, "nombre": "Cipolla caramellata", "detalle": "Cebolla caramelizada, mozzarella, reggianito y mix de semillas", "precios": [{"precio": 23667}], "sinCarne": true},
+            {"id": 18539, "nombre": "Corazón de burrata", "detalle": "Extra pomodoro, corazón de burrata, pesto de albahaca, miel picante, reggianito y oliva", "precios": [{"precio": 25223}], "sinCarne": true},
+            {"id": 18563, "nombre": "Margherita especial", "detalle": "Pomodoro italiano, mozzarella, tomate confitado y pesto de albahaca", "precios": [{"precio": 23667}], "sinCarne": true},
+            {"id": 18538, "nombre": "Margherita Fiordi", "detalle": "Pomodoro italiano, fior di latte, albahaca fresca, pimienta negra y oliva", "precios": [{"precio": 23667}], "sinCarne": true},
+            {"id": 18560, "nombre": "Marinara (sin queso)", "detalle": "Extra pomodoro italiano, láminas de ajo, orégano, albahaca y oliva", "precios": [{"precio": 20000}], "sinCarne": true},
             {"id": 18546, "nombre": "Mortadella e pistacho", "detalle": "Salsa bechamel, fior di latte, mortadella con pistachos y pesto de albahaca", "precios": [{"precio": 25223}]},
-            {"id": 18531, "nombre": "Mozzarella", "detalle": "Pomodoro italiano, mozzarella, orégano y aceite de ajo", "precios": [{"precio": 22230}]},
+            {"id": 18531, "nombre": "Mozzarella", "detalle": "Pomodoro italiano, mozzarella, orégano y aceite de ajo", "precios": [{"precio": 22230}], "sinCarne": true},
             {"id": 18561, "nombre": "Pepperoni", "detalle": "Pomodoro italiano, mozzarella, pepperoni y albahaca", "precios": [{"precio": 23667}]},
-            {"id": 18537, "nombre": "Pomodoroni", "detalle": "Pomodoro italiano, stracciatella, tomates confitados, polvo de aceituna negra y ralladura de limón", "precios": [{"precio": 25223}]},
+            {"id": 18537, "nombre": "Pomodoroni", "detalle": "Pomodoro italiano, stracciatella, tomates confitados, polvo de aceituna negra y ralladura de limón", "precios": [{"precio": 25223}], "sinCarne": true},
             {"id": 18562, "nombre": "Porchetta", "detalle": "Pomodoro italiano, mozzarella, albahaca, panceta y reggianito", "precios": [{"precio": 23667}]},
             {"id": 18543, "nombre": "Rucola", "detalle": "Pomodoro italiano, mozzarella, rúcula, jamón crudo, tomates confitados y reggianito", "precios": [{"precio": 25223}]},
-            {"id": 18541, "nombre": "Tre formaggi", "detalle": "Pomodoro italiano, mozzarella, roquefort, reggianito y garrapiñadas", "precios": [{"precio": 23667}]},
-            {"id": 24321, "nombre": "Pera Ribelle", "detalle": "Bechamel, mozzarella, queso azul, peras asadas, nueces picadas y miel picante", "precios": [{"precio": 25223}]}
+            {"id": 18541, "nombre": "Tre formaggi", "detalle": "Pomodoro italiano, mozzarella, roquefort, reggianito y garrapiñadas", "precios": [{"precio": 23667}], "sinCarne": true},
+            {"id": 24321, "nombre": "Pera Ribelle", "detalle": "Bechamel, mozzarella, queso azul, peras asadas, nueces picadas y miel picante", "precios": [{"precio": 25223}], "sinCarne": true}
           ]
         },
         {
@@ -966,7 +1051,8 @@
             {"id": 18831, "nombre": "Fernet", "detalle": "Fernet Branca con Coca Cola", "precios": [{"precio": 8890}]}
           ]
         }
-      ]
+      ],
+      "ig": {"seg": 7924, "gusta": 144, "n": 11, "ultima": "2026-12-28", "visto": "2026-12-30"}
     },
     {
       "id": "templo",
@@ -979,8 +1065,18 @@
       "entrega": "Delivery en Berisso. Por envíos a Ensenada y La Plata, consultá",
       "demora": "sin confirmar",
       "descEfectivo": {"pct": 10, "visto": "2026-12-30"},
-      "horario": [[["18:00", "23:00"]], [], [["18:00", "23:00"]], [["18:00", "23:00"]], [["18:00", "23:00"]], [["18:00", "23:00"]], [["18:00", "23:00"]]],
-      "notas": ["Su carta ofrece 10% de descuento en efectivo todos los días y 15% los viernes."],
+      "horario": [
+        [["18:00", "23:00"]],
+        [],
+        [["18:00", "23:00"]],
+        [["18:00", "23:00"]],
+        [["18:00", "23:00"]],
+        [["18:00", "23:00"]],
+        [["18:00", "23:00"]]
+      ],
+      "notas": [
+        "Su carta ofrece 10% de descuento en efectivo todos los días y 15% los viernes."
+      ],
       "referencia": null,
       "fuente": {"nombre": "Carta web del local", "url": "https://templosushi.com/", "fecha": "2026-12-30"},
       "menu": [
@@ -992,7 +1088,7 @@
             {"id": 2, "nombre": "Selección II", "detalle": "30 piezas. 5 Philadelphia, 5 Spring, 5 Tropical, 5 Ebi King, 5 Dos Salmones, 3 Niguiris y 2 Geishas Salmón", "precios": [{"precio": 42000}]},
             {"id": 3, "nombre": "Selección III", "detalle": "45 piezas. 15 Philadelphia, 10 Chilli Jam, 10 Honey, 5 Spring y 5 Golden", "precios": [{"precio": 63000}]},
             {"id": 4, "nombre": "Selección IIII", "detalle": "60 piezas. 10 Philadelphia, 10 Spring, 10 Tropical, 10 Ebi King, 10 Dos Salmones y 10 Avocado", "precios": [{"precio": 79000}]},
-            {"id": 5, "nombre": "Selección Veggie", "detalle": "20 piezas. 10 Vegetarian Roll, 5 Mango Roll y 5 Niguiris Nori", "precios": [{"precio": 24000}]}
+            {"id": 5, "nombre": "Selección Veggie", "detalle": "20 piezas. 10 Vegetarian Roll, 5 Mango Roll y 5 Niguiris Nori", "precios": [{"precio": 24000}], "apto": {"vegetariano": true}}
           ]
         },
         {
@@ -1028,9 +1124,9 @@
           "rubro": "Veggies",
           "tipo": "sushi",
           "platos": [
-            {"id": 23, "nombre": "Vegetarian Roll", "detalle": "10 piezas. Palta, philadelphia, cebolla caramelizada y verduras grilladas, cubierto con tomate y frutos secos", "precios": [{"precio": 13000}]},
-            {"id": 24, "nombre": "Mango Roll", "detalle": "10 piezas. Palta y philadelphia cubierto con mango y salsa de maracuyá", "precios": [{"precio": 12000}]},
-            {"id": 25, "nombre": "Templo Veggie", "detalle": "10 piezas. Palta y queso philadelphia, rebozado en panko y frito", "precios": [{"precio": 13000}]}
+            {"id": 23, "nombre": "Vegetarian Roll", "detalle": "10 piezas. Palta, philadelphia, cebolla caramelizada y verduras grilladas, cubierto con tomate y frutos secos", "precios": [{"precio": 13000}], "apto": {"vegetariano": true}},
+            {"id": 24, "nombre": "Mango Roll", "detalle": "10 piezas. Palta y philadelphia cubierto con mango y salsa de maracuyá", "precios": [{"precio": 12000}], "apto": {"vegetariano": true}},
+            {"id": 25, "nombre": "Templo Veggie", "detalle": "10 piezas. Palta y queso philadelphia, rebozado en panko y frito", "precios": [{"precio": 13000}], "apto": {"vegetariano": true}}
           ]
         },
         {
@@ -1069,7 +1165,7 @@
           "tipo": "sushi",
           "platos": [
             {"id": 39, "nombre": "Sashimi Salmón", "detalle": "4 piezas. 4 cortes del lomo del salmón", "precios": [{"precio": 7000}]},
-            {"id": 40, "nombre": "Harumakis de Verdura", "detalle": "4 piezas. 4 arrolladitos primavera de masa filo y vegetales, fritos, con reducción de vinagre de vino", "precios": [{"precio": 11000}]},
+            {"id": 40, "nombre": "Harumakis de Verdura", "detalle": "4 piezas. 4 arrolladitos primavera de masa filo y vegetales, fritos, con reducción de vinagre de vino", "precios": [{"precio": 11000}], "apto": {"vegetariano": true}},
             {"id": 41, "nombre": "Harumaki de Carne", "detalle": "4 piezas. 4 arrolladitos primavera de masa filo y carne, fritos, con reducción de vinagre de vino", "precios": [{"precio": 11000}]},
             {"id": 42, "nombre": "Gyozas de Cerdo", "detalle": "4 piezas. Gyozas de cerdo braseado, salteadas y al vapor", "precios": [{"precio": 12000}]},
             {"id": 43, "nombre": "Geishas Salmón", "detalle": "6 piezas. Geisha de salmón y palta", "precios": [{"precio": 6000}]}
@@ -1090,7 +1186,11 @@
             {"id": 52, "nombre": "Caramel Hot", "detalle": "10 piezas. Salmón, palta y queso, con cebolla caramelizada por encima", "precios": [{"precio": 13000}]}
           ]
         }
-      ]
+      ],
+      "promos": [
+        {"dias": [5], "efectivo": true, "titulo": "15% menos pagando en efectivo", "detalle": "En toda la carta. Los demás días es 10%.", "visto": "2026-12-30", "url": "https://templosushi.com/"}
+      ],
+      "ig": {"seg": 3804, "gusta": 36, "n": 10, "ultima": "2026-12-29", "visto": "2026-12-30"}
     },
     {
       "id": "varburger",
@@ -1100,10 +1200,21 @@
       "direccion": "sin confirmar",
       "telefono": "+54 9 221 351-8558",
       "pedir": "WhatsApp",
-      "entrega": "sin confirmar si hay delivery o solo retiro",
+      "entrega": "Solo delivery, según su publicación del 6/12",
       "demora": "sin confirmar",
-      "horario": [[["19:00", "24:00"]], [], [], [], [], [["19:00", "24:00"]], [["19:00", "24:00"]]],
-      "notas": ["Carta de un destacado de Instagram del 13/11/2026: confirmá los precios.", "La carta no aclara si las papas están incluidas."],
+      "horario": [
+        [["19:00", "24:00"]],
+        [],
+        [],
+        [],
+        [],
+        [["19:00", "24:00"]],
+        [["19:00", "24:00"]]
+      ],
+      "notas": [
+        "Carta de un destacado de Instagram del 13/11/2026: confirmá los precios.",
+        "La carta no aclara si las papas están incluidas."
+      ],
       "referencia": 1,
       "fuente": {"nombre": "Instagram, carta de noviembre de 2026", "url": "https://www.instagram.com/var.burger_/", "fecha": "2026-12-30"},
       "menu": [
@@ -1117,7 +1228,11 @@
             {"id": 4, "nombre": "La Messi", "detalle": "Medallón de carne de 110 g, doble cheddar, tomate, lechuga, huevo y salsa VAR", "precios": [{"tam": "Simple", "precio": 13000}, {"tam": "Doble", "precio": 15500}, {"tam": "Triple", "precio": 18000}]}
           ]
         }
-      ]
+      ],
+      "promos": [
+        {"dias": [0], "titulo": "Dos dobles con cheddar y papas a $ 22.500", "detalle": "Dos triples, $ 26.500. La anunció un domingo, no dice que sea todos.", "visto": "2026-12-30", "publicado": "2026-12-06", "url": "https://www.instagram.com/var.burger_/p/DgnzllkJUh6/"}
+      ],
+      "ig": {"seg": 530, "gusta": 19, "n": 7, "ultima": "2026-12-09", "visto": "2026-12-30"}
     },
     {
       "id": "naroca",
@@ -1128,8 +1243,19 @@
       "pedir": "WhatsApp, el enlace está en su Instagram",
       "entrega": "Delivery",
       "demora": "sin confirmar",
-      "horario": [[["19:30", "23:00"]], [], [["19:30", "23:00"]], [["19:30", "23:00"]], [["19:30", "23:00"]], [["19:30", "23:00"]], [["19:30", "23:00"]]],
-      "notas": ["Carta de un destacado de Instagram del 31/10/2026: confirmá los precios.", "La carta da dos precios por pizza y no dice qué tamaño es cada uno."],
+      "horario": [
+        [["19:30", "23:00"]],
+        [],
+        [["19:30", "23:00"]],
+        [["19:30", "23:00"]],
+        [["19:30", "23:00"]],
+        [["19:30", "23:00"]],
+        [["19:30", "23:00"]]
+      ],
+      "notas": [
+        "Carta de un destacado de Instagram del 31/10/2026: confirmá los precios.",
+        "La carta da dos precios por pizza y no dice qué tamaño es cada uno."
+      ],
       "referencia": null,
       "fuente": {"nombre": "Instagram, carta de octubre de 2026", "url": "https://www.instagram.com/pizzeria_naroca/", "fecha": "2026-12-30"},
       "menu": [
@@ -1137,15 +1263,15 @@
           "rubro": "Pizzas",
           "tipo": "pizza",
           "platos": [
-            {"id": 1, "nombre": "Pizza muzzarella", "detalle": "", "precios": [{"tam": "Precio menor", "precio": 6500}, {"tam": "Precio mayor", "precio": 11000}]},
-            {"id": 2, "nombre": "Pizza fugazzeta", "detalle": "", "precios": [{"tam": "Precio menor", "precio": 6000}, {"tam": "Precio mayor", "precio": 10000}]},
+            {"id": 1, "nombre": "Pizza muzzarella", "detalle": "", "precios": [{"tam": "Precio menor", "precio": 6500}, {"tam": "Precio mayor", "precio": 11000}], "sinCarne": true},
+            {"id": 2, "nombre": "Pizza fugazzeta", "detalle": "", "precios": [{"tam": "Precio menor", "precio": 6000}, {"tam": "Precio mayor", "precio": 10000}], "sinCarne": true},
             {"id": 3, "nombre": "Pizza especial", "detalle": "", "precios": [{"tam": "Precio menor", "precio": 7500}, {"tam": "Precio mayor", "precio": 12000}]},
-            {"id": 4, "nombre": "Pizza caprese", "detalle": "", "precios": [{"tam": "Precio menor", "precio": 7500}, {"tam": "Precio mayor", "precio": 13000}]},
+            {"id": 4, "nombre": "Pizza caprese", "detalle": "", "precios": [{"tam": "Precio menor", "precio": 7500}, {"tam": "Precio mayor", "precio": 13000}], "sinCarne": true},
             {"id": 5, "nombre": "Pizza primavera", "detalle": "", "precios": [{"tam": "Precio menor", "precio": 7500}, {"tam": "Precio mayor", "precio": 13000}]},
             {"id": 6, "nombre": "Pizza napolitana", "detalle": "", "precios": [{"tam": "Precio menor", "precio": 7500}, {"tam": "Precio mayor", "precio": 13000}]},
             {"id": 7, "nombre": "Pizza de panceta", "detalle": "", "precios": [{"tam": "Precio menor", "precio": 7500}, {"tam": "Precio mayor", "precio": 11000}]},
             {"id": 8, "nombre": "Pizza calabresa", "detalle": "", "precios": [{"tam": "Precio menor", "precio": 7500}, {"tam": "Precio mayor", "precio": 13000}]},
-            {"id": 9, "nombre": "Pizza roquefort", "detalle": "", "precios": [{"tam": "Precio menor", "precio": 7500}, {"tam": "Precio mayor", "precio": 13000}]},
+            {"id": 9, "nombre": "Pizza roquefort", "detalle": "", "precios": [{"tam": "Precio menor", "precio": 7500}, {"tam": "Precio mayor", "precio": 13000}], "sinCarne": true},
             {"id": 10, "nombre": "Pizza de anchoas", "detalle": "", "precios": [{"tam": "Precio menor", "precio": 7500}, {"tam": "Precio mayor", "precio": 13000}]},
             {"id": 11, "nombre": "Salchipizza americana", "detalle": "", "precios": [{"precio": 15500}]},
             {"id": 12, "nombre": "Pizza cheddar completa", "detalle": "", "precios": [{"precio": 16000}]},
@@ -1180,15 +1306,15 @@
           "rubro": "Papas y tortillas",
           "tipo": "papas",
           "platos": [
-            {"id": 26, "nombre": "Papas fritas solas", "detalle": "", "precios": [{"precio": 4900}]},
-            {"id": 27, "nombre": "Papas fritas con aderezos", "detalle": "", "precios": [{"precio": 5600}]},
-            {"id": 28, "nombre": "Papas con cheddar", "detalle": "", "precios": [{"precio": 6500}]},
+            {"id": 26, "nombre": "Papas fritas solas", "detalle": "", "precios": [{"precio": 4900}], "sinCarne": true},
+            {"id": 27, "nombre": "Papas fritas con aderezos", "detalle": "", "precios": [{"precio": 5600}], "sinCarne": true},
+            {"id": 28, "nombre": "Papas con cheddar", "detalle": "", "precios": [{"precio": 6500}], "sinCarne": true},
             {"id": 29, "nombre": "Papas con cheddar y panceta", "detalle": "", "precios": [{"precio": 7900}]},
             {"id": 30, "nombre": "Papas con cheddar, panceta y verdeo", "detalle": "", "precios": [{"precio": 9500}]},
             {"id": 31, "nombre": "Salchipapa", "detalle": "", "precios": [{"precio": 6500}]},
             {"id": 32, "nombre": "Caja completa", "detalle": "Papas con cheddar, panceta y verdeo", "precios": [{"precio": 16000}]},
             {"id": 33, "nombre": "Patitas de pollo", "detalle": "", "precios": [{"precio": 4900}], "tipo": "pollo"},
-            {"id": 34, "nombre": "Tortilla simple", "detalle": "", "precios": [{"precio": 11000}]},
+            {"id": 34, "nombre": "Tortilla simple", "detalle": "", "precios": [{"precio": 11000}], "sinCarne": true},
             {"id": 35, "nombre": "Tortilla rellena", "detalle": "Jamón y muzza, cebolla y muzza, roquefort y muzza, o cheddar", "precios": [{"precio": 14000}]}
           ]
         },
@@ -1201,7 +1327,8 @@
             {"id": 38, "nombre": "Verdeo", "detalle": "", "precios": [{"precio": 1500}]}
           ]
         }
-      ]
+      ],
+      "ig": {"seg": 809, "gusta": 2, "n": 8, "ultima": "2026-11-14", "visto": "2026-12-30"}
     },
     {
       "id": "berissopizza",
@@ -1213,8 +1340,19 @@
       "pedir": "WhatsApp",
       "entrega": "Delivery",
       "demora": "sin confirmar",
-      "horario": [[["19:00", "24:00"]], [], [["19:00", "24:00"]], [["19:00", "24:00"]], [["19:00", "24:00"]], [["19:00", "24:00"]], [["19:00", "24:00"]]],
-      "notas": ["Son las promos que publicó en Instagram entre octubre y noviembre de 2026: confirmá si siguen.", "También hace milanesas XXL, ensaladas y postres, sin precio publicado."],
+      "horario": [
+        [["19:00", "24:00"]],
+        [],
+        [["19:00", "24:00"]],
+        [["19:00", "24:00"]],
+        [["19:00", "24:00"]],
+        [["19:00", "24:00"]],
+        [["19:00", "24:00"]]
+      ],
+      "notas": [
+        "Son las promos que publicó en Instagram entre octubre y noviembre de 2026: confirmá si siguen.",
+        "También hace milanesas XXL, ensaladas y postres, sin precio publicado."
+      ],
       "referencia": null,
       "fuente": {"nombre": "Instagram, promos de octubre y noviembre de 2026", "url": "https://www.instagram.com/berisso.pizzas/", "fecha": "2026-12-30"},
       "menu": [
@@ -1233,7 +1371,8 @@
             {"id": 9, "nombre": "Docena de empanadas y 2 postres", "detalle": "Postres a elección", "precios": [{"precio": 30000}], "de": "empanada"}
           ]
         }
-      ]
+      ],
+      "ig": {"seg": 2843, "gusta": 4, "n": 12, "ultima": "2026-11-19", "visto": "2026-12-30"}
     },
     {
       "id": "vitto",
@@ -1245,8 +1384,19 @@
       "pedir": "WhatsApp",
       "entrega": "Delivery y retiro",
       "demora": "sin confirmar",
-      "horario": [[["19:30", "23:00"]], [], [["19:30", "23:00"]], [["19:30", "23:00"]], [["19:30", "23:00"]], [["19:30", "23:00"]], [["19:30", "23:00"]]],
-      "notas": ["Son las tres promos que tiene fijadas en Instagram desde el 9/10/2026: confirmá los precios.", "También hace focaccias, empanadas y tiramisú. La carta completa que muestra es de 2025: no cargamos esos precios."],
+      "horario": [
+        [["19:30", "23:00"]],
+        [],
+        [["19:30", "23:00"]],
+        [["19:30", "23:00"]],
+        [["19:30", "23:00"]],
+        [["19:30", "23:00"]],
+        [["19:30", "23:00"]]
+      ],
+      "notas": [
+        "Son las tres promos que tiene fijadas en Instagram desde el 9/10/2026: confirmá los precios.",
+        "También hace focaccias, empanadas y tiramisú. La carta completa que muestra es de 2025: no cargamos esos precios."
+      ],
       "referencia": null,
       "fuente": {"nombre": "Instagram, promos de octubre de 2026", "url": "https://www.instagram.com/vittopizzerie/", "fecha": "2026-12-30"},
       "menu": [
@@ -1260,40 +1410,823 @@
             {"id": 3, "nombre": "Promo 3: 4 pizzas", "detalle": "4 pizzas a elección", "precios": [{"precio": 57000}]}
           ]
         }
-      ]
+      ],
+      "ig": {"seg": 2767, "gusta": 6, "n": 4, "ultima": "2026-12-22", "visto": "2026-12-30"}
+    },
+    {
+      "id": "gebum",
+      "nombre": "Gebum Smash Burgers",
+      "logo": "logos/gebum.png",
+      "instagram": "gebum.burgers",
+      "direccion": "sin confirmar",
+      "pedir": "Carta web",
+      "entrega": "Delivery, de 35 a 95 min",
+      "demora": "35 min",
+      "descEfectivo": {"pct": 10, "visto": "2026-12-30", "enPlatos": true},
+      "horario": [
+        [["19:30", "23:00"]],
+        [],
+        [["12:00", "15:00"], ["19:30", "23:00"]],
+        [["12:00", "15:00"], ["19:30", "23:00"]],
+        [["12:00", "15:00"], ["19:30", "23:00"]],
+        [["12:00", "15:00"], ["19:30", "23:00"]],
+        [["12:00", "15:00"], ["19:30", "23:00"]]
+      ],
+      "notas": [
+        "Las hamburguesas se piden a la parrilla o smash. Los combos y las promos, solo smash.",
+        "El lunes no figura en su horario.",
+        "En su Instagram anunció que se muda: confirmá la dirección si retirás."
+      ],
+      "referencia": 5,
+      "fuente": {"nombre": "Carta web del local", "url": "https://gebum.com.ar/", "fecha": "2026-12-30"},
+      "menu": [
+        {
+          "rubro": "Combos y promos",
+          "tipo": "promo",
+          "platos": [
+            {"id": 1, "nombre": "Combo Cheese doble", "detalle": "Una hamburguesa doble con queso, papas y gaseosa", "precios": [{"precio": 17900}], "pago": {"recargo": 14.189944}},
+            {"id": 2, "nombre": "Dos Cuarto de Libra dobles", "detalle": "Dos dobles con queso, cebolla morada, ketchup y mostaza, con papas", "precios": [{"precio": 29500}], "rinde": {"n": 2, "tam": "Doble", "cheddar": true}, "pago": {"recargo": 16.745763}},
+            {"id": 3, "nombre": "Dos Bacon Cheese", "detalle": "Dos con queso, salsa gebum y panceta, con papas. La carta no aclara si son simples o dobles", "precios": [{"precio": 30500}], "pago": {"recargo": 14.42623}},
+            {"id": 4, "nombre": "Dos Big dobles", "detalle": "Dos dobles con cheddar, lechuga, cebolla, pepinillos y salsa big, con papas", "precios": [{"precio": 30500}], "rinde": {"n": 2, "tam": "Doble", "cheddar": true}, "pago": {"recargo": 14.42623}}
+          ]
+        },
+        {
+          "rubro": "Hamburguesas con papas",
+          "tipo": "burger",
+          "platos": [
+            {"id": 5, "nombre": "Cheeseburger", "detalle": "Carne y queso. Con papas", "precios": [{"tam": "Simple", "precio": 15220}, {"tam": "Doble", "precio": 17220}, {"tam": "Triple", "precio": 19450}], "papas": true},
+            {"id": 6, "nombre": "Cuarto de Libra", "detalle": "Queso, cebolla morada, ketchup y mostaza. Con papas", "precios": [{"tam": "Simple", "precio": 15220}, {"tam": "Doble", "precio": 17220}], "papas": true},
+            {"id": 7, "nombre": "Tasty", "detalle": "Queso, cebolla morada, lechuga, tomate y salsa tasty. Con papas", "precios": [{"tam": "Simple", "precio": 15220}, {"tam": "Deluxe simple", "precio": 16450}, {"tam": "Doble", "precio": 17220}, {"tam": "Deluxe doble", "precio": 18450}], "papas": true},
+            {"id": 8, "nombre": "Bacon Cheese", "detalle": "Queso, salsa gebum y panceta. Con papas", "precios": [{"tam": "Simple", "precio": 15450}, {"tam": "Doble", "precio": 17450}], "papas": true},
+            {"id": 9, "nombre": "Crispy", "detalle": "Queso, cebolla crispy, salsa gebum y panceta. Con papas", "precios": [{"tam": "Simple", "precio": 15450}, {"tam": "Doble", "precio": 17450}], "papas": true},
+            {"id": 10, "nombre": "Big", "detalle": "Edición limitada. Pan de papa con sésamo, cheddar, lechuga, cebolla, pepinillos y salsa big. Con papas", "precios": [{"tam": "Simple", "precio": 15450}, {"tam": "Doble", "precio": 17450}], "papas": true}
+          ]
+        },
+        {
+          "rubro": "Veggies con papas",
+          "tipo": "burger",
+          "platos": [
+            {"id": 11, "nombre": "Cheeseburger veggie", "detalle": "Medallón veggie NotCo y queso. Con papas", "precios": [{"tam": "Simple", "precio": 15220}], "papas": true, "apto": {"vegetariano": true}},
+            {"id": 12, "nombre": "Tasty veggie", "detalle": "Medallón veggie NotCo, queso, cebolla morada, lechuga, tomate y salsa tasty. Con papas", "precios": [{"tam": "Simple", "precio": 15220}], "papas": true, "apto": {"vegetariano": true}},
+            {"id": 13, "nombre": "Cuarto de Libra veggie", "detalle": "Medallón veggie NotCo, queso, cebolla morada, ketchup y mostaza. Con papas", "precios": [{"tam": "Simple", "precio": 15220}], "papas": true, "apto": {"vegetariano": true}},
+            {"id": 14, "nombre": "Crispy veggie", "detalle": "Medallón veggie NotCo, queso, cebolla crispy y salsa gebum. Con papas", "precios": [{"tam": "Simple", "precio": 15220}], "papas": true, "apto": {"vegetariano": true}},
+            {"id": 15, "nombre": "Big veggie", "detalle": "Medallón veggie NotCo, cheddar, lechuga, cebolla, pepinillos y salsa big. Con papas", "precios": [{"tam": "Simple", "precio": 15220}], "papas": true, "apto": {"vegetariano": true}}
+          ]
+        },
+        {
+          "rubro": "Nuggets, papas y aros",
+          "tipo": "pollo",
+          "platos": [
+            {"id": 16, "nombre": "Chicken", "detalle": "Pan brioche, 4 nuggets, queso, lechuga y mayonesa. No trae papas", "precios": [{"precio": 8500}], "tipo": "sanguche"},
+            {"id": 17, "nombre": "Nuggets x6", "detalle": "Con dip", "precios": [{"precio": 5500}]},
+            {"id": 18, "nombre": "Papas sazonadas", "detalle": "Porción", "precios": [{"precio": 4000}], "tipo": "papas", "sinCarne": true},
+            {"id": 19, "nombre": "Aros de cebolla x8", "detalle": "Con dip", "precios": [{"precio": 5500}], "tipo": "papas", "sinCarne": true}
+          ]
+        },
+        {
+          "rubro": "Extras",
+          "tipo": "extra",
+          "platos": [
+            {"id": 20, "nombre": "Medallón con queso", "detalle": "", "precios": [{"precio": 3900}]},
+            {"id": 21, "nombre": "Medallón veggie", "detalle": "NotCo", "precios": [{"precio": 3900}], "apto": {"vegetariano": true}},
+            {"id": 22, "nombre": "Panceta", "detalle": "", "precios": [{"precio": 1600}]},
+            {"id": 23, "nombre": "Queso", "detalle": "", "precios": [{"precio": 1500}]},
+            {"id": 24, "nombre": "Pepinillos", "detalle": "", "precios": [{"precio": 400}]},
+            {"id": 25, "nombre": "Dip gebum", "detalle": "", "precios": [{"precio": 900}]},
+            {"id": 26, "nombre": "Dip ketchup", "detalle": "", "precios": [{"precio": 600}]}
+          ]
+        },
+        {
+          "rubro": "Bebidas",
+          "tipo": "bebida",
+          "platos": [
+            {"id": 27, "nombre": "Coca-Cola", "detalle": "", "precios": [{"precio": 3220}]},
+            {"id": 28, "nombre": "Coca-Cola Zero", "detalle": "", "precios": [{"precio": 3220}]},
+            {"id": 29, "nombre": "Sprite", "detalle": "", "precios": [{"precio": 3220}]},
+            {"id": 30, "nombre": "Schweppes pomelo", "detalle": "", "precios": [{"precio": 3220}]}
+          ]
+        }
+      ],
+      "ig": {"seg": 7501, "gusta": 232, "n": 4, "ultima": "2026-12-30", "visto": "2026-12-30"}
+    },
+    {
+      "id": "ambrosia",
+      "nombre": "Ambrosía Burgers",
+      "logo": "logos/ambrosia.png",
+      "instagram": "ambrosiaburgers",
+      "direccion": "sin confirmar",
+      "telefono": "+54 9 221 545-9872",
+      "pedir": "WhatsApp",
+      "entrega": "sin confirmar",
+      "demora": "sin confirmar",
+      "horario": [
+        [["19:00", "23:15"]],
+        [["19:00", "23:15"]],
+        [],
+        [["19:00", "23:15"]],
+        [["19:00", "23:15"]],
+        [["19:00", "23:15"]],
+        [["19:00", "23:15"]]
+      ],
+      "notas": [
+        "La carta está en su destacado \"Promos\" de Instagram, de la semana del 23/12/2026.",
+        "Se puede pedir medallón veggie en cualquier combo."
+      ],
+      "referencia": 1,
+      "fuente": {"nombre": "Instagram, carta de diciembre de 2026", "url": "https://www.instagram.com/ambrosiaburgers/", "fecha": "2026-12-30"},
+      "menu": [
+        {
+          "rubro": "Hamburguesas con papas",
+          "tipo": "burger",
+          "platos": [
+            {"id": 1, "nombre": "Balder", "detalle": "Triple cheddar. Con papas", "precios": [{"tam": "Simple", "precio": 7999}, {"tam": "Doble", "precio": 11999}, {"tam": "Triple", "precio": 15999}], "papas": true, "apto": {"vegetariano": "pidiéndola con el medallón veggie"}},
+            {"id": 2, "nombre": "Odin", "detalle": "Cheddar, bacon y cebolla caramelizada. Con papas", "precios": [{"tam": "Simple", "precio": 10999}, {"tam": "Doble", "precio": 14999}, {"tam": "Triple", "precio": 16999}], "papas": true},
+            {"id": 3, "nombre": "Thor", "detalle": "Rúcula, tomate cherry, cebolla caramelizada y roquefort. Con papas", "precios": [{"tam": "Simple", "precio": 10999}, {"tam": "Doble", "precio": 14999}, {"tam": "Triple", "precio": 16999}], "papas": true, "apto": {"vegetariano": "pidiéndola con el medallón veggie"}},
+            {"id": 4, "nombre": "Heimdal", "detalle": "Lechuga, queso dambo, huevo y salsa criolla. Con papas", "precios": [{"tam": "Simple", "precio": 10999}, {"tam": "Doble", "precio": 14999}, {"tam": "Triple", "precio": 16999}], "papas": true, "apto": {"vegetariano": "pidiéndola con el medallón veggie"}},
+            {"id": 5, "nombre": "Skadi", "detalle": "Lechuga, cheddar, pepinillos y salsa big. Con papas", "precios": [{"tam": "Simple", "precio": 10999}, {"tam": "Doble", "precio": 14999}, {"tam": "Triple", "precio": 16999}], "papas": true, "apto": {"vegetariano": "pidiéndola con el medallón veggie"}},
+            {"id": 6, "nombre": "Loki", "detalle": "Cheddar, muzzarella, cebolla crispy, aros de cebolla y barbacoa. Con papas", "precios": [{"tam": "Simple", "precio": 11999}, {"tam": "Doble", "precio": 15999}, {"tam": "Triple", "precio": 17999}], "papas": true, "apto": {"vegetariano": "pidiéndola con el medallón veggie"}},
+            {"id": 7, "nombre": "Freya", "detalle": "Tomate, cheddar, bacon, nachos y guacamole. Con papas", "precios": [{"tam": "Simple", "precio": 11999}, {"tam": "Doble", "precio": 15999}, {"tam": "Triple", "precio": 17999}], "papas": true},
+            {"id": 8, "nombre": "Frigg", "detalle": "Lechuga, tomate, jamón, queso dambo y huevo. Con papas", "precios": [{"tam": "Simple", "precio": 11999}, {"tam": "Doble", "precio": 15999}, {"tam": "Triple", "precio": 17999}], "papas": true},
+            {"id": 9, "nombre": "Bragi", "detalle": "Cheddar, bacon, cebolla crispy y alioli. Con papas", "precios": [{"tam": "Simple", "precio": 11999}, {"tam": "Doble", "precio": 15999}, {"tam": "Triple", "precio": 17999}], "papas": true},
+            {"id": 10, "nombre": "Tyr", "detalle": "Pepinillos, cheddar, bacon y huevo. Con papas", "precios": [{"tam": "Simple", "precio": 11999}, {"tam": "Doble", "precio": 15999}, {"tam": "Triple", "precio": 17999}], "papas": true}
+          ]
+        },
+        {
+          "rubro": "Extras",
+          "tipo": "extra",
+          "platos": [
+            {"id": 11, "nombre": "Medallón con queso", "detalle": "", "precios": [{"precio": 3000}]},
+            {"id": 12, "nombre": "Papas con cheddar y bacon", "detalle": "Para las papas que ya vienen", "precios": [{"precio": 3000}]},
+            {"id": 13, "nombre": "Bacon", "detalle": "", "precios": [{"precio": 1700}]},
+            {"id": 14, "nombre": "Cheddar", "detalle": "", "precios": [{"precio": 1200}]},
+            {"id": 15, "nombre": "Huevo", "detalle": "", "precios": [{"precio": 700}]}
+          ]
+        }
+      ],
+      "ig": {"seg": 6113, "gusta": 25, "n": 12, "ultima": "2026-12-30", "visto": "2026-12-30"}
+    },
+    {
+      "id": "naschi",
+      "nombre": "Naschi Burger",
+      "logo": "logos/naschi.png",
+      "instagram": "naschiburger",
+      "direccion": "Av. Montevideo 1882, entre 20 y 21 (en Delle Arti)",
+      "pedir": "Carta web",
+      "entrega": "Delivery y retiro por Delle Arti",
+      "demora": "sin confirmar",
+      "horario": null,
+      "notas": [
+        "Es la hamburguesería de Delle Arti. Dice que abre de lunes a lunes, sin dar la hora: Delle Arti atiende de 19:30 a 22:50.",
+        "En efectivo, la de un medallón baja de $ 15.500 a $ 14.000."
+      ],
+      "referencia": 2,
+      "fuente": {"nombre": "Carta web del local", "url": "https://restauradmin.com.ar/pedir/naschi", "fecha": "2026-12-30"},
+      "menu": [
+        {
+          "rubro": "Promo",
+          "tipo": "promo",
+          "platos": [
+            {"id": 1, "nombre": "Dos Naschi Bacon dobles", "detalle": "Con papas y dos Coquitas de 250 cc", "precios": [{"precio": 32500}], "rinde": {"n": 2, "tam": "Doble", "cheddar": true}, "pago": {"recargo": 7.692308}}
+          ]
+        },
+        {
+          "rubro": "Hamburguesas con papas",
+          "tipo": "burger",
+          "platos": [
+            {"id": 2, "nombre": "Doble Cheese", "detalle": "Doble cheddar. Con papas", "precios": [{"tam": "Simple", "precio": 15500}, {"tam": "Doble", "precio": 17500}], "papas": true},
+            {"id": 3, "nombre": "Naschi Bacon", "detalle": "Cheddar, bacon y cebolla caramelizada. Con papas", "precios": [{"tam": "Simple", "precio": 15500}, {"tam": "Doble", "precio": 17500}], "papas": true},
+            {"id": 4, "nombre": "1/4 Naschi", "detalle": "Cheddar, ketchup, mostaza, cebolla brunoise y pepinillos. Con papas", "precios": [{"tam": "Simple", "precio": 15500}, {"tam": "Doble", "precio": 17500}], "papas": true},
+            {"id": 5, "nombre": "La Big Naschi", "detalle": "Cheddar, lechuga, cebolla brunoise, pepinillos y salsa big. Con papas", "precios": [{"tam": "Simple", "precio": 15500}, {"tam": "Doble", "precio": 17500}], "papas": true},
+            {"id": 6, "nombre": "La Especial Summer", "detalle": "Cambia todas las semanas. Doble cheddar, lechuga, tomate, cebolla, pepinillo y salsa summer. Con papas", "precios": [{"tam": "Simple", "precio": 15500}, {"tam": "Doble", "precio": 17500}], "papas": true}
+          ]
+        },
+        {
+          "rubro": "Papas",
+          "tipo": "papas",
+          "platos": [
+            {"id": 7, "nombre": "Papas Naschi", "detalle": "Con medallón smash, cheddar, panceta crocante y salsa ranch. En efectivo, $ 9.000", "precios": [{"precio": 10000}]}
+          ]
+        },
+        {
+          "rubro": "Bebidas",
+          "tipo": "bebida",
+          "platos": [
+            {"id": 8, "nombre": "Coca-Cola 1,5 L", "detalle": "En efectivo, $ 4.500", "precios": [{"precio": 5000}]},
+            {"id": 9, "nombre": "Sprite 1,5 L", "detalle": "En efectivo, $ 4.500", "precios": [{"precio": 5000}]},
+            {"id": 10, "nombre": "Coquita 250 cc", "detalle": "En efectivo, $ 1.500", "precios": [{"precio": 2000}]}
+          ]
+        }
+      ],
+      "ig": {"seg": 858, "gusta": 24, "n": 12, "ultima": "2026-12-22", "visto": "2026-12-30"}
+    },
+    {
+      "id": "dellearti",
+      "nombre": "Delle Arti",
+      "logo": "logos/dellearti.png",
+      "instagram": "pizzeriadellearti",
+      "direccion": "Av. Montevideo 1882, entre 20 y 21",
+      "telefono": "+54 221 464-5656",
+      "pedir": "Carta web, teléfono o WhatsApp",
+      "entrega": "Delivery y retiro",
+      "demora": "sin confirmar",
+      "horario": [
+        [["19:30", "22:50"]],
+        [["19:30", "22:50"]],
+        [["19:30", "22:50"]],
+        [["19:30", "22:50"]],
+        [["19:30", "22:50"]],
+        [["19:30", "22:50"]],
+        [["19:30", "22:50"]]
+      ],
+      "notas": [
+        "Pizzas al horno de leña.",
+        "Acepta efectivo, débito y crédito. WhatsApp: 221 498-0821.",
+        "Sus hamburguesas están en Naschi Burger."
+      ],
+      "referencia": null,
+      "fuente": {"nombre": "Carta web del local", "url": "https://web.pedisy.com/delle-arti", "fecha": "2026-12-30"},
+      "menu": [
+        {
+          "rubro": "Pizzas",
+          "tipo": "pizza",
+          "platos": [
+            {"id": 1, "nombre": "Muzzarella", "detalle": "Salsa y muzzarella", "precios": [{"precio": 16000}], "sinCarne": true},
+            {"id": 2, "nombre": "Especial", "detalle": "Salsa, muzzarella, morrón, jamón y aceitunas", "precios": [{"precio": 19000}]},
+            {"id": 3, "nombre": "Especial Arti", "detalle": "Jamón, huevo, tomate y morrón", "precios": [{"precio": 20500}]},
+            {"id": 4, "nombre": "Napolitana", "detalle": "Tomate y provenzal", "precios": [{"precio": 20500}], "sinCarne": true},
+            {"id": 5, "nombre": "Napolitana especial", "detalle": "Jamón, tomate y provenzal", "precios": [{"precio": 20500}]},
+            {"id": 6, "nombre": "Calabresa", "detalle": "Longaniza calabresa y morrón", "precios": [{"precio": 20500}]},
+            {"id": 7, "nombre": "Fugazzetta", "detalle": "Muzzarella y cebolla", "precios": [{"precio": 20500}], "sinCarne": true},
+            {"id": 8, "nombre": "Espinaca", "detalle": "Espinaca, salsa blanca y parmesano", "precios": [{"precio": 20500}], "sinCarne": true},
+            {"id": 9, "nombre": "Anchoa", "detalle": "Anchoas", "precios": [{"precio": 20500}]},
+            {"id": 10, "nombre": "Jamaica", "detalle": "Ananá, jamón y morrón", "precios": [{"precio": 20500}]},
+            {"id": 11, "nombre": "Jamaica Caramelo", "detalle": "Jamón, ananá, morrón y caramelo", "precios": [{"precio": 20500}]},
+            {"id": 12, "nombre": "Verdeo especial", "detalle": "Verdeo salteado y panceta", "precios": [{"precio": 20500}]},
+            {"id": 13, "nombre": "Americana", "detalle": "Panceta y huevo duro", "precios": [{"precio": 20500}]},
+            {"id": 14, "nombre": "Reina Margarita", "detalle": "Ajo y albahaca", "precios": [{"precio": 20500}], "sinCarne": true},
+            {"id": 15, "nombre": "Reina Arti", "detalle": "Tomate, ajo y albahaca", "precios": [{"precio": 20500}], "sinCarne": true},
+            {"id": 16, "nombre": "Rúcula y crudo", "detalle": "Rúcula, jamón crudo, tomates cherry y parmesano", "precios": [{"precio": 20500}]},
+            {"id": 17, "nombre": "Provolone", "detalle": "Queso provolone", "precios": [{"precio": 20500}], "sinCarne": true},
+            {"id": 18, "nombre": "Provolone especial", "detalle": "Provolone, morrón y jamón", "precios": [{"precio": 20500}]},
+            {"id": 19, "nombre": "Cuatro quesos", "detalle": "Roquefort, parmesano y provolone", "precios": [{"precio": 20500}], "sinCarne": true},
+            {"id": 20, "nombre": "Roquefort", "detalle": "Roquefort y morrón", "precios": [{"precio": 20500}], "sinCarne": true},
+            {"id": 21, "nombre": "Diabla", "detalle": "Salsa sriracha", "precios": [{"precio": 20500}], "sinCarne": true},
+            {"id": 22, "nombre": "Peperoni", "detalle": "Peperoni", "precios": [{"precio": 20500}]},
+            {"id": 23, "nombre": "Mediterránea", "detalle": "Verduras salteadas al wok", "precios": [{"precio": 20500}], "sinCarne": true},
+            {"id": 24, "nombre": "Vegetales", "detalle": "Berenjenas, morrón, champiñones y tomates cherry", "precios": [{"precio": 20500}], "sinCarne": true},
+            {"id": 25, "nombre": "Del Bosque", "detalle": "Champiñones y morrón", "precios": [{"precio": 20500}], "sinCarne": true},
+            {"id": 26, "nombre": "Caprichosa", "detalle": "Champiñones, panceta y provenzal", "precios": [{"precio": 20500}]},
+            {"id": 27, "nombre": "Asada", "detalle": "Morrones asados", "precios": [{"precio": 20500}], "sinCarne": true},
+            {"id": 28, "nombre": "Berenjenas", "detalle": "Berenjenas, parmesano y provenzal", "precios": [{"precio": 20500}], "sinCarne": true},
+            {"id": 29, "nombre": "Crema de zucca", "detalle": "Crema de zapallo y crocante de panceta", "precios": [{"precio": 20500}]},
+            {"id": 30, "nombre": "Peras", "detalle": "Roquefort, peras y nuez", "precios": [{"precio": 20500}], "sinCarne": true},
+            {"id": 31, "nombre": "Super Cebolla", "detalle": "Cebolla morada, provolone y tomates cherry salteados", "precios": [{"precio": 20500}], "sinCarne": true},
+            {"id": 32, "nombre": "Tres Tomates", "detalle": "Albahaca, ajo, tomates cherry y tomates secos", "precios": [{"precio": 20500}], "sinCarne": true},
+            {"id": 33, "nombre": "Papas a la provenzal", "detalle": "Papas españolas con provenzal y sardo", "precios": [{"precio": 20500}], "sinCarne": true},
+            {"id": 34, "nombre": "Mortadela con pistachos", "detalle": "Mortadela con pistachos y pesto cremoso", "precios": [{"precio": 20500}]},
+            {"id": 35, "nombre": "Fugazzetta especial", "detalle": "Cebolla y roquefort", "precios": [{"precio": 23000}], "sinCarne": true},
+            {"id": 36, "nombre": "Americana especial", "detalle": "Panceta y huevo frito", "precios": [{"precio": 23000}]},
+            {"id": 37, "nombre": "Americana Super", "detalle": "Provolone, panceta, huevo frito y barbacoa", "precios": [{"precio": 23000}]},
+            {"id": 38, "nombre": "Peperoni Hot", "detalle": "Peperoni y salsa picante", "precios": [{"precio": 23000}]},
+            {"id": 39, "nombre": "De carne", "detalle": "Tiritas de ternera", "precios": [{"precio": 23000}]},
+            {"id": 40, "nombre": "De pollo al wok", "detalle": "Pollo, verdeo y morrón", "precios": [{"precio": 23000}]},
+            {"id": 41, "nombre": "De pollo a la crema", "detalle": "Pollo a la crema de puerro, morrón y huevo", "precios": [{"precio": 23000}]},
+            {"id": 42, "nombre": "Huevo frito", "detalle": "Huevo frito", "precios": [{"precio": 23000}], "sinCarne": true},
+            {"id": 43, "nombre": "Huevo Frito Super", "detalle": "Huevo frito, calabresa y ajíes en vinagre", "precios": [{"precio": 23000}]},
+            {"id": 44, "nombre": "Yankee", "detalle": "Huevos fritos y papas fritas", "precios": [{"precio": 23000}], "sinCarne": true},
+            {"id": 45, "nombre": "Cheddar", "detalle": "Papas fritas, cheddar, verdeo y panceta", "precios": [{"precio": 23000}]},
+            {"id": 46, "nombre": "Salchipapa", "detalle": "Papas fritas, salchicha viena y cheddar", "precios": [{"precio": 23000}]},
+            {"id": 47, "nombre": "Salchicha parrillera", "detalle": "Salchicha parrillera y pimentón ahumado", "precios": [{"precio": 23000}]},
+            {"id": 48, "nombre": "Con milanesa", "detalle": "Milanesa en cuadraditos y papas fritas", "precios": [{"precio": 23000}]},
+            {"id": 49, "nombre": "Especial Premium", "detalle": "Jamón cocido natural y morrón", "precios": [{"precio": 23000}]},
+            {"id": 50, "nombre": "Cuartos", "detalle": "Espinaca, especial, fugazzetta y cuatro quesos", "precios": [{"precio": 28000}]},
+            {"id": 51, "nombre": "Super Cuartos", "detalle": "Calabresa, americana, jamaica y reina margarita", "precios": [{"precio": 28000}]}
+          ]
+        },
+        {
+          "rubro": "Calzones y fainá",
+          "tipo": "pizza",
+          "platos": [
+            {"id": 52, "nombre": "Calzone", "detalle": "Napolitano, de espinaca o de rúcula y jamón crudo", "precios": [{"tam": "Chico", "precio": 24000}, {"tam": "Grande", "precio": 30000}]},
+            {"id": 53, "nombre": "Fugazzetta rellena", "detalle": "La porción", "precios": [{"precio": 5000}], "tipo": "casera"},
+            {"id": 54, "nombre": "Fainá", "detalle": "La porción", "precios": [{"precio": 2200}], "tipo": "casera", "sinCarne": true},
+            {"id": 55, "nombre": "Fainá relleno", "detalle": "La porción", "precios": [{"precio": 3200}], "tipo": "casera"}
+          ]
+        },
+        {
+          "rubro": "Empanadas",
+          "tipo": "empanada",
+          "platos": [
+            {"id": 56, "nombre": "Jamón y queso", "detalle": "", "precios": [{"precio": 2800}]},
+            {"id": 57, "nombre": "Pollo", "detalle": "", "precios": [{"precio": 2800}]},
+            {"id": 58, "nombre": "Humita", "detalle": "", "precios": [{"precio": 2800}], "sinCarne": true},
+            {"id": 59, "nombre": "Verdura", "detalle": "", "precios": [{"precio": 2800}], "sinCarne": true},
+            {"id": 60, "nombre": "Cebolla", "detalle": "", "precios": [{"precio": 2800}], "sinCarne": true},
+            {"id": 61, "nombre": "Capresse", "detalle": "", "precios": [{"precio": 2800}], "sinCarne": true},
+            {"id": 62, "nombre": "Roquefort", "detalle": "", "precios": [{"precio": 3000}], "sinCarne": true},
+            {"id": 63, "nombre": "Panceta y ciruela", "detalle": "", "precios": [{"precio": 3000}]},
+            {"id": 64, "nombre": "Cebolla y roquefort", "detalle": "", "precios": [{"precio": 3000}], "sinCarne": true},
+            {"id": 65, "nombre": "Pollo, verdeo y muzzarella", "detalle": "", "precios": [{"precio": 3000}]},
+            {"id": 66, "nombre": "Pollo y crema", "detalle": "", "precios": [{"precio": 3000}]},
+            {"id": 67, "nombre": "Cheese burger", "detalle": "", "precios": [{"precio": 3100}]},
+            {"id": 68, "nombre": "Carne", "detalle": "", "precios": [{"precio": 3300}]},
+            {"id": 69, "nombre": "Carne frita", "detalle": "", "precios": [{"precio": 3300}]},
+            {"id": 70, "nombre": "Carne cortada a cuchillo", "detalle": "", "precios": [{"precio": 3300}]},
+            {"id": 71, "nombre": "Matambre a la pizza", "detalle": "", "precios": [{"precio": 3300}]},
+            {"id": 72, "nombre": "Bondiola braseada", "detalle": "Braseada 8 horas", "precios": [{"precio": 3600}]},
+            {"id": 73, "nombre": "Osobuco braseado", "detalle": "Braseado 8 horas", "precios": [{"precio": 3600}]},
+            {"id": 74, "nombre": "Fatay", "detalle": "", "precios": [{"precio": 4500}]}
+          ]
+        },
+        {
+          "rubro": "Pizzanesas con papas",
+          "tipo": "mila",
+          "platos": [
+            {"id": 75, "nombre": "Pizzanesa sola", "detalle": "De carne o de pollo, con papas fritas", "precios": [{"tam": "Chica", "precio": 20000}, {"tam": "Mediana", "precio": 36500}, {"tam": "Grande", "precio": 42500}]},
+            {"id": 76, "nombre": "Pizzanesa con muzzarella", "detalle": "De carne o de pollo, con papas fritas", "precios": [{"tam": "Chica", "precio": 22000}, {"tam": "Mediana", "precio": 38500}, {"tam": "Grande", "precio": 44500}]},
+            {"id": 77, "nombre": "Pizzanesa especial", "detalle": "De carne o de pollo. Muzzarella, jamón y morrón. Con papas fritas", "precios": [{"tam": "Chica", "precio": 24000}, {"tam": "Mediana", "precio": 40500}, {"tam": "Grande", "precio": 46500}]},
+            {"id": 78, "nombre": "Pizzanesa americana", "detalle": "De carne o de pollo. Muzzarella, panceta y huevo frito. Con papas fritas", "precios": [{"tam": "Chica", "precio": 24000}, {"tam": "Mediana", "precio": 40500}, {"tam": "Grande", "precio": 46500}]},
+            {"id": 79, "nombre": "Pizzanesa cheddar", "detalle": "De carne o de pollo. Cheddar, panceta y verdeo. Con papas fritas", "precios": [{"tam": "Chica", "precio": 24000}, {"tam": "Mediana", "precio": 40500}, {"tam": "Grande", "precio": 46500}]},
+            {"id": 80, "nombre": "Pizzanesa cuatro quesos", "detalle": "De carne o de pollo. Muzzarella, roquefort, gruyere y provolone. Con papas fritas", "precios": [{"tam": "Chica", "precio": 24000}, {"tam": "Mediana", "precio": 40500}, {"tam": "Grande", "precio": 46500}]},
+            {"id": 81, "nombre": "Pizzanesa napolitana", "detalle": "De carne o de pollo. Jamón y tomate. Con papas fritas", "precios": [{"tam": "Chica", "precio": 24000}, {"tam": "Mediana", "precio": 40500}, {"tam": "Grande", "precio": 46500}]}
+          ]
+        },
+        {
+          "rubro": "Panuozzos, focaccias y pizzaburger",
+          "tipo": "sanguche",
+          "platos": [
+            {"id": 82, "nombre": "Panuozzo Americano", "detalle": "Cheddar, panceta, huevo y verdeo", "precios": [{"tam": "Lomo", "precio": 20000}, {"tam": "Milanesa", "precio": 20000}, {"tam": "Pollo", "precio": 19000}]},
+            {"id": 83, "nombre": "Panuozzo Monstruo", "detalle": "Rúcula, tomate, jamón, queso y huevo", "precios": [{"tam": "Lomo", "precio": 21000}, {"tam": "Milanesa", "precio": 21000}, {"tam": "Pollo", "precio": 20000}]},
+            {"id": 84, "nombre": "Focaccia clásica", "detalle": "600 g. Pesto cremoso, jamón natural, queso tybo, tomate y huevo duro", "precios": [{"precio": 16500}]},
+            {"id": 85, "nombre": "Focaccia de mortadela", "detalle": "600 g. Pesto, mortadela con pistachos y queso tybo", "precios": [{"precio": 16500}]},
+            {"id": 86, "nombre": "Focaccia de jamón crudo", "detalle": "600 g. Pesto, tomates secos, jamón crudo, queso tybo y rúcula", "precios": [{"precio": 18500}]},
+            {"id": 87, "nombre": "Focaccia de milanesita", "detalle": "600 g. Pesto, milanesas de peceto, provoleta, rúcula y tomates cherry", "precios": [{"precio": 19500}]},
+            {"id": 88, "nombre": "Focaccia simple", "detalle": "La porción", "precios": [{"precio": 5500}], "sinCarne": true},
+            {"id": 89, "nombre": "Pizzaburger", "detalle": "Pan de masa de pizza, carne, cheddar, panceta y huevo, con papas", "precios": [{"precio": 41000}]}
+          ]
+        },
+        {
+          "rubro": "Picadas y platos",
+          "tipo": "casera",
+          "platos": [
+            {"id": 90, "nombre": "Picada Delle Arti", "detalle": "Para 4. Pizzeta de muzzarella, milanesa napolitana con papas, empanadas fritas, pollo crispy, bastones de muzzarella, nuggets y dips", "precios": [{"precio": 55000}]},
+            {"id": 91, "nombre": "Matambre a la pizza", "detalle": "", "precios": [{"precio": 27000}]},
+            {"id": 92, "nombre": "Tortilla de papas", "detalle": "", "precios": [{"precio": 16000}], "sinCarne": true},
+            {"id": 93, "nombre": "Provoleta al horno de leña", "detalle": "Con tomates cherry, tomates secos y provenzal", "precios": [{"precio": 15000}], "sinCarne": true},
+            {"id": 94, "nombre": "Tarta de jamón y queso", "detalle": "", "precios": [{"precio": 13000}]},
+            {"id": 95, "nombre": "Tarta de verdura", "detalle": "", "precios": [{"precio": 13000}], "sinCarne": true},
+            {"id": 96, "nombre": "Picada infantil", "detalle": "Bastones, nuggets, papas y ketchup", "precios": [{"precio": 13000}]},
+            {"id": 97, "nombre": "Bastones de muzzarella", "detalle": "Con dip", "precios": [{"precio": 12000}], "sinCarne": true},
+            {"id": 98, "nombre": "Pan de pizza", "detalle": "", "precios": [{"precio": 3500}], "sinCarne": true}
+          ]
+        },
+        {
+          "rubro": "Papas y pollo",
+          "tipo": "papas",
+          "platos": [
+            {"id": 99, "nombre": "Papas fritas", "detalle": "", "precios": [{"precio": 11000}], "sinCarne": true},
+            {"id": 100, "nombre": "Papas con cheddar", "detalle": "Con cheddar, panceta y verdeo", "precios": [{"precio": 13000}]},
+            {"id": 101, "nombre": "Papas Delle Arti", "detalle": "Con crema, panceta y verdeo", "precios": [{"precio": 13000}]},
+            {"id": 102, "nombre": "Nuggets de pollo con papas", "detalle": "Con ketchup", "precios": [{"precio": 10000}], "tipo": "pollo"},
+            {"id": 103, "nombre": "Pollo crispy", "detalle": "", "precios": [{"precio": 17000}], "tipo": "pollo"}
+          ]
+        },
+        {
+          "rubro": "Bebidas",
+          "tipo": "bebida",
+          "platos": [
+            {"id": 104, "nombre": "Coca-Cola 1,5 L", "detalle": "", "precios": [{"precio": 5000}]},
+            {"id": 105, "nombre": "Sprite 1,5 L", "detalle": "", "precios": [{"precio": 5000}]},
+            {"id": 106, "nombre": "Coquita 250 cc", "detalle": "", "precios": [{"precio": 2000}]}
+          ]
+        }
+      ],
+      "ig": {"seg": 6717, "gusta": 23, "n": 11, "ultima": "2026-12-20", "visto": "2026-12-30"}
+    },
+    {
+      "id": "lanueva",
+      "nombre": "La Nueva",
+      "logo": "logos/lanueva.png",
+      "instagram": "lanueva.berisso",
+      "direccion": "sin confirmar",
+      "telefono": "+54 9 221 435-9635",
+      "pedir": "Carta web, que arma el pedido por WhatsApp",
+      "entrega": "Envíos de 19:00 a 23:00",
+      "demora": "sin confirmar",
+      "horario": [
+        [["19:00", "23:00"]],
+        [["19:00", "23:00"]],
+        [],
+        [["19:00", "23:00"]],
+        [["19:00", "23:00"]],
+        [["19:00", "23:00"]],
+        [["19:00", "23:00"]]
+      ],
+      "notas": [
+        "Las milanesas para compartir son para dos. Todas van con papas o ensalada."
+      ],
+      "referencia": null,
+      "fuente": {"nombre": "Carta web del local", "url": "https://lanueva.lovable.app/", "fecha": "2026-12-30"},
+      "menu": [
+        {
+          "rubro": "Milanesas para compartir",
+          "tipo": "mila",
+          "platos": [
+            {"id": 1, "nombre": "Simple para dos", "detalle": "Con papas o ensalada", "precios": [{"precio": 27000}]},
+            {"id": 2, "nombre": "Simple a caballo para dos", "detalle": "Con papas o ensalada", "precios": [{"precio": 28000}]},
+            {"id": 3, "nombre": "Especial para dos", "detalle": "Sin tomate. Con papas o ensalada", "precios": [{"precio": 29000}]},
+            {"id": 4, "nombre": "Napolitana para dos", "detalle": "Con papas o ensalada", "precios": [{"precio": 30000}]},
+            {"id": 5, "nombre": "Napolitana a caballo para dos", "detalle": "Con papas o ensalada", "precios": [{"precio": 31000}]},
+            {"id": 6, "nombre": "Cheddar para dos", "detalle": "Con papas o ensalada", "precios": [{"precio": 32000}]},
+            {"id": 7, "nombre": "Roquefort para dos", "detalle": "Con papas o ensalada", "precios": [{"precio": 33000}]},
+            {"id": 8, "nombre": "Panceta y huevo para dos", "detalle": "Con papas o ensalada", "precios": [{"precio": 33000}]},
+            {"id": 9, "nombre": "Cuatro quesos para dos", "detalle": "Con papas o ensalada", "precios": [{"precio": 36000}]}
+          ]
+        },
+        {
+          "rubro": "Milanesas individuales",
+          "tipo": "mila",
+          "platos": [
+            {"id": 10, "nombre": "Simple", "detalle": "Con papas o ensalada", "precios": [{"precio": 16000}]},
+            {"id": 11, "nombre": "Napolitana", "detalle": "Con papas o ensalada", "precios": [{"precio": 17500}]},
+            {"id": 12, "nombre": "Cheddar", "detalle": "Con papas o ensalada", "precios": [{"precio": 18000}]},
+            {"id": 13, "nombre": "Roquefort", "detalle": "Con papas o ensalada", "precios": [{"precio": 18000}]},
+            {"id": 14, "nombre": "Napolitana a caballo", "detalle": "Con papas o ensalada", "precios": [{"precio": 18500}]},
+            {"id": 15, "nombre": "Panceta y huevo", "detalle": "Con papas o ensalada", "precios": [{"precio": 18500}]},
+            {"id": 16, "nombre": "Cuatro quesos", "detalle": "Muzzarella, cheddar, roquefort y provolone. Con papas o ensalada", "precios": [{"precio": 19500}]},
+            {"id": 17, "nombre": "Simple a caballo", "detalle": "Su carta la muestra a $ 0. Con papas o ensalada", "precios": [{"precio": null, "estado": "sin confirmar"}]}
+          ]
+        },
+        {
+          "rubro": "Pizzas",
+          "tipo": "pizza",
+          "platos": [
+            {"id": 18, "nombre": "Muzzarella", "detalle": "", "precios": [{"precio": 14000}], "sinCarne": true},
+            {"id": 19, "nombre": "Especial", "detalle": "Jamón y morrones", "precios": [{"precio": 16000}]},
+            {"id": 20, "nombre": "Fugazza", "detalle": "Cebolla dorada y muzzarella", "precios": [{"precio": 16000}], "sinCarne": true},
+            {"id": 21, "nombre": "Napolitana", "detalle": "", "precios": [{"precio": 17000}]},
+            {"id": 22, "nombre": "Calabresa", "detalle": "", "precios": [{"precio": 17000}]},
+            {"id": 23, "nombre": "Tomate y huevo", "detalle": "", "precios": [{"precio": 18000}], "sinCarne": true},
+            {"id": 24, "nombre": "Cheddar", "detalle": "", "precios": [{"precio": 18000}]},
+            {"id": 25, "nombre": "Primavera", "detalle": "", "precios": [{"precio": 18000}]},
+            {"id": 26, "nombre": "Cuatro quesos", "detalle": "", "precios": [{"precio": 22000}], "sinCarne": true},
+            {"id": 27, "nombre": "De la casa", "detalle": "", "precios": [{"precio": 24000}]}
+          ]
+        },
+        {
+          "rubro": "Empanadas",
+          "tipo": "empanada",
+          "platos": [
+            {"id": 28, "nombre": "Jamón y queso", "detalle": "Horneada o frita", "precios": [{"precio": 3000}]},
+            {"id": 29, "nombre": "Pollo", "detalle": "Horneada o frita", "precios": [{"precio": 3000}]},
+            {"id": 30, "nombre": "Cebolla y queso", "detalle": "Horneada o frita", "precios": [{"precio": 3000}], "sinCarne": true},
+            {"id": 31, "nombre": "Carne", "detalle": "Horneada o frita", "precios": [{"precio": 3000}]},
+            {"id": 32, "nombre": "Roquefort", "detalle": "Horneada o frita", "precios": [{"precio": 3000}], "sinCarne": true},
+            {"id": 33, "nombre": "Carne cortada a cuchillo", "detalle": "Horneada o frita", "precios": [{"precio": 3000}]}
+          ]
+        },
+        {
+          "rubro": "Sándwich y tarta",
+          "tipo": "sanguche",
+          "platos": [
+            {"id": 34, "nombre": "Sándwich de milanesa completo", "detalle": "Lechuga, tomate, jamón, queso y huevo", "precios": [{"precio": 15000}]},
+            {"id": 35, "nombre": "Tarta de jamón y queso", "detalle": "", "precios": [{"precio": 13000}], "tipo": "casera"}
+          ]
+        }
+      ],
+      "ig": {"seg": 6121, "gusta": 16, "n": 10, "ultima": "2026-10-01", "visto": "2026-12-30"}
+    },
+    {
+      "id": "mura",
+      "nombre": "Mura Sushi and Wok",
+      "logo": "logos/mura.png",
+      "instagram": "murasushi.berisso",
+      "direccion": "152 entre 8 y 9",
+      "telefono": "+54 9 221 599-0600",
+      "pedir": "WhatsApp",
+      "entrega": "Delivery en Berisso y Ensenada, y retiro",
+      "demora": "sin confirmar",
+      "horario": [
+        [],
+        [],
+        [["18:00", "22:30"]],
+        [["18:00", "22:30"]],
+        [["18:00", "22:30"]],
+        [["18:00", "22:30"]],
+        [["18:00", "22:30"]]
+      ],
+      "notas": [
+        "Precios vigentes desde el 1/9/2026, publicados de nuevo el 19/12/2026.",
+        "La carta de su página, con rolls y woks sueltos, es de abril de 2025: no cargamos esos precios."
+      ],
+      "referencia": null,
+      "fuente": {"nombre": "Instagram, combinados de diciembre de 2026", "url": "https://www.instagram.com/murasushi.berisso/", "fecha": "2026-12-30"},
+      "menu": [
+        {
+          "rubro": "Combinados",
+          "tipo": "sushi",
+          "platos": [
+            {"id": 1, "nombre": "Combinado de sushi", "detalle": "Piezas surtidas", "precios": [{"tam": "10 piezas", "precio": 16000}, {"tam": "15 piezas", "precio": 24000}, {"tam": "20 piezas", "precio": 32000}, {"tam": "25 piezas", "precio": 40000}, {"tam": "30 piezas", "precio": 48000}, {"tam": "35 piezas", "precio": 56000}, {"tam": "40 piezas", "precio": 64000}, {"tam": "45 piezas", "precio": 72000}, {"tam": "50 piezas", "precio": 80000}, {"tam": "55 piezas", "precio": 88000}, {"tam": "60 piezas", "precio": 96000}]}
+          ]
+        }
+      ],
+      "promos": [
+        {"dias": [2, 4], "titulo": "20% menos en todos los combinados", "detalle": "Solo retirando y pagando en efectivo.", "visto": "2026-12-30", "publicado": "2026-12-19", "url": "https://www.instagram.com/murasushi.berisso/p/DhJdq5No4_-/"},
+        {"dias": [3], "titulo": "10% menos en todos los combinados", "detalle": "Solo retirando y pagando en efectivo.", "visto": "2026-12-30", "publicado": "2026-12-19", "url": "https://www.instagram.com/murasushi.berisso/p/DhJdq5No4_-/"}
+      ],
+      "ig": {"seg": 3207, "gusta": 12, "n": 12, "ultima": "2026-12-24", "visto": "2026-12-30"}
+    },
+    {
+      "id": "santiaguena",
+      "nombre": "La Santiagueña",
+      "logo": "logos/santiaguena.png",
+      "instagram": "empanadas_berisso",
+      "direccion": "sin confirmar",
+      "telefono": "+54 9 221 558-0677",
+      "pedir": "WhatsApp",
+      "entrega": "Delivery, envío $ 1.500, y retiro",
+      "demora": "sin confirmar",
+      "horario": [
+        [["19:00", "23:00"]],
+        [],
+        [["19:00", "23:00"]],
+        [["19:00", "23:00"]],
+        [["19:00", "23:00"]],
+        [["19:00", "23:00"]],
+        [["19:00", "23:00"]]
+      ],
+      "notas": [
+        "El delivery llega hasta cierta calle; más lejos, arreglan un punto de encuentro.",
+        "Efectivo o transferencia.",
+        "Los gustos no están publicados: preguntalos al pedir."
+      ],
+      "referencia": null,
+      "fuente": {"nombre": "Instagram, historia del 30/12", "url": "https://www.instagram.com/empanadas_berisso/", "fecha": "2026-12-30"},
+      "menu": [
+        {
+          "rubro": "Empanadas",
+          "tipo": "empanada",
+          "platos": [
+            {"id": 1, "nombre": "Empanadas", "detalle": "", "precios": [{"tam": "Media docena", "precio": 12000}, {"tam": "Docena", "precio": 24000}]}
+          ]
+        }
+      ],
+      "ig": {"seg": 2307, "gusta": 28, "n": 3, "ultima": "2026-05-28", "visto": "2026-12-30"}
+    },
+    {
+      "id": "pastear",
+      "nombre": "Pastear",
+      "logo": "logos/pastear.png",
+      "instagram": "pastearpastas",
+      "direccion": "sin confirmar",
+      "telefono": "+54 9 221 536-4764",
+      "pedir": "WhatsApp",
+      "entrega": "sin confirmar si hay delivery o solo retiro",
+      "demora": "sin confirmar",
+      "horario": [
+        [["20:00", "23:00"]],
+        [["20:00", "23:00"]],
+        [["20:00", "23:00"]],
+        [["20:00", "23:00"]],
+        [["20:00", "23:00"]],
+        [["20:00", "23:00"]],
+        [["20:00", "23:00"]]
+      ],
+      "notas": [
+        "Cada pasta va con pan, queso y una salsa: fileto, boloñesa, pesto, blanca o cuatro quesos. Con bebida, $ 2.500 más."
+      ],
+      "referencia": null,
+      "fuente": {"nombre": "Instagram, historia del 30/12", "url": "https://www.instagram.com/pastearpastas/", "fecha": "2026-12-30"},
+      "menu": [
+        {
+          "rubro": "Pastas",
+          "tipo": "pasta",
+          "platos": [
+            {"id": 1, "nombre": "Ñoquis", "detalle": "De papa o tricolor", "precios": [{"precio": 9000}], "sinCarne": true},
+            {"id": 2, "nombre": "Fideos", "detalle": "Fusiles o spaghettis", "precios": [{"precio": 9000}], "sinCarne": true},
+            {"id": 3, "nombre": "Ravioles", "detalle": "De ricota y parmesano, de verdura o de pavita con jamón y queso", "precios": [{"precio": 11000}]},
+            {"id": 4, "nombre": "Sorrentinos", "detalle": "De calabaza y queso, de muzzarella y jamón o de carne con cheddar", "precios": [{"precio": 13000}]},
+            {"id": 5, "nombre": "Canelones", "detalle": "De acelga con queso o de pollo con acelga", "precios": [{"precio": 15000}]},
+            {"id": 6, "nombre": "Lasagna", "detalle": "De muzzarella y jamón o de ricota, pollo con acelga y jamón", "precios": [{"precio": 15000}]}
+          ]
+        },
+        {
+          "rubro": "Tartas",
+          "tipo": "casera",
+          "platos": [
+            {"id": 7, "nombre": "Tarta", "detalle": "De calabaza y queso, de pollo y puerro o de pollo y verdura", "precios": [{"precio": 13000}]}
+          ]
+        },
+        {
+          "rubro": "Empanadas",
+          "tipo": "empanada",
+          "platos": [
+            {"id": 8, "nombre": "Carne", "detalle": "", "precios": [{"precio": 2800}]},
+            {"id": 9, "nombre": "Pollo", "detalle": "", "precios": [{"precio": 2800}]},
+            {"id": 10, "nombre": "Verdura", "detalle": "", "precios": [{"precio": 2800}], "sinCarne": true},
+            {"id": 11, "nombre": "Jamón y muzzarella", "detalle": "", "precios": [{"precio": 2800}]}
+          ]
+        }
+      ],
+      "ig": {"seg": 709, "gusta": 6, "n": 12, "ultima": "2026-12-29", "visto": "2026-12-30"}
+    },
+    {
+      "id": "parador",
+      "nombre": "Parador 8",
+      "logo": "logos/parador.png",
+      "instagram": "pizzeria8berisso",
+      "direccion": "Villa Nueva",
+      "pedir": "WhatsApp",
+      "entrega": "Delivery y retiro",
+      "demora": "sin confirmar",
+      "horario": [
+        [["19:00", "23:00"]],
+        [],
+        [],
+        [["19:00", "23:00"]],
+        [["19:00", "23:00"]],
+        [["19:00", "23:00"]],
+        [["19:00", "23:00"]]
+      ],
+      "notas": [
+        "Precios de sus publicaciones del 16/12/2026.",
+        "La hamburguesa no dice si lleva cheddar, por eso no entra en esa comparación."
+      ],
+      "referencia": null,
+      "fuente": {"nombre": "Instagram, publicaciones de diciembre de 2026", "url": "https://www.instagram.com/pizzeria8berisso/", "fecha": "2026-12-30"},
+      "menu": [
+        {
+          "rubro": "Promo",
+          "tipo": "promo",
+          "platos": [
+            {"id": 1, "nombre": "Tres pizzas de muzzarella", "detalle": "", "precios": [{"precio": 25000}], "de": "pizza"}
+          ]
+        },
+        {
+          "rubro": "Hamburguesas",
+          "tipo": "burger",
+          "platos": [
+            {"id": 2, "nombre": "Hamburguesa con fritas", "detalle": "Con papas fritas", "precios": [{"tam": "Simple", "precio": 11000}, {"tam": "Doble", "precio": 14000}], "papas": true}
+          ]
+        },
+        {
+          "rubro": "Milanesas y pollo",
+          "tipo": "mila",
+          "platos": [
+            {"id": 3, "nombre": "Milanesa napolitana de pollo", "detalle": "Con papas. Para dos, comen tres", "precios": [{"precio": 27000}]},
+            {"id": 4, "nombre": "Milanesa napolitana", "detalle": "Con huevo frito y papas. Para dos, comen tres", "precios": [{"precio": 30000}]},
+            {"id": 5, "nombre": "Pollo con fritas", "detalle": "", "precios": [{"precio": 28000}], "tipo": "pollo"}
+          ]
+        }
+      ],
+      "ig": {"seg": 995, "gusta": 3, "n": 9, "ultima": "2026-12-16", "visto": "2026-12-30"}
+    },
+    {
+      "id": "berissocream",
+      "nombre": "Berisso Cream",
+      "logo": "logos/berissocream.png",
+      "instagram": "berissocream",
+      "direccion": "15 entre Montevideo y 169",
+      "telefono": "+54 9 221 495-6808",
+      "pedir": "Carta web o WhatsApp",
+      "entrega": "Delivery y retiro",
+      "demora": "sin confirmar",
+      "horario": [
+        [["14:00", "26:00"]],
+        [["14:00", "25:00"]],
+        [["14:00", "25:00"]],
+        [["14:00", "25:00"]],
+        [["14:00", "25:00"]],
+        [["14:00", "25:00"]],
+        [["14:00", "26:00"]]
+      ],
+      "notas": [
+        "Los fines de semana cierra a las 2:00: lo tomamos como sábado y domingo."
+      ],
+      "referencia": null,
+      "fuente": {"nombre": "Carta web del local", "url": "https://pedix.app/berissocream", "fecha": "2026-12-30"},
+      "menu": [
+        {
+          "rubro": "Promos",
+          "tipo": "promo",
+          "platos": [
+            {"id": 1, "nombre": "Dos cuartos de helado", "detalle": "2x1 en el 1/4. La carta suma un complemento de $ 2.500", "precios": [{"precio": 9000}], "de": "helado"},
+            {"id": 2, "nombre": "Dos potes de 1/2 kg", "detalle": "Anunciada para el 31/12", "precios": [{"precio": 18000}], "mes": "2026-12", "de": "helado"},
+            {"id": 3, "nombre": "Dos kilos de helado", "detalle": "Anunciada para el 31/12", "precios": [{"precio": 34000}], "mes": "2026-12", "de": "helado"}
+          ]
+        },
+        {
+          "rubro": "Helado por peso",
+          "tipo": "helado",
+          "platos": [
+            {"id": 4, "nombre": "Pote de helado", "detalle": "", "precios": [{"tam": "1/4 kg", "precio": 9000}, {"tam": "1/2 kg", "precio": 15000}, {"tam": "1 kg", "precio": 20000}]}
+          ]
+        },
+        {
+          "rubro": "Cucuruchos y capelinas",
+          "tipo": "helado",
+          "platos": [
+            {"id": 5, "nombre": "Bochita", "detalle": "", "precios": [{"precio": 2000}]},
+            {"id": 6, "nombre": "Cucuruchón", "detalle": "", "precios": [{"tam": "1 bocha", "precio": 4000}, {"tam": "2 bochas", "precio": 5500}]},
+            {"id": 7, "nombre": "Capelina", "detalle": "", "precios": [{"tam": "1 bocha", "precio": 4000}, {"tam": "2 bochas", "precio": 5500}]},
+            {"id": 8, "nombre": "Tira de cucuruchones", "detalle": "Sin helado", "precios": [{"precio": 2500}]},
+            {"id": 9, "nombre": "Tira de capelinas", "detalle": "Sin helado", "precios": [{"precio": 2500}]}
+          ]
+        },
+        {
+          "rubro": "Cafetería",
+          "tipo": "cafe",
+          "platos": [
+            {"id": 10, "nombre": "Café", "detalle": "", "precios": [{"precio": 4000}]},
+            {"id": 11, "nombre": "Dona", "detalle": "", "precios": [{"precio": 1500}]}
+          ]
+        }
+      ],
+      "ig": {"seg": 8726, "gusta": 104, "n": 9, "ultima": "2026-12-28", "visto": "2026-12-30"}
+    },
+    {
+      "id": "tierranuestra",
+      "nombre": "Tierra Nuestra",
+      "logo": "logos/tierranuestra.png",
+      "instagram": "tierranuestrabsso",
+      "direccion": "Av. Montevideo 596",
+      "pedir": "sin confirmar",
+      "entrega": "sin confirmar",
+      "demora": "sin confirmar",
+      "horario": null,
+      "notas": [
+        "Carta de cafetería publicada el 5/11/2026: confirmá los precios.",
+        "También tiene un menú del día, clásico o saludable, con bebida, postre y café. No publica cuánto sale."
+      ],
+      "referencia": null,
+      "fuente": {"nombre": "Instagram, carta de noviembre de 2026", "url": "https://www.instagram.com/tierranuestrabsso/", "fecha": "2026-12-30"},
+      "menu": [
+        {
+          "rubro": "Promos de cafetería",
+          "tipo": "promo",
+          "platos": [
+            {"id": 1, "nombre": "Americano con mini panini", "detalle": "", "precios": [{"precio": 3900}], "de": "cafe"},
+            {"id": 2, "nombre": "Latte, medio tostado y jugo", "detalle": "", "precios": [{"precio": 6490}], "de": "cafe"},
+            {"id": 3, "nombre": "Latte, dos medialunas y jugo", "detalle": "", "precios": [{"precio": 6490}], "de": "cafe"},
+            {"id": 4, "nombre": "Licuado y medio tostado", "detalle": "", "precios": [{"precio": 6790}], "de": "cafe"},
+            {"id": 5, "nombre": "Exprimido y medio tostado", "detalle": "", "precios": [{"precio": 6790}], "de": "cafe"},
+            {"id": 6, "nombre": "Desayuno o merienda para dos", "detalle": "", "precios": [{"precio": 25990}], "de": "cafe"}
+          ]
+        },
+        {
+          "rubro": "Café, té y chocolate",
+          "tipo": "cafe",
+          "platos": [
+            {"id": 7, "nombre": "Espresso", "detalle": "", "precios": [{"precio": 4500}]},
+            {"id": 8, "nombre": "Espresso doble", "detalle": "", "precios": [{"precio": 5500}]},
+            {"id": 9, "nombre": "Long black", "detalle": "", "precios": [{"precio": 5000}]},
+            {"id": 10, "nombre": "Magic", "detalle": "Lágrima americana", "precios": [{"precio": 5000}]},
+            {"id": 11, "nombre": "Latte", "detalle": "", "precios": [{"precio": 5200}]},
+            {"id": 12, "nombre": "Capuchino", "detalle": "", "precios": [{"tam": "Chico", "precio": 5200}, {"tam": "Grande", "precio": 6400}]},
+            {"id": 13, "nombre": "Calipso, escocés o irlandés", "detalle": "", "precios": [{"precio": 6000}]},
+            {"id": 14, "nombre": "Premium tostado natural", "detalle": "", "precios": [{"precio": 7500}]},
+            {"id": 15, "nombre": "Submarino", "detalle": "", "precios": [{"precio": 6900}]},
+            {"id": 16, "nombre": "Té", "detalle": "", "precios": [{"precio": 4900}]},
+            {"id": 17, "nombre": "Té con leche", "detalle": "", "precios": [{"precio": 5000}]},
+            {"id": 18, "nombre": "Mate cocido", "detalle": "", "precios": [{"precio": 4500}]},
+            {"id": 19, "nombre": "Leche vegetal", "detalle": "Para sumar a cualquier café", "precios": [{"precio": 600}], "tipo": "extra"},
+            {"id": 20, "nombre": "Saborizado", "detalle": "Para sumar a cualquier café", "precios": [{"precio": 500}], "tipo": "extra"}
+          ]
+        },
+        {
+          "rubro": "Jugos y licuados",
+          "tipo": "cafe",
+          "platos": [
+            {"id": 21, "nombre": "Exprimido", "detalle": "", "precios": [{"precio": 5900}]},
+            {"id": 22, "nombre": "Licuado", "detalle": "", "precios": [{"tam": "Con agua", "precio": 5900}, {"tam": "Con leche", "precio": 6400}]}
+          ]
+        },
+        {
+          "rubro": "Para comer",
+          "tipo": "cafe",
+          "platos": [
+            {"id": 23, "nombre": "Medialuna", "detalle": "", "precios": [{"tam": "Sola", "precio": 1500}, {"tam": "Con jamón y queso", "precio": 1900}]},
+            {"id": 24, "nombre": "Tostado de miga", "detalle": "", "precios": [{"tam": "2 triángulos", "precio": 3900}, {"tam": "4 triángulos", "precio": 6700}, {"tam": "6 triángulos", "precio": 8700}, {"tam": "8 triángulos", "precio": 13200}]},
+            {"id": 25, "nombre": "Fugazón de jamón y queso", "detalle": "", "precios": [{"precio": 4200}]},
+            {"id": 26, "nombre": "Fugazón primavera", "detalle": "", "precios": [{"precio": 4900}]}
+          ]
+        }
+      ],
+      "ig": {"seg": 990, "gusta": 2, "n": 9, "ultima": "2026-12-25", "visto": "2026-12-30"}
     }
   ],
   "pendientes": [
-    {
-      "nombre": "Gebum Smash Burgers",
-      "instagram": "gebum.burgers",
-      "direccion": "sin confirmar",
-      "horario": "Martes a sábados de 12:00 a 15:00 y de 19:30 a 23:00, domingos de 19:30 a 23:00. El lunes no figura",
-      "telefono": "sin confirmar",
-      "delivery": "Sí, su página marcaba entre 35 y 95 min",
-      "nota": "Con la página cerrada muestra los precios, pero no a qué tamaño corresponde cada uno: la Cheeseburger va de $ 15.220 a $ 19.450, con papas, y 10% menos en efectivo. Toma pedidos en gebum.com.ar.",
-      "fuente": {"nombre": "Su Instagram, @gebum.burgers, y su página", "url": "https://gebum.com.ar/", "fecha": "2026-12-30"}
-    },
-    {
-      "nombre": "Ambrosía Burgers",
-      "instagram": "ambrosiaburgers",
-      "direccion": "sin confirmar",
-      "horario": "Todos los días de 19:00 a 23:15, martes cerrado",
-      "telefono": "+54 9 221 545-9872",
-      "delivery": "Sí, según su Instagram",
-      "nota": "El 20/12 anunció burgers con papas desde $ 7.999. Los demás precios los muestra solo en historias. Toma pedidos por WhatsApp. En Instagram es @ambrosiaburgers.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/ambrosiaburgers/", "fecha": "2026-12-30"}
-    },
     {
       "nombre": "Mordisco",
       "hace": ["burger", "pizza", "empanada", "mila", "papas"],
       "instagram": "mordisco.cc",
       "direccion": "sin confirmar",
-      "horario": "Todos los días de 20:00 a 1:30",
+      "horario": "De 20:00 a 1:00, según su historia del 30/12",
       "telefono": "+54 9 221 418-1367",
       "delivery": "Figura en una cuenta de deliverys de Berisso",
       "nota": "Vende hamburguesas, pizzas, empanadas, milanesas, papas y tortillas. La carta que publica en Instagram, @mordisco.cc, es de junio de 2026: no cargamos esos precios porque pueden haber cambiado. Toma pedidos por WhatsApp.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/mordisco.cc/", "fecha": "2026-12-30"}
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/mordisco.cc/", "fecha": "2026-12-30"},
+      "ig": {"seg": 284, "gusta": 36, "n": 1, "ultima": "2026-04-28", "visto": "2026-12-30"}
     },
     {
       "nombre": "Andrelo Pizzería y Hamburguesería",
@@ -1304,7 +2237,8 @@
       "telefono": "+54 221 558-8830",
       "delivery": "Sí, sin cargo según su Instagram",
       "nota": "No confirmamos que siga igual: su última publicación es de julio de 2022 y la carta que muestra es de ese año.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/andrelopizzeria/", "fecha": "2026-12-30"}
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/andrelopizzeria/", "fecha": "2026-12-30"},
+      "ig": {"seg": 725, "gusta": 17, "n": 12, "ultima": "2022-07-01", "visto": "2026-12-30"}
     },
     {
       "nombre": "Paty Fiesta Berisso",
@@ -1314,7 +2248,8 @@
       "telefono": "+54 221 461-2955, WhatsApp +54 9 221 594-1442",
       "delivery": "sin confirmar",
       "nota": "Su Instagram, @patyfiesta_berisso, está activo pero no muestra una carta con precios.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/patyfiesta_berisso/", "fecha": "2026-12-30"}
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/patyfiesta_berisso/", "fecha": "2026-12-30"},
+      "ig": {"seg": 856, "gusta": 2, "n": 8, "ultima": "2026-10-24", "visto": "2026-12-30"}
     },
     {
       "nombre": "Kingdom Burger",
@@ -1324,7 +2259,8 @@
       "telefono": "sin confirmar",
       "delivery": "Sí, sin cargo según su Instagram",
       "nota": "Su última publicación es de mayo de 2022 y la carta que muestra es de ese año. Falta confirmar que siga abierta.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/kingdomburgerrr/", "fecha": "2026-12-30"}
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/kingdomburgerrr/", "fecha": "2026-12-30"},
+      "ig": {"seg": 1210, "gusta": 37, "n": 11, "ultima": "2022-05-15", "visto": "2026-12-30"}
     },
     {
       "nombre": "Wimpy Burger",
@@ -1343,7 +2279,8 @@
       "telefono": "+54 221 506-6978",
       "delivery": "No figura; sí para llevar",
       "nota": "Es un bar cultural. La carta que tiene en Instagram es de principios de 2025: no cargamos esos precios.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/raicesdeldawson/", "fecha": "2026-12-30"}
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/raicesdeldawson/", "fecha": "2026-12-30"},
+      "ig": {"seg": 20690, "gusta": 146, "n": 2, "ultima": "2026-12-26", "visto": "2026-12-30"}
     },
     {
       "nombre": "El Chaparral",
@@ -1361,7 +2298,8 @@
       "telefono": "sin confirmar",
       "delivery": "Reparte en el casco urbano",
       "nota": "Emprendimiento de hamburguesas veganas sin gluten: garbanzos, ajo, porotos negros ahumados y mijo al curry. Se piden por redes, con anticipación.",
-      "fuente": {"nombre": "La Región Capital, nota del 31/05/2026", "url": "https://laregioncapital.com.ar/2026/05/31/berisso-celebro-el-dia-de-la-hamburguesa-con-opciones-clasicas-y-veganas/", "fecha": "2026-12-30"}
+      "fuente": {"nombre": "La Región Capital, nota del 31/05/2026", "url": "https://laregioncapital.com.ar/2026/05/31/berisso-celebro-el-dia-de-la-hamburguesa-con-opciones-clasicas-y-veganas/", "fecha": "2026-12-30"},
+      "apto": {"vegetariano": true, "vegano": true, "tacc": true}
     },
     {
       "nombre": "Kame House",
@@ -1389,19 +2327,21 @@
       "horario": "Martes a domingo de 19:30 a 23:00",
       "telefono": "sin confirmar",
       "delivery": "Sí, figura en una guía de deliverys de Berisso",
-      "nota": "Fajitas de pollo, burgers, wraps y ensaladas. Su Instagram no muestra una carta con precios actuales.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/bigchicken.bsso/", "fecha": "2026-12-30"}
+      "nota": "Fajitas de pollo, burgers, wraps y ensaladas. Publicó el menú en septiembre de 2026, sin precios.",
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/bigchicken.bsso/", "fecha": "2026-12-30"},
+      "ig": {"seg": 6010, "gusta": 40, "n": 12, "ultima": "2026-12-30", "visto": "2026-12-30"}
     },
     {
       "nombre": "Toto Burguer",
       "hace": ["burger"],
       "instagram": "totobuurguer",
-      "direccion": "sin confirmar",
+      "direccion": "143 entre 7 y 8",
       "horario": "Jueves a martes de 20:00 a 23:30",
       "telefono": "sin confirmar",
       "delivery": "Sí, figura en una guía de deliverys de Berisso",
-      "nota": "Su Instagram no muestra una carta con precios actuales.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/totobuurguer/", "fecha": "2026-12-30"}
+      "nota": "Los últimos precios que publicó eran una promo de una semana de septiembre de 2026. Solo retiro.",
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/totobuurguer/", "fecha": "2026-12-30"},
+      "ig": {"seg": 859, "gusta": 24, "n": 10, "ultima": "2026-09-14", "visto": "2026-12-30"}
     },
     {
       "nombre": "Sr. Bajón",
@@ -1412,7 +2352,8 @@
       "telefono": "sin confirmar",
       "delivery": "Sí, según su Instagram",
       "nota": "Burgers, milanesas y pollo crispy. La carta que muestra es de 2021.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/srbajon.berisso/", "fecha": "2026-12-30"}
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/srbajon.berisso/", "fecha": "2026-12-30"},
+      "ig": {"seg": 4562, "gusta": 21, "n": 11, "ultima": "2026-06-17", "visto": "2026-12-30"}
     },
     {
       "nombre": "Miyagi Sushi",
@@ -1422,19 +2363,12 @@
       "horario": "Miércoles a domingo de 19:00 a 22:00",
       "telefono": "WhatsApp 221 619-1360",
       "delivery": "Sí, según su Instagram",
-      "nota": "Sushi y woks. Los precios están en su catálogo de WhatsApp.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/miyagi_sushi_time/", "fecha": "2026-12-30"}
-    },
-    {
-      "nombre": "Mura Sushi and Wok",
-      "hace": ["sushi"],
-      "instagram": "murasushi.berisso",
-      "direccion": "152 entre 8 y 9",
-      "horario": "Martes a sábado de 17:00 a 22:00 según Instagram, martes a domingo de 18:00 a 22:30 según su página",
-      "telefono": "WhatsApp 221 599-0600",
-      "delivery": "Sí, figura en una guía de deliverys de Berisso",
-      "nota": "La carta que tiene en murasushi.com.ar es de abril de 2025.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/murasushi.berisso/", "fecha": "2026-12-30"}
+      "nota": "Sushi y woks. Los precios están en su catálogo de WhatsApp. Los miércoles hace 10% menos en combinadas, pagando en efectivo.",
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/miyagi_sushi_time/", "fecha": "2026-12-30"},
+      "promos": [
+        {"dias": [3], "titulo": "10% menos en combinadas", "detalle": "Pagando en efectivo.", "visto": "2026-12-30", "url": "https://www.instagram.com/miyagi_sushi_time/"}
+      ],
+      "ig": {"seg": 8674, "gusta": 56, "n": 8, "ultima": "2026-12-10", "visto": "2026-12-30"}
     },
     {
       "nombre": "Fuegoramen",
@@ -1444,8 +2378,9 @@
       "horario": "De 19:00 a 23:00",
       "telefono": "sin confirmar",
       "delivery": "Sí, figura en una guía de deliverys de Berisso",
-      "nota": "Ramen, dumplings y rollitos primavera. El enlace a su carta no anda.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/fuegoramen.berisso/", "fecha": "2026-12-30"}
+      "nota": "Ramen, dumplings y rollitos primavera. El enlace a su carta sigue sin andar.",
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/fuegoramen.berisso/", "fecha": "2026-12-30"},
+      "ig": {"seg": 5222, "gusta": 37, "n": 11, "ultima": "2026-09-17", "visto": "2026-12-30"}
     },
     {
       "nombre": "Sushi Thot",
@@ -1455,8 +2390,9 @@
       "horario": "Jueves a sábado",
       "telefono": "sin confirmar",
       "delivery": "Sí, según su Instagram",
-      "nota": "Su Instagram no muestra una carta con precios actuales.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/sushi_tho.t_berisso/", "fecha": "2026-12-30"}
+      "nota": "El menú que muestra es de 2024: no cargamos esos precios.",
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/sushi_tho.t_berisso/", "fecha": "2026-12-30"},
+      "ig": {"seg": 2971, "gusta": 28, "n": 8, "ultima": "2026-07-25", "visto": "2026-12-30"}
     },
     {
       "nombre": "Umami",
@@ -1467,7 +2403,8 @@
       "telefono": "sin confirmar",
       "delivery": "Sí, según su Instagram",
       "nota": "Su Instagram no muestra una carta con precios actuales.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/umami.berisso/", "fecha": "2026-12-30"}
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/umami.berisso/", "fecha": "2026-12-30"},
+      "ig": {"seg": 19, "gusta": 9, "n": 2, "ultima": "2026-12-07", "visto": "2026-12-30"}
     },
     {
       "nombre": "El Ceibo Nuevo",
@@ -1478,18 +2415,8 @@
       "telefono": "461-7464, WhatsApp 221 481-7851",
       "delivery": "Sí, figura en una guía de deliverys de Berisso",
       "nota": "Pizzas, tortillas y ensaladas. Su Instagram no muestra una carta con precios actuales.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/elceibopizze/", "fecha": "2026-12-30"}
-    },
-    {
-      "nombre": "La Nueva",
-      "hace": ["pizza", "empanada", "mila"],
-      "instagram": "lanueva.berisso",
-      "direccion": "sin confirmar",
-      "horario": "De 19:00 a 23:00, martes cerrado",
-      "telefono": "WhatsApp 221 435-9635",
-      "delivery": "Sí, figura en una guía de deliverys de Berisso",
-      "nota": "Pizzas, empanadas, milanesas y salchipapas. Los precios que muestra son de junio de 2026 o antes.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/lanueva.berisso/", "fecha": "2026-12-30"}
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/elceibopizze/", "fecha": "2026-12-30"},
+      "ig": {"seg": 2273, "gusta": 3, "n": 12, "ultima": "2026-04-03", "visto": "2026-12-30"}
     },
     {
       "nombre": "Mufasa Pizzería",
@@ -1500,7 +2427,8 @@
       "telefono": "WhatsApp 221 589-5745",
       "delivery": "Sí, figura en una guía de deliverys de Berisso",
       "nota": "Pizza de autor en horno de barro. Su Instagram no muestra una carta con precios actuales.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/mufasaberissopizzeria/", "fecha": "2026-12-30"}
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/mufasaberissopizzeria/", "fecha": "2026-12-30"},
+      "ig": {"seg": 2575, "gusta": 22, "n": 12, "ultima": "2021-05-14", "visto": "2026-12-30"}
     },
     {
       "nombre": "La Pizzería",
@@ -1510,8 +2438,9 @@
       "horario": "Todos los días de 19:30 a 23:00",
       "telefono": "sin confirmar",
       "delivery": "Sí, figura en una guía de deliverys de Berisso",
-      "nota": "Su Instagram no muestra una carta con precios actuales.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/lapizzeriaberisso/", "fecha": "2026-12-30"}
+      "nota": "Los últimos precios que publicó son de julio y agosto de 2026: ya no los tomamos por actuales.",
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/lapizzeriaberisso/", "fecha": "2026-12-30"},
+      "ig": {"seg": 374, "gusta": 8, "n": 11, "ultima": "2026-09-30", "visto": "2026-12-30"}
     },
     {
       "nombre": "Toda la Noche",
@@ -1521,19 +2450,9 @@
       "horario": "De 20:00 a 4:00, lunes hasta las 2:00",
       "telefono": "WhatsApp 221 568-7400",
       "delivery": "Sí, figura en una guía de deliverys de Berisso",
-      "nota": "Su Instagram no muestra una carta con precios actuales.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/todalanoche.berisso/", "fecha": "2026-12-30"}
-    },
-    {
-      "nombre": "Parador 8",
-      "hace": ["pizza"],
-      "instagram": "pizzeria8berisso",
-      "direccion": "Villa Nueva",
-      "horario": "Miércoles a domingo de 19:00 a 23:00",
-      "telefono": "sin confirmar",
-      "delivery": "Sí, según su Instagram",
-      "nota": "Su Instagram no muestra una carta con precios actuales.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/pizzeria8berisso/", "fecha": "2026-12-30"}
+      "nota": "Pizzas y empanadas. Los combos los pasa solo por WhatsApp.",
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/todalanoche.berisso/", "fecha": "2026-12-30"},
+      "ig": {"seg": 2124, "gusta": 108, "n": 9, "ultima": "2026-12-25", "visto": "2026-12-30"}
     },
     {
       "nombre": "La Chivita",
@@ -1544,7 +2463,8 @@
       "telefono": "WhatsApp 221 556-0057",
       "delivery": "Sí, figura en una guía de deliverys de Berisso",
       "nota": "Su Instagram no muestra una carta con precios actuales.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/lachivitaempanadas/", "fecha": "2026-12-30"}
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/lachivitaempanadas/", "fecha": "2026-12-30"},
+      "ig": {"seg": 978, "gusta": null, "n": 0, "ultima": "2026-04-12", "visto": "2026-12-30"}
     },
     {
       "nombre": "La Casa del Fatay",
@@ -1555,18 +2475,8 @@
       "telefono": "WhatsApp 221 454-5035",
       "delivery": "Sí, figura en una guía de deliverys de Berisso",
       "nota": "Los precios que muestra son de marzo de 2026.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/altofatay/", "fecha": "2026-12-30"}
-    },
-    {
-      "nombre": "La Santiagueña",
-      "hace": ["empanada"],
-      "instagram": "empanadas_berisso",
-      "direccion": "sin confirmar",
-      "horario": "Martes a domingo de 19:00 a 23:00",
-      "telefono": "WhatsApp 221 558-0677",
-      "delivery": "Sí, según su Instagram",
-      "nota": "Su Instagram no muestra una carta con precios actuales.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/empanadas_berisso/", "fecha": "2026-12-30"}
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/altofatay/", "fecha": "2026-12-30"},
+      "ig": {"seg": 909, "gusta": 27, "n": 6, "ultima": "2026-02-13", "visto": "2026-12-30"}
     },
     {
       "nombre": "Empanadas Berisso",
@@ -1576,8 +2486,9 @@
       "horario": "Viernes a domingo de 19:00 a 22:30",
       "telefono": "sin confirmar",
       "delivery": "Sí, según su Instagram",
-      "nota": "Su Instagram no muestra una carta con precios actuales.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/empanadas.berisso/", "fecha": "2026-12-30"}
+      "nota": "Avisó que vuelve a abrir en 2027.",
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/empanadas.berisso/", "fecha": "2026-12-30"},
+      "ig": {"seg": 1805, "gusta": 4, "n": 12, "ultima": "2026-12-19", "visto": "2026-12-30"}
     },
     {
       "nombre": "El Repulgue",
@@ -1588,7 +2499,8 @@
       "telefono": "sin confirmar",
       "delivery": "Sí, figura en una guía de deliverys de Berisso",
       "nota": "Su Instagram no muestra una carta con precios actuales.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/el.repulgue.ok/", "fecha": "2026-12-30"}
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/el.repulgue.ok/", "fecha": "2026-12-30"},
+      "ig": {"seg": 704, "gusta": 9, "n": 11, "ultima": "2026-10-23", "visto": "2026-12-30"}
     },
     {
       "nombre": "Las Verdaderas Milas XXL",
@@ -1598,8 +2510,9 @@
       "horario": "Martes a domingo de 19:30 a 23:00",
       "telefono": "sin confirmar",
       "delivery": "Sí, a Berisso y Ensenada, según su Instagram",
-      "nota": "Su Instagram no muestra una carta con precios actuales.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/milanesas.berisso/", "fecha": "2026-12-30"}
+      "nota": "El menú que muestra es de 2024 y no tiene precios.",
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/milanesas.berisso/", "fecha": "2026-12-30"},
+      "ig": {"seg": 6110, "gusta": 56, "n": 11, "ultima": "2026-09-23", "visto": "2026-12-30"}
     },
     {
       "nombre": "Tucu Milanesas",
@@ -1609,8 +2522,9 @@
       "horario": "Lunes a sábado de 19:00 a 23:00",
       "telefono": "WhatsApp 221 656-9647",
       "delivery": "Sí, según su Instagram",
-      "nota": "Sánguches de milanesa tucumanos y napolitana XL. Su Instagram no muestra una carta con precios actuales.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/tucu_milas/", "fecha": "2026-12-30"}
+      "nota": "Sánguches de milanesa tucumanos y napolitana XL. No muestra precios en publicaciones ni historias.",
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/tucu_milas/", "fecha": "2026-12-30"},
+      "ig": {"seg": 249, "gusta": 12, "n": 4, "ultima": "2026-12-09", "visto": "2026-12-30"}
     },
     {
       "nombre": "La Milanesa Loca, Me Derrito",
@@ -1621,18 +2535,8 @@
       "telefono": "sin confirmar",
       "delivery": "Sí, figura en una guía de deliverys de Berisso",
       "nota": "Los precios que muestra son de agosto de 2026.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/la.milanesaloca/", "fecha": "2026-12-30"}
-    },
-    {
-      "nombre": "Pastear",
-      "hace": ["pasta"],
-      "instagram": "pastearpastas",
-      "direccion": "sin confirmar",
-      "horario": "Todos los días de 20:00 a 23:00",
-      "telefono": "WhatsApp 221 536-4764",
-      "delivery": "Sí, figura en una guía de deliverys de Berisso",
-      "nota": "Pastas en vaso, para llevar. La carta que muestra es de junio de 2026.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/pastearpastas/", "fecha": "2026-12-30"}
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/la.milanesaloca/", "fecha": "2026-12-30"},
+      "ig": {"seg": 224, "gusta": 4, "n": 12, "ultima": "2026-08-27", "visto": "2026-12-30"}
     },
     {
       "nombre": "Todo Casero 36",
@@ -1642,8 +2546,9 @@
       "horario": "Lunes a sábado de 19:00 a 23:00",
       "telefono": "sin confirmar",
       "delivery": "Sí, según su Instagram",
-      "nota": "Pizzas, empanadas, milanesas, pastas y platos. Publicó la carta en octubre de 2026, sin precios.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/todo.casero36/", "fecha": "2026-12-30"}
+      "nota": "Pizzas, empanadas, milanesas, pastas y platos. Publica el menú sin precios.",
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/todo.casero36/", "fecha": "2026-12-30"},
+      "ig": {"seg": 835, "gusta": 6, "n": 8, "ultima": "2026-12-28", "visto": "2026-12-30"}
     },
     {
       "nombre": "Entre Amigos",
@@ -1653,8 +2558,9 @@
       "horario": "Martes a domingo de 10:00 a 14:00 y desde las 19:30",
       "telefono": "WhatsApp 221 613-5641",
       "delivery": "Sí, figura en una guía de deliverys de Berisso",
-      "nota": "Comidas caseras y milanesas. Solo muestra precios del menú de las fiestas.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/entreamigos.21/", "fecha": "2026-12-30"}
+      "nota": "Comidas caseras y milanesas. El 30/12 solo mostraba precios del menú de fin de año; los de todos los días los pasa por WhatsApp.",
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/entreamigos.21/", "fecha": "2026-12-30"},
+      "ig": {"seg": 2489, "gusta": 14, "n": 3, "ultima": "2026-12-30", "visto": "2026-12-30"}
     },
     {
       "nombre": "KB comidas",
@@ -1664,8 +2570,9 @@
       "horario": "Martes a domingo desde las 19:00",
       "telefono": "WhatsApp 221 695-9943",
       "delivery": "Sí, figura en una guía de deliverys de Berisso",
-      "nota": "Hamburguesas, tacos, pizzas y empanadas. La carta que muestra es de mayo de 2026.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/kbcomidass/", "fecha": "2026-12-30"}
+      "nota": "Hamburguesas, tacos, pizzas y empanadas. Los precios que muestra son de mayo a julio de 2026.",
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/kbcomidass/", "fecha": "2026-12-30"},
+      "ig": {"seg": 679, "gusta": 11, "n": 5, "ultima": "2026-07-12", "visto": "2026-12-30"}
     },
     {
       "nombre": "Génova cocina casera",
@@ -1676,7 +2583,9 @@
       "telefono": "WhatsApp 221 399-0350",
       "delivery": "Sí, figura en una guía de deliverys de Berisso",
       "nota": "Viandas y menú vegetariano. Su Instagram no muestra una carta con precios actuales.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/genovacocinacasera/", "fecha": "2026-12-30"}
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/genovacocinacasera/", "fecha": "2026-12-30"},
+      "apto": {"vegetariano": true},
+      "ig": {"seg": 2233, "gusta": 11, "n": 9, "ultima": "2026-10-17", "visto": "2026-12-30"}
     },
     {
       "nombre": "Comida con Sabor",
@@ -1686,8 +2595,9 @@
       "horario": "sin confirmar",
       "telefono": "sin confirmar",
       "delivery": "Sí, según su Instagram",
-      "nota": "Comidas caseras, por stock y por encargue. Su Instagram no muestra una carta con precios actuales.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/_comidaconsabor_/", "fecha": "2026-12-30"}
+      "nota": "Comidas caseras, por stock y por encargue. Los precios están en su catálogo de WhatsApp.",
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/_comidaconsabor_/", "fecha": "2026-12-30"},
+      "ig": {"seg": 809, "gusta": null, "n": 0, "ultima": "2026-03-18", "visto": "2026-12-30"}
     },
     {
       "nombre": "LoDePatry",
@@ -1698,29 +2608,8 @@
       "telefono": "sin confirmar",
       "delivery": "Sí, figura en una guía de deliverys de Berisso",
       "nota": "Su Instagram no muestra una carta con precios actuales.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/lodepatryyy/", "fecha": "2026-12-30"}
-    },
-    {
-      "nombre": "Tierra Nuestra",
-      "hace": ["casera"],
-      "instagram": "tierranuestrabsso",
-      "direccion": "Av. Montevideo 596",
-      "horario": "sin confirmar",
-      "telefono": "sin confirmar",
-      "delivery": "Sí, figura en una guía de deliverys de Berisso",
-      "nota": "Restaurante y cafetería. Su Instagram no muestra una carta con precios actuales.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/tierranuestrabsso/", "fecha": "2026-12-30"}
-    },
-    {
-      "nombre": "Berisso Cream",
-      "hace": ["helado"],
-      "instagram": "berissocream",
-      "direccion": "15 entre Montevideo y 169",
-      "horario": "De 14:00 a 1:00",
-      "telefono": "WhatsApp 221 495-6808",
-      "delivery": "Sí, según su Instagram",
-      "nota": "La dirección es la del local que anunció para el 30/12. Su Instagram no muestra una carta con precios actuales.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/berissocream/", "fecha": "2026-12-30"}
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/lodepatryyy/", "fecha": "2026-12-30"},
+      "ig": {"seg": 401, "gusta": 4, "n": 2, "ultima": "2026-05-21", "visto": "2026-12-30"}
     },
     {
       "nombre": "Helados Berisso Cuatro Bocas",
@@ -1731,7 +2620,8 @@
       "telefono": "WhatsApp 221 454-8749",
       "delivery": "Sí, de 20:00 a 2:00, según su Instagram",
       "nota": "Su Instagram no muestra una carta con precios actuales.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/heladosberissocuatrobocas/", "fecha": "2026-12-30"}
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/heladosberissocuatrobocas/", "fecha": "2026-12-30"},
+      "ig": {"seg": 8758, "gusta": 19, "n": 1, "ultima": "2026-10-14", "visto": "2026-12-30"}
     },
     {
       "nombre": "Los Nietos",
@@ -1742,7 +2632,8 @@
       "telefono": "sin confirmar",
       "delivery": "Sí, figura en una guía de deliverys de Berisso",
       "nota": "Su Instagram no muestra una carta con precios actuales.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/heladeria_los.nietos/", "fecha": "2026-12-30"}
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/heladeria_los.nietos/", "fecha": "2026-12-30"},
+      "ig": {"seg": 728, "gusta": 6, "n": 12, "ultima": "2026-09-01", "visto": "2026-12-30"}
     },
     {
       "nombre": "Vía Bana",
@@ -1753,7 +2644,8 @@
       "telefono": "WhatsApp 221 559-7842",
       "delivery": "Sí, figura en una guía de deliverys de Berisso",
       "nota": "Su Instagram no muestra una carta con precios actuales.",
-      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/viabanaberisso/", "fecha": "2026-12-30"}
+      "fuente": {"nombre": "Su Instagram", "url": "https://www.instagram.com/viabanaberisso/", "fecha": "2026-12-30"},
+      "ig": {"seg": 710, "gusta": null, "n": 0, "ultima": "2026-12-12", "visto": "2026-12-30"}
     },
     {
       "nombre": "Malena",
@@ -1778,21 +2670,7 @@
   ],
   "masAdelante": [],
   "cambios": [
-    {
-      "fecha": "2026-12-30",
-      "local": "Carne y Chapa",
-      "plato": "Cheeseburger, doble",
-      "antes": 14690,
-      "ahora": 12990,
-      "nota": "Entró en oferta"
-    },
-    {
-      "fecha": "2026-12-30",
-      "local": "Carne y Chapa",
-      "plato": "La Posta, doble",
-      "antes": 12990,
-      "ahora": 15990,
-      "nota": "Terminó la oferta"
-    }
+    {"fecha": "2026-12-30", "local": "Carne y Chapa", "plato": "Cheeseburger, doble", "antes": 14690, "ahora": 12990, "nota": "Entró en oferta"},
+    {"fecha": "2026-12-30", "local": "Carne y Chapa", "plato": "La Posta, doble", "antes": 12990, "ahora": 15990, "nota": "Terminó la oferta"}
   ]
 }

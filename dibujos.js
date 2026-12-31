@@ -54,13 +54,14 @@ const DIBUJOS = (() => {
     casera: '<path d="M40 26q-6-8 0-16M60 24q-6-8 0-16M80 26q-6-8 0-16" stroke="#cdbdd1" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M20 46h80v44q0 14-14 14H34q-14 0-14-14z" fill="#7a3f86"/><path d="M4 56h16v10H4zM100 56h16v10h-16z" fill="#b77fcb"/><path d="M14 38q46-14 92 0v10H14z" fill="#b77fcb"/><circle cx="60" cy="31" r="6" fill="#ffcf3f"/><path d="M32 60v26" stroke="#b77fcb" stroke-width="5" stroke-linecap="round"/>',
     helado: '<path d="M34 62h52L60 114z" fill="#d98c35"/><path d="M42 66l26 30M56 64l18 22M78 66 52 96M64 64 46 86" stroke="#b06f24" stroke-width="3" stroke-linecap="round"/><circle cx="44" cy="46" r="20" fill="#f6b8c6"/><circle cx="76" cy="46" r="20" fill="#8a5a40"/><circle cx="60" cy="26" r="20" fill="#fff0c4"/><path d="M28 56q8 14 16 4t16 4 16-2 16-6" fill="none" stroke="#f3bf73" stroke-width="6" stroke-linecap="round"/>',
     ensalada: '<path d="M18 58q-4-22 18-22 6-18 26-10 20-10 26 10 20 2 14 22z" fill="#62ad3a"/><path d="M32 50q6-10 14-8M66 44q8-8 16 0" stroke="#a8db76" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="58" cy="48" r="8" fill="#fff0c4"/><circle cx="58" cy="48" r="4" fill="#ffb81f"/><path d="M10 58h100q-2 44-50 46-48-2-50-46z" fill="#7a3f86"/><path d="M20 68h60" stroke="#b77fcb" stroke-width="4" stroke-linecap="round"/>',
+    cafe: '<path d="M44 30q-6-8 0-16M62 30q-6-8 0-16" stroke="#cdbdd1" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M86 52h8q14 0 14 14t-14 14h-10" fill="none" stroke="#b77fcb" stroke-width="7"/><path d="M20 42h68v36q0 20-20 20H40q-20 0-20-20z" fill="#7a3f86"/><path d="M20 42h68v8H20z" fill="#8a5a40"/><path d="M31 60v16" stroke="#b77fcb" stroke-width="5" stroke-linecap="round"/><ellipse cx="54" cy="106" rx="46" ry="6" fill="#e8dcea"/>',
     extra: '<path d="M20 44h80l-10 50q-2 10-12 10H42q-10 0-12-10z" fill="#7a3f86"/><ellipse cx="60" cy="44" rx="42" ry="14" fill="#fff0c4"/><path d="M36 44q12-9 24 0t24 0" stroke="#ff9f1c" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M34 66l5 26" stroke="#b77fcb" stroke-width="4" stroke-linecap="round"/>',
     bebida: '<path d="M36 26q0-8 8-8h32q8 0 8 8v72q0 8-8 8H44q-8 0-8-8z" fill="#7a3f86"/><path d="M36 48h48v32H36z" fill="#ffcf3f"/><path d="M42 18h36l-3-6H45z" fill="#cdbdd1"/><path d="M43 28v68" stroke="#b77fcb" stroke-width="4" stroke-linecap="round"/><circle cx="60" cy="64" r="9" fill="#fff"/>'
   };
 
   /* Cuántos medallones trae: por el tamaño, por el nombre o por lo que dice la carta */
   const medallones = (p, tam) => {
-    const i = ['Simple', 'Doble', 'Triple', 'Cuádruple'].indexOf(tam ?? p.precios[0].tam);
+    const t = tam ?? p.precios[0].tam, i = t ? ['simple', 'doble', 'triple', 'cuadruple'].findIndex(x => plano(t).endsWith(x)) : -1;
     return i >= 0 ? i + 1 : /5 medallones/.test(p.detalle) ? 5 : /triple/i.test(p.nombre) ? 3 : /doble/i.test(p.nombre) ? 2 : 1;
   };
   const plato = (p, tipo, tam) => {
@@ -68,12 +69,12 @@ const DIBUJOS = (() => {
       const ts = p.precios.map(x => x.tam);
       return cuadro(burger(p.nombre === 'Burger solo carne' ? '' : p.nombre + ' ' + p.detalle, medallones(p, ts.includes(tam) ? tam : ts[0])));
     }
-    if (tipo === 'promo' && /burger|hamburguesa|bacon/i.test(p.nombre + p.detalle)) {
+    if (tipo === 'promo' && !p.de && (p.rinde || /burger|hamburguesa|bacon/i.test(p.nombre + p.detalle))) {
       const b = burger(p.detalle, /triple/i.test(p.nombre + p.detalle) ? 3 : /simple/i.test(p.nombre) ? 1 : 2);
       if (!(p.rinde?.n > 1)) return cuadro(b);
       return `<svg viewBox="0 ${b.H - 150} 150 150" aria-hidden="true"><g transform="translate(38 ${b.H * .2}) scale(.8)">${b.svg}</g><g transform="translate(0 ${b.H * .2}) scale(.8)">${b.svg}</g></svg>`;
     }
-    if (tipo === 'promo') tipo = /^kid/i.test(p.nombre) ? 'papas' : /empanada/i.test(p.nombre) ? 'empanada' : 'pizza';
+    if (tipo === 'promo') tipo = ICO[p.de] ? p.de : /^kid/i.test(p.nombre) ? 'papas' : /empanada/i.test(p.nombre) ? 'empanada' : 'pizza';
     return `<svg viewBox="0 0 120 120" aria-hidden="true">${ICO[tipo] || ''}</svg>`;
   };
   /* El mismo dibujo, pero sin el margen de arriba: para mostrarlo grande */
