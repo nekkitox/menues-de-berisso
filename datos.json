@@ -1,5 +1,5 @@
 {
-  "leido": "2026-12-30",
+  "leido": "2026-12-31",
   "locales": [
     {
       "id": "conos",
@@ -9,8 +9,8 @@
       "direccion": "Av. Montevideo y esquina 20",
       "pedir": "Carta web, teléfono o WhatsApp",
       "entrega": "Delivery y retiro",
-      "demora": "50 min",
-      "descEfectivo": {"pct": 10, "visto": "2026-12-30"},
+      "demora": "80 min",
+      "descEfectivo": {"pct": 10, "visto": "2026-12-31"},
       "horario": [
         [["19:30", "23:30"]],
         [["11:00", "14:00"], ["19:30", "23:30"]],
@@ -24,7 +24,7 @@
         "Su carta ofrece 10% de descuento en efectivo."
       ],
       "referencia": 10952,
-      "fuente": {"nombre": "Carta web del local", "url": "https://conos.restosimple.com/", "fecha": "2026-12-30", "porPlato": true},
+      "fuente": {"nombre": "Carta web del local", "url": "https://conos.restosimple.com/", "fecha": "2026-12-31", "porPlato": true},
       "menu": [
         {
           "rubro": "Promos",
@@ -123,7 +123,7 @@
         "Solo envía dentro de la zona del mapa de su carta."
       ],
       "referencia": 10361,
-      "fuente": {"nombre": "Carta web del local", "url": "https://carneychapa.restosimple.com/", "fecha": "2026-12-30", "porPlato": true},
+      "fuente": {"nombre": "Carta web del local", "url": "https://carneychapa.restosimple.com/", "fecha": "2026-12-31", "porPlato": true},
       "menu": [
         {
           "rubro": "Hamburguesas",
@@ -213,7 +213,7 @@
         "La carta no dice si las hamburguesas vienen con papas."
       ],
       "referencia": 8693,
-      "fuente": {"nombre": "Carta web del local", "url": "https://burguesita.restosimple.com/", "fecha": "2026-12-30", "porPlato": true},
+      "fuente": {"nombre": "Carta web del local", "url": "https://burguesita.restosimple.com/", "fecha": "2026-12-31", "porPlato": true},
       "menu": [
         {
           "rubro": "Promociones",
@@ -292,7 +292,7 @@
       ],
       "notas": [],
       "referencia": 10057,
-      "fuente": {"nombre": "Carta web del local", "url": "https://soulkitchen.restosimple.com/", "fecha": "2026-12-30", "porPlato": true},
+      "fuente": {"nombre": "Carta web del local", "url": "https://soulkitchen.restosimple.com/", "fecha": "2026-12-31", "porPlato": true},
       "menu": [
         {
           "rubro": "Milanesas",
@@ -380,7 +380,7 @@
       "contactoDe": {"dato": "Teléfono", "nombre": "Restaurant Guru, ficha del 10/10/2026", "url": "https://restaurantguru.com/Mother-Trucker-Berisso", "fecha": "2026-12-30"},
       "pedir": "Carta web o WhatsApp",
       "entrega": "Delivery y retiro",
-      "demora": "60 min",
+      "demora": "30 min",
       "horario": [
         [["19:30", "23:00"]],
         [],
@@ -391,10 +391,11 @@
         [["19:30", "23:00"]]
       ],
       "notas": [
-        "La carta dice en un lado que cierra 23:00 y en otro 23:30. Acá va 23:00."
+        "La carta dice en un lado que cierra 23:00 y en otro 23:30. Acá va 23:00.",
+        "El 31/12 su carta ofrecía 10% menos en la Big Mother: preguntá si sigue."
       ],
       "referencia": 4280,
-      "fuente": {"nombre": "Carta web del local", "url": "https://elmothertrucker.restosimple.com/", "fecha": "2026-12-30", "porPlato": true},
+      "fuente": {"nombre": "Carta web del local", "url": "https://elmothertrucker.restosimple.com/", "fecha": "2026-12-31", "porPlato": true},
       "menu": [
         {
           "rubro": "Promo diciembre",
@@ -441,6 +442,9 @@
           "tipo": "bebida",
           "platos": [
             {"id": 27410, "nombre": "Schneider lata", "detalle": "", "precios": [{"precio": 3000}]},
+            {"id": 4303, "nombre": "Coca Cola 500 ml", "detalle": "", "precios": [{"precio": 2800}]},
+            {"id": 4304, "nombre": "Sprite 500 ml", "detalle": "", "precios": [{"precio": 2800}]},
+            {"id": 4305, "nombre": "Fanta 500 ml", "detalle": "", "precios": [{"precio": 2800}]},
             {"id": 14377, "nombre": "Heineken lata", "detalle": "", "precios": [{"precio": 4700}]}
           ]
         }
@@ -476,7 +480,7 @@
         "Pagando en efectivo, la doble y la triple salen menos que su precio de lista: están en el primer rubro."
       ],
       "referencia": {"Simple": 8853, "Doble": 8857, "Triple": 8857},
-      "fuente": {"nombre": "Carta web del local", "url": "https://hamburguesadebarrio.restosimple.com/", "fecha": "2026-12-30", "porPlato": true},
+      "fuente": {"nombre": "Carta web del local", "url": "https://hamburguesadebarrio.restosimple.com/", "fecha": "2026-12-31", "porPlato": true},
       "menu": [
         {
           "rubro": "Promos en efectivo",
@@ -564,10 +568,10 @@
       ],
       "notas": [
         "Sus hamburguesas son de pollo crispy, por eso no entra en la comparación con cheddar.",
-        "El 28/12 su carta ofrecía 15% de descuento en wraps. El 30/12 en ese lugar estaba el aviso de cierre: preguntá antes."
+        "El 31/12 su carta ofrecía 15% de descuento en Strips Duo. El 28/12 era en wraps: preguntá antes."
       ],
       "referencia": null,
-      "fuente": {"nombre": "Carta web del local", "url": "https://sanders.restosimple.com/", "fecha": "2026-12-30", "porPlato": true},
+      "fuente": {"nombre": "Carta web del local", "url": "https://sanders.restosimple.com/", "fecha": "2026-12-31", "porPlato": true},
       "menu": [
         {
           "rubro": "Pollo frito",
@@ -593,9 +597,9 @@
           "rubro": "Wraps",
           "tipo": "sanguche",
           "platos": [
-            {"id": 10015, "nombre": "Crunchy Wrap", "detalle": "Tortilla de trigo, pollo frito o grill, lechuga, croutons, cheddar en hebras y aderezo césar. Va con papas fritas", "precios": [{"precio": 10990}]},
-            {"id": 10016, "nombre": "César Wrap", "detalle": "Tortilla de trigo, pollo frito o grill, salsa césar, lechuga, tomate, queso en hebras y croutons. Va con papas fritas", "precios": [{"precio": 10990}]},
-            {"id": 15482, "nombre": "Avowrap", "detalle": "Tortilla de trigo, mayo de palta, pollo frito o grill, lechuga, tomate y queso en hebras. Va con papas fritas", "precios": [{"precio": 10990}]}
+            {"id": 10015, "nombre": "Crunchy Wrap", "detalle": "Tortilla de trigo, pollo crispy o grill, mix de verdes, cheddar, bacon picado, crutones y salsa césar. Va con papas fritas", "precios": [{"precio": 10990}]},
+            {"id": 10016, "nombre": "César Wrap", "detalle": "Tortilla de trigo, pollo crispy o grill, mix de verdes, tomate, queso en hebras, crutones y salsa césar. Va con papas fritas", "precios": [{"precio": 10990}]},
+            {"id": 15482, "nombre": "Avowrap", "detalle": "Tortilla de trigo, pollo crispy o grill, mix de verdes, tomate, queso en hebras y mayonesa de palta. Va con papas fritas", "precios": [{"precio": 10990}]}
           ]
         },
         {
@@ -927,7 +931,7 @@
       ],
       "notas": [],
       "referencia": null,
-      "fuente": {"nombre": "Carta web del local", "url": "https://umawraps.restosimple.com/", "fecha": "2026-12-30", "porPlato": true},
+      "fuente": {"nombre": "Carta web del local", "url": "https://umawraps.restosimple.com/", "fecha": "2026-12-31", "porPlato": true},
       "menu": [
         {
           "rubro": "Wraps",
@@ -951,7 +955,7 @@
       "pedir": "Carta web",
       "entrega": "Delivery y retiro",
       "demora": "45 min",
-      "descEfectivo": {"pct": 10, "visto": "2026-12-30"},
+      "descEfectivo": {"pct": 10, "visto": "2026-12-31"},
       "horario": [
         [["19:00", "24:00"]],
         [["19:00", "23:00"]],
@@ -966,7 +970,7 @@
         "En Instagram dice que atiende desde las 20: confirmá la hora."
       ],
       "referencia": null,
-      "fuente": {"nombre": "Carta web del local", "url": "https://lauropizzerie.restosimple.com/", "fecha": "2026-12-30", "porPlato": true},
+      "fuente": {"nombre": "Carta web del local", "url": "https://lauropizzerie.restosimple.com/", "fecha": "2026-12-31", "porPlato": true},
       "menu": [
         {
           "rubro": "Focaccias",
@@ -1044,6 +1048,14 @@
             {"id": 18823, "nombre": "Cerveza Session IPA Astor Birra", "detalle": "De barril", "precios": [{"precio": 7222}]},
             {"id": 18831, "nombre": "Fernet", "detalle": "Fernet Branca con Coca Cola", "precios": [{"precio": 8890}]}
           ]
+        },
+        {
+          "rubro": "Pizza libre",
+          "tipo": "promo",
+          "de": "pizza",
+          "platos": [
+            {"id": 18844, "nombre": "Pizza libre en la vereda", "detalle": "De lunes a jueves, solo para grupos de 4 o más personas. La carta no aclara si el precio es por persona", "precios": [{"precio": 25000}]}
+          ]
         }
       ],
       "ig": {"seg": 7924, "gusta": 144, "n": 11, "ultima": "2026-12-28", "visto": "2026-12-30"}
@@ -1058,7 +1070,7 @@
       "pedir": "Carta web, que arma el pedido por WhatsApp",
       "entrega": "Delivery en Berisso. Por envíos a Ensenada y La Plata, consultá",
       "demora": "sin confirmar",
-      "descEfectivo": {"pct": 10, "visto": "2026-12-30"},
+      "descEfectivo": {"pct": 10, "visto": "2026-12-31"},
       "horario": [
         [["18:00", "23:00"]],
         [],
@@ -1072,7 +1084,7 @@
         "Su carta ofrece 10% de descuento en efectivo todos los días y 15% los viernes."
       ],
       "referencia": null,
-      "fuente": {"nombre": "Carta web del local", "url": "https://templosushi.com/", "fecha": "2026-12-30"},
+      "fuente": {"nombre": "Carta web del local", "url": "https://templosushi.com/", "fecha": "2026-12-31"},
       "menu": [
         {
           "rubro": "Selecciones",
@@ -1416,7 +1428,7 @@
       "pedir": "Carta web",
       "entrega": "Delivery, de 35 a 95 min",
       "demora": "35 min",
-      "descEfectivo": {"pct": 10, "visto": "2026-12-30", "enPlatos": true},
+      "descEfectivo": {"pct": 10, "visto": "2026-12-31", "enPlatos": true},
       "horario": [
         [["19:30", "23:00"]],
         [],
@@ -1432,7 +1444,7 @@
         "En su Instagram anunció que se muda: confirmá la dirección si retirás."
       ],
       "referencia": 5,
-      "fuente": {"nombre": "Carta web del local", "url": "https://gebum.com.ar/", "fecha": "2026-12-30"},
+      "fuente": {"nombre": "Carta web del local", "url": "https://gebum.com.ar/", "fecha": "2026-12-31"},
       "menu": [
         {
           "rubro": "Combos y promos",
@@ -1566,11 +1578,11 @@
       "demora": "30 a 45 min",
       "horario": null,
       "notas": [
-        "Es la hamburguesería de Delle Arti. Dice que abre de lunes a lunes. El 30/12 su carta decía abierto hasta las 22:50, como Delle Arti, que atiende de 19:30 a 22:50.",
+        "Es la hamburguesería de Delle Arti. Dice que abre de lunes a lunes, sin publicar la hora. Delle Arti atiende de 19:45 a 23:00. El 31/12 a las 21:00 no tomaba pedidos online.",
         "En efectivo, la de un medallón baja de $ 15.500 a $ 14.000."
       ],
       "referencia": 2,
-      "fuente": {"nombre": "Carta web del local", "url": "https://restauradmin.com.ar/pedir/naschi", "fecha": "2026-12-30"},
+      "fuente": {"nombre": "Carta web del local", "url": "https://restauradmin.com.ar/pedir/naschi", "fecha": "2026-12-31"},
       "menu": [
         {
           "rubro": "Promo",
@@ -1620,21 +1632,21 @@
       "entrega": "Delivery y retiro",
       "demora": "sin confirmar",
       "horario": [
-        [["19:30", "22:50"]],
-        [["19:30", "22:50"]],
-        [["19:30", "22:50"]],
-        [["19:30", "22:50"]],
-        [["19:30", "22:50"]],
-        [["19:30", "22:50"]],
-        [["19:30", "22:50"]]
+        [["19:45", "23:00"]],
+        [["19:45", "23:00"]],
+        [["19:45", "23:00"]],
+        [["19:45", "23:00"]],
+        [["19:45", "23:00"]],
+        [["19:45", "23:00"]],
+        [["19:45", "23:00"]]
       ],
       "notas": [
         "Pizzas al horno de leña.",
-        "Acepta efectivo, débito y crédito. WhatsApp: 221 498-0821.",
+        "Acepta efectivo, Cuenta DNI, Mercado Pago y débito. WhatsApp: 221 498-0821.",
         "Sus hamburguesas están en Naschi Burger."
       ],
       "referencia": null,
-      "fuente": {"nombre": "Carta web del local", "url": "https://web.pedisy.com/delle-arti", "fecha": "2026-12-30"},
+      "fuente": {"nombre": "Carta web del local", "url": "https://web.pedisy.com/delle-arti", "fecha": "2026-12-31"},
       "menu": [
         {
           "rubro": "Pizzas",
@@ -1816,7 +1828,7 @@
         "Las milanesas para compartir son para dos. Todas van con papas o ensalada."
       ],
       "referencia": null,
-      "fuente": {"nombre": "Carta web del local", "url": "https://lanueva.lovable.app/", "fecha": "2026-12-30"},
+      "fuente": {"nombre": "Carta web del local", "url": "https://lanueva.lovable.app/", "fecha": "2026-12-31"},
       "menu": [
         {
           "rubro": "Milanesas para compartir",
@@ -2082,25 +2094,23 @@
       "entrega": "Delivery y retiro",
       "demora": "sin confirmar",
       "horario": [
+        [["14:00", "25:00"]],
+        [["14:00", "25:00"]],
+        [["14:00", "25:00"]],
+        [["14:00", "25:00"]],
+        [["14:00", "25:00"]],
         [["14:00", "26:00"]],
-        [["14:00", "25:00"]],
-        [["14:00", "25:00"]],
-        [["14:00", "25:00"]],
-        [["14:00", "25:00"]],
-        [["14:00", "25:00"]],
         [["14:00", "26:00"]]
       ],
-      "notas": [
-        "Los fines de semana cierra a las 2:00: lo tomamos como sábado y domingo."
-      ],
+      "notas": [],
       "referencia": null,
-      "fuente": {"nombre": "Carta web del local", "url": "https://pedix.app/berissocream", "fecha": "2026-12-30"},
+      "fuente": {"nombre": "Carta web del local", "url": "https://pedix.app/berissocream", "fecha": "2026-12-31"},
       "menu": [
         {
           "rubro": "Promos",
           "tipo": "promo",
           "platos": [
-            {"id": 1, "nombre": "Dos cuartos de helado", "detalle": "2x1 en el 1/4. La carta suma un complemento de $ 2.500", "precios": [{"precio": 9000}], "de": "helado"},
+            {"id": 1, "nombre": "Dos cuartos de helado", "detalle": "2x1 en el 1/4, los miércoles de 14:00 a 24:00. La carta suma un complemento de $ 2.500", "precios": [{"precio": 9000}], "de": "helado"},
             {"id": 2, "nombre": "Dos potes de 1/2 kg", "detalle": "Anunciada para el 31/12", "precios": [{"precio": 18000}], "mes": "2026-12", "de": "helado"},
             {"id": 3, "nombre": "Dos kilos de helado", "detalle": "Anunciada para el 31/12", "precios": [{"precio": 34000}], "mes": "2026-12", "de": "helado"}
           ]
